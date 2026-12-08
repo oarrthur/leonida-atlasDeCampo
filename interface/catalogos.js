@@ -4,7 +4,7 @@ const librarySections={
   colecionaveis:{name:'Colecionáveis',icon:'layers',intro:'Abra uma coleção para ver o que falta e revelar onde procurar cada peça.',default:'colecoes',groups:[['Coleções','collectibles'],['Álbuns de cartas','collectible-cards']]},
   equipamentos:{name:'Garagem e inventário',icon:'backpack',intro:'Consulte veículos, roupas e equipamentos. Veja onde encontrar cada peça ou mudar o visual.',default:'vehicle-spawn',groups:[['Veículos','vehicles'],['Roupas','style'],['Cabelo e maquiagem',['beleza','haircut']],['Armas e itens','weapons']]},
   animais:{name:'Animais',icon:'paw-print',intro:'Marque as espécies que já escaneou com o WAiNK. Abra o habitat para planejar a próxima saída.',default:'fauna',groups:[['Fauna','wildlife']]},
-  locais:{name:'Locais e segredos',icon:'map-pinned',intro:'Explore os easter eggs, siga as estações do portal ou escolha um lugar para visitar.',default:'easter-egg',groups:[['Segredos',['easter-egg','vice-city-portal']],['Lugares',['landmark','fire-station','hospital','police-station']],['Comida e bebida','food-drink']]}
+  locais:{name:'Locais e segredos',icon:'map-pinned',intro:'Explore os easter eggs, siga as estações do portal ou escolha um lugar para visitar.',default:'easter-egg',groups:[['Segredos',['easter-egg','vice-city-portal']],['Lugares',['landmark','safehouse','fire-station','hospital','police-station']],['Comida e bebida','food-drink']]}
 };
 const sectionFilters=new Map();
 const garmentCat={id:'guarda-roupa',name:'Guarda-roupa',group:'style'};

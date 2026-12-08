@@ -101,12 +101,14 @@ function closeTracker(){
 }
 function openTracker(tab){
   const surface=$('#worldSurface');
-  surface.innerHTML='<div class="track-layout"><section class="track-panel" aria-label="Lista do mapa">'+
-    '<div class="track-top"></div><div class="track-scroll"></div></section><div class="track-cart" aria-label="Localizações no mapa"></div></div>';
-  $('#worldToggle').hidden=true;
   const source=tab==='100'?'100':tab==='trofeus'?'trophies':'';
-  $('#worldStatus').innerHTML='Dados GTABase · Cartografia GTADB (CC BY 4.0) · '+
-    (nativeMaps?'<button type="button" data-original="'+source+'">Ver no GTABase ao vivo</button>':'<a target="_blank" rel="noopener noreferrer" href="'+tracker.source+(source?'#'+source:'')+'">Fonte GTABase ↗</a>');
+  const sourceLink=nativeMaps?'<button type="button" data-original="'+source+'">Ver no GTABase ao vivo</button>':'<a target="_blank" rel="noopener noreferrer" href="'+tracker.source+(source?'#'+source:'')+'">Fonte GTABase ↗</a>';
+  surface.innerHTML='<div class="track-layout"><section class="track-panel" aria-label="Lista do mapa">'+
+    '<div class="track-top"></div><div class="track-scroll"></div><label class="track-search">'+ico('search',18)+'<input type="search" autocomplete="off" id="trackQuery" aria-label="Buscar nesta lista"></label></section>'+
+    '<div class="track-frame"><div class="track-cart" aria-label="Localizações no mapa"></div><div class="map-info">'+
+    '<button type="button" data-map-info aria-label="Créditos e fonte do mapa" title="Créditos e fonte do mapa" aria-expanded="false" aria-controls="mapCredits">'+ico('info',22)+'</button>'+
+    '<div id="mapCredits" hidden><strong>Créditos do mapa</strong><span>Dados GTABase · Cartografia GTADB (<a target="_blank" rel="noopener noreferrer" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</span>'+sourceLink+'</div></div></div></div>';
+  $('.worldbar').hidden=true;
   const canvas=surface.querySelector('.track-cart'),map=makeMap(canvas,null,false,true);
   const observer=new ResizeObserver(()=>{
     if(trackerView?.map===map)map.invalidateSize({pan:false});
@@ -138,11 +140,14 @@ function trackSummary(){
 }
 function renderTrackHeader(){
   const v=trackerView;
+  const hideLabel=v.selected?'Ocultar locais visitados':v.tab==='categorias'?'Ocultar visitados':'Ocultar concluídos';
+  const layersLabel=v.enabled.size?'Ocultar camadas':'Mostrar camadas';
   $('.track-top').innerHTML=(v.selected?'<button class="track-back" data-track-back>'+ico('chevron-left',15)+' '+mapTabs[v.tab]+'</button>':'')+
-    '<h2>'+esc(trackHeading())+'</h2><p class="track-stat" aria-live="polite">'+trackSummary()+'</p>'+
-    '<div class="track-search">'+ico('search',16)+'<input type="search" autocomplete="off" id="trackQuery" aria-label="Buscar nesta lista" placeholder="'+(v.selected?'Buscar um local…':v.tab==='categorias'?'Buscar categoria ou local…':'Buscar objetivo…')+'" value="'+esc(v.query)+'"></div>'+
-    '<div class="track-actions"><label class="track-hide"><input type="checkbox" id="trackHide" '+(v.hide?'checked':'')+'> '+(v.selected?'Ocultar locais visitados':v.tab==='categorias'?'Ocultar visitados':'Ocultar concluídos')+'</label>'+
-    (!v.selected&&v.tab==='categorias'?'<button data-all-layers>'+(v.enabled.size?'Ocultar camadas':'Mostrar camadas')+'</button>':'')+'</div>';
+    '<div class="track-heading"><div><h2>'+esc(trackHeading())+'</h2><p class="track-stat" aria-live="polite">'+trackSummary()+'</p></div>'+
+    '<div class="track-actions"><button type="button" id="trackHide" aria-pressed="'+v.hide+'" aria-label="'+hideLabel+'" title="'+hideLabel+'">'+ico('eye-off',17)+'<span>'+hideLabel.replace('locais ','')+'</span></button>'+
+    (!v.selected&&v.tab==='categorias'?'<button type="button" data-all-layers aria-label="'+layersLabel+'" title="'+layersLabel+'">'+ico('layers',17)+'<span>'+layersLabel+'</span></button>':'')+'</div></div>';
+  const search=$('#trackQuery');
+  search.value=v.query;search.placeholder=v.selected?'Buscar um local…':v.tab==='categorias'?'Buscar categoria ou local…':'Buscar objetivo…';
 }
 function trackRow(id,title,subtitle,count,icon){
   return '<button class="track-row" type="button" data-track-item="'+esc(id)+'">'+ico(icon||'map-pin',18)+'<span><b>'+esc(title)+'</b>'+(subtitle?'<small>'+esc(subtitle)+'</small>':'')+'</span><em>'+esc(count)+'</em>'+ico('chevron-right',15)+'</button>';
@@ -374,9 +379,8 @@ function trackerChange(e){
   const t=e.target;
   if(t.dataset.layer){
     if(t.checked)v.enabled.add(t.dataset.layer);else v.enabled.delete(t.dataset.layer);
-    drawOverview();return;
+    renderTrackHeader();drawOverview();return;
   }
-  if(t.id==='trackHide'){v.hide=t.checked;v.limit=50;refreshTracker();return;}
   if(t.id==='trackEligible'){v.eligible=t.checked;renderTrackList();drawPlaces(true);return;}
   if(t.id==='trackDone'){saveGoal(t.checked?(v.selected.goal?.[1]||1):0);return;}
   if(t.dataset.visit){
@@ -395,9 +399,12 @@ function trackerClick(e){
   const b=e.target.closest('button'),v=trackerView;if(!v)return;
   if(e.target.closest('.track-group>summary'))v.groupsTouched=true;
   if(!b)return;
+  if(b.id==='trackHide'){
+    v.hide=!v.hide;v.limit=50;b.setAttribute('aria-pressed',String(v.hide));refreshTracker();return;
+  }
   if(b.dataset.area){v.area=b.dataset.area;renderTrackList();drawDiscovery(discoveries.get(v.area),true);return;}
   if(b.hasAttribute('data-all-layers')){
-    v.enabled=v.enabled.size?new Set():new Set(categories.keys());renderTrackHeader();renderTrackList();drawOverview();return;
+    v.enabled=v.enabled.size?new Set():new Set(categories.keys());renderTrackHeader();renderTrackList();drawOverview();$('[data-all-layers]').focus({preventScroll:true});return;
   }
   if(b.hasAttribute('data-track-back')||b.dataset.trackItem){
     const selected=b.dataset.trackItem?(v.tab==='categorias'?categories:mapObjectives).get(b.dataset.trackItem):null;
@@ -411,6 +418,17 @@ function trackerClick(e){
   }else if(b.hasAttribute('data-track-reveal')){v.secret=true;renderTrackList();drawPlaces(true);}
 }
 document.addEventListener('click',e=>{
+  const info=$('[data-map-info]');
+  if(info){
+    const open=info.getAttribute('aria-expanded')==='true',inside=e.target.closest('.map-info');
+    if(e.target.closest('[data-map-info]')||(!inside&&open)){
+      info.setAttribute('aria-expanded',String(!open));$('#mapCredits').hidden=open;
+    }
+  }
   const b=e.target.closest('[data-original]');if(!b||!nativeMaps)return;
   nextOriginalSection=b.dataset.original;navigateMapTab('vivo');
+});
+document.addEventListener('keydown',e=>{
+  const info=$('[data-map-info][aria-expanded=true]');
+  if(info&&e.key==='Escape'){info.click();info.focus({preventScroll:true});}
 });

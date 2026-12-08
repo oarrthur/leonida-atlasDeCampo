@@ -150,8 +150,11 @@ function applyPage(id,top=true){
 }
 function readerActive(){return activePage==='vivencia'&&!!$('#reader');}
 function render(){
+  unmountHighlights();
   stopListLoading();
   const main=$('#main');
+  document.body.dataset.page=activePage;
+  if(activePage!=='inicio')highlightIndex=0;
   renderRail();document.body.classList.toggle('map-page',activePage==='mapa');
   const focusId=activePage==='vivencia'?openId:state.last?.id;
   const image=focusId&&focusId!=='no-flusher-tags'?covers[focusId]:hero;
@@ -171,6 +174,7 @@ function render(){
   if(library){main.innerHTML=warning+libraryPage();focusGarmentRoute();libraryResults();return;}
   if(activePage==='acervos'){main.innerHTML=warning+booksHome();return;}
   main.innerHTML=warning+({inicio:homePage,explorar:catalog,progresso:progressPage,caderno:notebook})[activePage]();
+  if(activePage==='inicio')mountHighlights();
   if(activePage==='explorar')results();
 }
 function art(id,cl='img',eager=false){
@@ -184,7 +188,7 @@ function favButton(r){
   const saved=state.favorites.includes(r.id);
   return `<button class="glifo" data-favorite="${r.id}" aria-pressed="${saved}" aria-label="${saved?'Remover dos favoritos':'Favoritar'} · ${esc(r.titulo)}">${ico(saved?'bookmark-filled':'bookmark',20)}</button>`;
 }
-function placeLabel(group){return `<span class="placa-apoio"><span class="placa"><img class="placa-folha" src="${palmLeaf}" alt=""><span class="placa-txt">${esc(group)}</span></span></span>`;}
+function placeLabel(group,icon=''){return `<span class="placa-apoio"><span class="placa"><img class="placa-folha" src="${palmLeaf}" alt=""><span class="placa-txt">${icon?ico(icon,16):''}${esc(group)}</span></span></span>`;}
 function currentStep(r){return state.last?.id===r.id?state.last.i:state.positions[r.id]??nextIndex(r);}
 function ring(r,large=false){
   const n=done(r.id).length,total=r.etapas.length;
@@ -194,17 +198,95 @@ function leds(r,i=done(r.id).length||state.positions[r.id]!==undefined?currentSt
   const marks=done(r.id);
   return `<span class="trilho" role="img" aria-label="${marks.length} de ${r.etapas.length} etapas feitas">${r.etapas.map((_,n)=>`<span class="seg${marks.includes(n)?' seg-f':i===n?' seg-a':''}"></span>`).join('')}</span>`;
 }
-function featured(){
-  const r=db.get(state.last?.id||'no-flusher-tags'),i=currentStep(r),e=r.etapas[i],n=r.etapas.length;
+function experienceHighlight(r,theme){
+  const i=currentStep(r),e=r.etapas[i],n=r.etapas.length;
   const pano=r.id==='no-flusher-tags',opened=state.last?.id===r.id||state.positions[r.id]!==undefined||done(r.id).length>0;
   const label=isFull(r)?'Vivência concluída':opened?'Continue de onde parou':'Por onde começar';
   const action=isFull(r)?'Rever':opened?'Retomar':'Começar';
-  return `<section class="heroi${pano?'':' heroi-foto'}" aria-label="${label}">
+  return `<div class="heroi${pano?'':' heroi-foto'}" style="--placa-cor:var(--${theme.color})">
     ${pano?`<img class="heroi-img" src="${hero}" alt="" fetchpriority="high">`:art(r.id,'porta-luz',true)}<div class="heroi-veu"></div>
-    <div><div class="neon-linha"></div><div class="heroi-topo"><p class="t-neon">${label}</p><div class="heroi-lado">${placeLabel(r.grupo)}${favButton(r)}</div></div></div>
+    <div><div class="neon-linha"></div><div class="heroi-topo"><p class="t-neon">${label}</p><div class="heroi-lado">${placeLabel(theme.tag||r.grupo,theme.icon)}${favButton(r)}</div></div></div>
     <div class="heroi-centro"><div class="heroi-meio"><h1 class="t-cartaz">${esc(r.titulo)}</h1></div>${pano?'':foto(r.id,true)}</div>
     <div class="heroi-painel vidro">${ring(r,true)}<div class="heroi-info"><p class="t-rotulo">Etapa ${i+1} de ${n}</p><p class="t-titulo-s">${esc(e.nome)}</p><p class="t-apoio">Pista: ${esc(e.pista)}</p></div>
-    <div class="acoes">${primary(`${action} etapa ${i+1}`,`data-open="${r.id}" data-index="${i}"`)}${button(`Ver as ${n} etapas`,`data-open="${r.id}" data-outline`,'','btn-vidro')}</div></div></section>`;
+    <div class="acoes">${primary(`${action} etapa ${i+1}`,`data-open="${r.id}" data-index="${i}"`)}${button(`Ver as ${n} etapas`,`data-open="${r.id}" data-outline`,'','btn-vidro')}</div></div></div>`;
+}
+const highlights=[
+  {id:'no-flusher-tags',icon:'scan-line',color:'coral'},
+  {tag:'Encontros',icon:'circle-help',color:'lacre',title:'Um desvio no caminho',copy:'Escolha um encontro do mundo aberto. A foto fica guardada até você pedir.',link:'Ver encontros',section:'eventos',cat:'random-event',image:'eventos'},
+  {tag:'Colecionáveis',icon:'book-open',color:'ambar',title:'Complete a estante',copy:'Veja quais quadrinhos faltam na sua coleção e escolha a próxima edição.',link:'Abrir quadrinhos',section:'colecionaveis',cat:'comics',image:'colecionaveis'},
+  {tag:'Segredos',icon:'map-pinned',color:'mangue',title:'Siga uma pista local',copy:'Explore os easter eggs de Leonida. Você escolhe quando revelar a foto e o lugar.',link:'Procurar segredos',section:'locais',cat:'easter-egg',image:'locais'},
+  {id:'desafios-condicionamento',tag:'Condicionamento',icon:'dumbbell',color:'laranja'},
+  {tag:'Estilo',icon:'shirt',color:'rosa',title:'Mude o visual',copy:'Escolha uma peça para Jason ou Lucia e consulte onde encontrá-la.',link:'Abrir guarda-roupa',section:'equipamentos',cat:'guarda-roupa',image:'sec:roupas'},
+  {tag:'Locais seguros',icon:'house',color:'mangue',title:'Um lugar para voltar',copy:'Da casa de Jason aos apartamentos da cidade, escolha uma residência para visitar no mapa.',link:'Ver residências',section:'locais',cat:'safehouse',cover:'celulares-cobertura'},
+  {tag:'Arsenal',icon:'crosshair',color:'lacre',title:'Uma arma para a coleção',copy:'Consulte as armas únicas e marque as que já estão no inventário.',link:'Ver armas únicas',section:'equipamentos',cat:'unique-weapon',image:'sec:armas'},
+  {tag:'Garagem',icon:'car-front',color:'ambar',title:'Escolha o próximo carro',copy:'Explore os veículos de destaque e encontre um modelo para a garagem.',link:'Ver veículos',section:'equipamentos',cat:'standout-vehicle',cover:'raros'}
+];
+function catalogHighlight(s){
+  const rows=categoryItems(s.cat),visits=new Set(state.mapVisits),count=rows.filter(r=>isRegistered(r,visits)).length;
+  const src=s.cover?covers[s.cover]:acervo.thumbnails[acervo.images[s.image][0]];
+  return `<div class="heroi heroi-foto heroi-catalogo" style="--placa-cor:var(--${s.color})">
+    <img class="porta-luz" src="${src}" alt="" loading="lazy"><div class="heroi-veu"></div><img class="destaque-paisagem" src="${src}" alt="" loading="lazy">
+    <div><div class="neon-linha"></div><div class="heroi-topo"><p class="t-neon">Para explorar</p>${placeLabel(s.tag,s.icon)}</div></div>
+    <div class="heroi-centro"><div class="heroi-meio"><h1 class="t-cartaz">${s.title}</h1></div></div>
+    <div class="heroi-painel vidro"><div class="heroi-info"><p class="t-rotulo">${categoryName(s.cat)}</p><p class="t-apoio">${s.copy}</p><span class="destaque-conta">${numberBR(count)} de ${numberBR(rows.length)} registrados</span></div>
+    <a class="btn-sol" href="${bookHref(s.section,s.cat)}" data-library-link>${s.link}<span class="esfera">${ico('arrow-right',20)}</span></a></div></div>`;
+}
+function featured(){
+  const last=state.last?.id,items=highlights.slice();
+  if(last){
+    const previous=items.findIndex(s=>s.id===last);
+    items.unshift(previous<0?{id:last,icon:'bookmark',color:'coral'}:items.splice(previous,1)[0]);
+  }
+  highlightIndex=Math.min(highlightIndex,items.length-1);
+  const slides=items.map((s,i)=>`<div class="destaque-slide" role="group" aria-roledescription="slide" aria-label="${i+1} de ${items.length}" ${i===highlightIndex?'':'inert aria-hidden="true"'}>${s.id?experienceHighlight(db.get(s.id),s):catalogHighlight(s)}</div>`).join('');
+  return `<section class="destaques" aria-roledescription="carrossel" aria-label="Convites para explorar Leonida"><div class="destaque-slides">${slides}</div>
+    <div class="destaque-controles"><span class="destaque-indice" aria-hidden="true"></span><div class="destaque-marcas" aria-hidden="true">${items.map(()=>'<span></span>').join('')}</div>
+    <button type="button" data-highlight="prev" aria-label="Convite anterior">${ico('chevron-left')}</button><button type="button" data-highlight="play"></button><button type="button" data-highlight="next" aria-label="Próximo convite">${ico('chevron-right')}</button></div>
+    <span class="sr-only" role="status" data-slide-status></span></section>`;
+}
+const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');
+let highlightIndex=0,highlightsPaused=reducedMotion.matches,unmountHighlights=()=>{};
+function mountHighlights(){
+  const root=$('.destaques'),slides=[...root.querySelectorAll('.destaque-slide')];
+  const marks=[...root.querySelector('.destaque-marcas').children],play=root.querySelector('[data-highlight=play]');
+  let timer,visible=false;
+  function update(){
+    slides.forEach((slide,i)=>{
+      const active=i===highlightIndex;
+      slide.inert=!active;slide.setAttribute('aria-hidden',String(!active));marks[i].classList.toggle('atual',active);
+    });
+    root.querySelector('.destaque-indice').textContent=String(highlightIndex+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0');
+    play.innerHTML=ico(highlightsPaused?'circle-play':'pause',18);
+    play.title=highlightsPaused?'Reproduzir carrossel':'Pausar carrossel';play.setAttribute('aria-label',play.title);
+  }
+  function schedule(){
+    clearTimeout(timer);
+    if(!visible||highlightsPaused||document.hidden)return;
+    timer=setTimeout(()=>{
+      const reading=slides[highlightIndex].matches(':focus-within')||
+        (matchMedia('(hover: hover)').matches&&slides[highlightIndex].matches(':hover'));
+      if(reading)schedule();else advance(1,false);
+    },9000);
+  }
+  function advance(direction,manual){
+    highlightIndex=(highlightIndex+direction+slides.length)%slides.length;
+    update();
+    if(manual)root.querySelector('[data-slide-status]').textContent=`Convite ${highlightIndex+1} de ${slides.length}. ${slides[highlightIndex].querySelector('h1').textContent}`;
+    schedule();
+  }
+  root.onclick=e=>{
+    const control=e.target.closest('[data-highlight]');if(!control)return;
+    if(control===play){highlightsPaused=!highlightsPaused;update();schedule();return;}
+    highlightsPaused=true;advance(control.dataset.highlight==='next'?1:-1,true);
+  };
+  root.addEventListener('focusin',e=>{
+    if(e.target!==play){highlightsPaused=true;update();schedule();}
+  });
+  const observeMotion=()=>{if(reducedMotion.matches){highlightsPaused=true;update();schedule();}};
+  const observer=new IntersectionObserver(([entry])=>{visible=entry.intersectionRatio>=0.4;schedule();},{threshold:[0,.4]});
+  observer.observe(root);document.addEventListener('visibilitychange',schedule);reducedMotion.addEventListener('change',observeMotion);
+  update();
+  unmountHighlights=()=>{clearTimeout(timer);observer.disconnect();document.removeEventListener('visibilitychange',schedule);reducedMotion.removeEventListener('change',observeMotion);unmountHighlights=()=>{};};
 }
 const mapQueue=['randy-lista','tyrone-laboratorios','wyman-oficina','peewees','casal-meditacao','turistas-gellhorn','yago-corridas','cheetah','cal-pesca','bret-caca'];
 const routeHints={'yago-corridas':{label:'Procure o convite com ampulheta'},'randy-lista':{label:'Consulte a lista de veículos de Randy'},'tyrone-laboratorios':{label:'Confira a aba Roubos'},'wyman-oficina':{label:'Confira o modelo pedido no celular'},peewees:{label:'Procure os quatro outdoors'},'casal-meditacao':{label:'Convide o parceiro antes de ir'},cheetah:{label:'Confira o pedido no diário'},'no-flusher-tags':{label:'Investigue as marcas na calçada'},kirk:{label:'Partir do primeiro avistamento no pântano'}};

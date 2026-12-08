@@ -148,6 +148,7 @@ function unmountWorldPage(){
 function showOriginalMap(providerTab=''){
   const surface=$('#worldSurface');
   clearWorldSurface();worldMode='live';
+  $('.worldbar').hidden=false;
   $('#worldToggle').hidden=false;
   $('#worldStatus').textContent='Carregando GTABase…';
   $('#worldToggle').textContent='Usar mapa do atlas';

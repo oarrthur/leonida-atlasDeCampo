@@ -21,7 +21,7 @@
 #mapStatus{color:var(--mangue)}
 .map-page .cena{height:100vh;height:100dvh;min-height:0}
 .map-page .palco{height:100%;min-height:0;display:flex;flex-direction:column;overflow:hidden}
-.map-page .topo{flex:none}
+.map-page .topo{display:none}
 .map-page #main{display:flex;flex:1;min-height:0;max-width:none;margin:0;padding:0}
 .world-layout{display:grid;grid-template-rows:auto minmax(0,1fr) auto;flex:1;min-height:0;min-width:0}
 .maptabs,.progressmaps{display:flex;gap:4px;align-items:center}
@@ -32,7 +32,7 @@
 .progressmaps button,.track-more,.track-form button{background:var(--vidro);color:var(--ambar);border:1px solid var(--aresta);border-radius:18px;padding:6px 10px;min-height:34px}
 .progressmaps button{display:inline-flex;gap:8px;align-items:center}
 .track-layout{position:absolute;inset:0;display:grid;grid-template-columns:clamp(290px,29vw,376px) minmax(0,1fr)}
-.track-panel{display:flex;flex-direction:column;min-height:0;background:var(--vidro);color:var(--texto);border-right:1px solid var(--aresta)}
+.track-panel{display:flex;flex-direction:column;min-height:0;min-width:0;background:var(--vidro);color:var(--texto);border-right:1px solid var(--aresta)}
 .track-top{padding:14px 15px 9px;border-bottom:1px solid var(--aresta)}
 .track-top h2{margin:0;font:700 clamp(18px,2vw,24px)/1.15 var(--f-display);overflow-wrap:anywhere}
 .track-stat,.track-search,.track-hide,.track-row small,.track-goal small,.track-empty{color:var(--texto-2)}
@@ -42,7 +42,7 @@
 .track-hide,.track-confirm,.track-popup label{display:flex;align-items:center;gap:6px;cursor:pointer}
 .track-hide{font-size:13px;margin-top:5px}
 .track-panel input[type=checkbox],.track-popup input{width:17px;height:17px;accent-color:var(--mangue);flex-shrink:0}
-.track-scroll{overflow:auto;overscroll-behavior:contain;min-height:0;padding:2px 12px 15px;scrollbar-width:thin;scrollbar-gutter:stable}
+.track-scroll{flex:1;overflow:auto;overscroll-behavior:contain;min-height:0;padding:2px 12px 15px;scrollbar-width:thin;scrollbar-gutter:stable}
 .track-group summary{cursor:pointer;font-weight:700;padding:12px 2px 9px;font-size:14px}
 .track-group summary small{float:right;font-weight:500;font-variant-numeric:tabular-nums;color:var(--texto-3)}
 .track-row,.track-point{display:flex;align-items:center;gap:7px;border-bottom:1px solid var(--aresta);width:100%}
@@ -52,7 +52,13 @@
 .track-row:hover,.track-point button:hover{background:var(--vidro)}
 .track-back,.track-point button{display:flex;align-items:center;gap:5px}
 .track-back{font-size:13px;color:var(--ambar);min-height:28px;margin-bottom:3px}
-.track-cart{position:relative;min-height:0;min-width:0;background:#2f90b0;color:var(--tinta)}
+.track-frame{position:relative;min-width:0;min-height:0;isolation:isolate}
+.track-cart{position:absolute;inset:0;isolation:isolate;background:#2f90b0;color:var(--tinta)}
+.map-info{position:absolute;bottom:10px;left:10px;z-index:1;max-width:calc(100% - 20px);color:var(--texto)}
+.map-info>button,.track-actions button{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--aresta);border-radius:50%}
+.map-info>button{background:var(--ceu);color:var(--texto);box-shadow:var(--vidro-sombra)}
+#mapCredits{position:absolute;bottom:calc(100% + 6px);left:0;display:grid;gap:4px;width:max-content;max-width:min(260px,calc(100vw - 58px));padding:12px 16px;border:1px solid var(--aresta);border-radius:18px;background:var(--ceu);box-shadow:var(--vidro-sombra);font:400 13px/1.4 var(--f-texto)}
+#mapCredits a,#mapCredits button{color:var(--ambar)}#mapCredits>a,#mapCredits>button{display:flex;align-items:center;min-height:44px}
 .track-cart img{max-width:none}
 .track-goal{padding:10px 0;border-bottom:1px solid var(--aresta)}
 .track-goal p,.track-empty{font-size:13px;line-height:1.45;margin:5px 0}
@@ -83,18 +89,17 @@
 .worldbar a{display:inline-flex;align-items:center;min-height:44px;color:var(--ambar)}
 @media(max-width:700px){
   .track-layout{grid-template-columns:1fr;grid-template-rows:minmax(0,43%) minmax(0,1fr)}
-  .track-cart{grid-row:1;grid-column:1}
+  .track-frame{grid-row:1;grid-column:1}
   .track-panel{grid-row:2;border-right:0;border-top:1px solid var(--aresta)}
   .track-top{padding:7px 12px 4px}
   .track-top h2{font-size:17px}
-  .track-top .track-back{float:right;margin-left:4px}
   .maptabs{justify-content:space-around;padding:0}
   .maptabs button{min-height:38px;padding:8px;font-size:13px}
   .track-stat{margin:3px 0}
 }
 @media(max-height:560px) and (max-width:700px){
   .track-layout{grid-template-columns:minmax(190px,52%) 1fr;grid-template-rows:minmax(0,1fr)}
-  .track-panel,.track-cart{grid-row:auto;grid-column:auto}
+  .track-panel,.track-frame{grid-row:auto;grid-column:auto}
 }
 #worldSurface{position:relative;isolation:isolate;overflow:hidden;background:var(--vidro)}
 .worldframe,.worldlocal{position:absolute;inset:0;width:100%;height:100%;border:0}
@@ -123,7 +128,13 @@
 .track-panel input[type=checkbox],.track-popup input{appearance:none;position:relative;margin:0;width:44px;height:44px;display:grid;place-items:center;cursor:pointer}
 .track-panel input[type=checkbox]::before,.track-popup input::before{content:'';width:18px;height:18px;border:1px solid currentColor;border-radius:4px}
 .track-panel input[type=checkbox]:checked::before,.track-popup input:checked::before{content:'✓';display:grid;place-items:center;background:var(--mangue);color:var(--tinta);font-weight:700;line-height:1}
-.track-actions{flex-wrap:wrap;gap:0 8px}
+.track-heading{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.track-actions{flex:none;gap:4px}
+.track-actions button{width:65px;height:auto;min-height:48px;align-content:center;gap:3px;padding:4px;border-radius:16px;background:var(--ceu);color:var(--texto-2)}
+.track-actions button span{font:600 11px/1.05 var(--f-texto);text-align:center}
+.track-actions button[aria-pressed=true]{color:var(--ambar);border-color:var(--ambar)}
+.track-stat{line-height:1.3;margin:4px 0 0}
+.track-panel>.track-search{flex:none;margin:6px 12px 10px}
 .track-top,.track-scroll{scrollbar-width:thin}
 .track-search{box-shadow:var(--rebaixo)}
 .track-goal .track-help summary{display:flex;align-items:center}
@@ -144,9 +155,8 @@
   .maptabs .btn-m{padding:0 8px}
   .maptabs .map-selected .placa{padding:0 16px;font-size:16px}
   .map-provider{margin:0 4px}
-  .track-layout{grid-template-rows:minmax(120px,38%) minmax(0,1fr)}
-  .track-panel{display:block;overflow:auto;overscroll-behavior:contain}
-  .track-scroll{overflow:visible}
+  .track-layout{grid-template-rows:minmax(120px,45%) minmax(0,1fr)}
+  .track-panel>.track-search{margin-bottom:8px}
 }
 @media(max-height:560px) and (max-width:700px){.track-layout{grid-template-rows:minmax(0,1fr)}}
 @media(max-height:580px){.map-page .cena{height:auto;min-height:100dvh}.map-page .palco{height:auto}.map-page #main{min-height:480px}}
