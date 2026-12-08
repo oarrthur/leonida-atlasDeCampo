@@ -18,9 +18,6 @@ const first = ['kirk','ufo','yago-corridas','no-flusher-tags','tyrone-laboratori
 const ordered = [...first.map(id=>db.get(id)), ...cards.filter(c=>!first.includes(c.id))];
 const storageKey='atlas-leonida-partida-v1';
 const empty=()=>({version:1,done:{},favorites:[],last:null,notes:{},positions:{},beforeComplete:{},mapVisits:[],mapCounts:{}});
-function initial(){
-  const s=empty(); s.done.merle=db.get('merle').etapas.map((_,i)=>i); s.done['meta-trabalho']=[0]; return s;
-}
 function checkedSave(raw){
   const object=v=>v && typeof v==='object' && !Array.isArray(v);
   if(!object(raw)||raw.version!==1||!object(raw.done)||!Array.isArray(raw.favorites)) throw Error('Formato de progresso inválido.');
@@ -64,8 +61,19 @@ function checkedSave(raw){
   }
   return out;
 }
-let state=initial(), storageIssue=false;
-try{const raw=localStorage.getItem(storageKey);if(raw) state=checkedSave(JSON.parse(raw));}catch{storageIssue=true;}
+const reviewKey=storageKey+'-marcas-iniciais-revisadas';
+let state=empty(), storageIssue=false, reviewOldMarks=false;
+function finishMarkReview(){
+  reviewOldMarks=false;
+  try{localStorage.setItem(reviewKey,'1');}catch{storageIssue=true;}
+}
+try{
+  const raw=localStorage.getItem(storageKey);
+  if(raw)state=checkedSave(JSON.parse(raw));
+  reviewOldMarks=!!raw && !localStorage.getItem(reviewKey) &&
+    (state.done.merle?.length===db.get('merle').etapas.length || state.done['meta-trabalho']?.includes(0));
+  if(!reviewOldMarks)finishMarkReview();
+}catch{storageIssue=true;}
 function commit(change){
   if(!storageIssue){try{const other=localStorage.getItem(storageKey);if(other)state=checkedSave(JSON.parse(other));}catch{storageIssue=true;}}
   change(state);try{localStorage.setItem(storageKey,JSON.stringify(state));storageIssue=false;}catch{storageIssue=true;}
@@ -178,9 +186,9 @@ function favButton(r){
 }
 function placeLabel(group){return `<span class="placa-apoio"><span class="placa"><img class="placa-folha" src="${palmLeaf}" alt=""><span class="placa-txt">${esc(group)}</span></span></span>`;}
 function currentStep(r){return state.last?.id===r.id?state.last.i:state.positions[r.id]??nextIndex(r);}
-function ring(r,i,large=false){
-  const n=done(r.id).length,total=r.etapas.length,p=Math.max(4,100*n/total);
-  return `<span class="anel${large?' anel-grande':''}" role="img" aria-label="${n} de ${total} etapas feitas" style="--arco:${p}%"><span class="anel-miolo"><span class="anel-n">${i+1}</span><span class="anel-de">DE ${total}</span></span></span>`;
+function ring(r,large=false){
+  const n=done(r.id).length,total=r.etapas.length;
+  return `<span class="anel${large?' anel-grande':''}" role="img" aria-label="${n} de ${total} etapas feitas" style="--arco:${100*n/total}%"><span class="anel-miolo"><span class="anel-n">${n}</span><span class="anel-de">DE ${total}</span></span></span>`;
 }
 function leds(r,i=done(r.id).length||state.positions[r.id]!==undefined?currentStep(r):-1){
   const marks=done(r.id);
@@ -188,19 +196,18 @@ function leds(r,i=done(r.id).length||state.positions[r.id]!==undefined?currentSt
 }
 function featured(){
   const r=db.get(state.last?.id||'no-flusher-tags'),i=currentStep(r),e=r.etapas[i],n=r.etapas.length;
-  const pano=r.id==='no-flusher-tags',label=isFull(r)?'Vivência concluída':'Continue de onde parou';
+  const pano=r.id==='no-flusher-tags',opened=state.last?.id===r.id||state.positions[r.id]!==undefined||done(r.id).length>0;
+  const label=isFull(r)?'Vivência concluída':opened?'Continue de onde parou':'Por onde começar';
+  const action=isFull(r)?'Rever':opened?'Retomar':'Começar';
   return `<section class="heroi${pano?'':' heroi-foto'}" aria-label="${label}">
     ${pano?`<img class="heroi-img" src="${hero}" alt="" fetchpriority="high">`:art(r.id,'porta-luz',true)}<div class="heroi-veu"></div>
     <div><div class="neon-linha"></div><div class="heroi-topo"><p class="t-neon">${label}</p><div class="heroi-lado">${placeLabel(r.grupo)}${favButton(r)}</div></div></div>
     <div class="heroi-centro"><div class="heroi-meio"><h1 class="t-cartaz">${esc(r.titulo)}</h1></div>${pano?'':foto(r.id,true)}</div>
-    <div class="heroi-painel vidro">${ring(r,i,true)}<div class="heroi-info"><p class="t-rotulo">Etapa ${i+1} de ${n}</p><p class="t-titulo-s">${esc(e.nome)}</p><p class="t-apoio">Pista: ${esc(e.pista)}</p></div>
-    <div class="acoes">${primary(`${isFull(r)?'Rever':'Retomar'} etapa ${i+1}`,`data-open="${r.id}" data-index="${i}"`)}${button(`Ver as ${n} etapas`,`data-open="${r.id}" data-outline`,'','btn-vidro')}</div></div></section>`;
+    <div class="heroi-painel vidro">${ring(r,true)}<div class="heroi-info"><p class="t-rotulo">Etapa ${i+1} de ${n}</p><p class="t-titulo-s">${esc(e.nome)}</p><p class="t-apoio">Pista: ${esc(e.pista)}</p></div>
+    <div class="acoes">${primary(`${action} etapa ${i+1}`,`data-open="${r.id}" data-index="${i}"`)}${button(`Ver as ${n} etapas`,`data-open="${r.id}" data-outline`,'','btn-vidro')}</div></div></section>`;
 }
 const mapQueue=['randy-lista','tyrone-laboratorios','wyman-oficina','peewees','casal-meditacao','turistas-gellhorn','yago-corridas','cheetah','cal-pesca','bret-caca'];
-const routeHints={'yago-corridas':{i:2,label:'Convite com ampulheta · confirme o nome na captura 15'},'randy-lista':{label:'9 dos 19 carros entregues'},'tyrone-laboratorios':{label:'Aba Roubos · Acabe com a bala-gato'},'wyman-oficina':{label:'Confira o modelo pedido no celular'},peewees:{label:'0 dos 4 outdoors na sua captura'},'casal-meditacao':{label:'Convide o parceiro antes de ir'},cheetah:{label:'Seu diário já pede a retirada do carro'},'no-flusher-tags':{label:'Seguir a investigação depois do bunker'},kirk:{label:'Partir do primeiro avistamento no pântano'}};
-function openAttrs(id,hint){
-  return `data-open="${id}"${hint?.i!==undefined && state.positions[id]===undefined && state.last?.id!==id?` data-index="${hint.i}"`:''}`;
-}
+const routeHints={'yago-corridas':{label:'Procure o convite com ampulheta'},'randy-lista':{label:'Consulte a lista de veículos de Randy'},'tyrone-laboratorios':{label:'Confira a aba Roubos'},'wyman-oficina':{label:'Confira o modelo pedido no celular'},peewees:{label:'Procure os quatro outdoors'},'casal-meditacao':{label:'Convide o parceiro antes de ir'},cheetah:{label:'Confira o pedido no diário'},'no-flusher-tags':{label:'Investigue as marcas na calçada'},kirk:{label:'Partir do primeiro avistamento no pântano'}};
 let invited=null;
 function ticket(again=false){
   const pool=cards.filter(r=>!isFull(r));
@@ -219,7 +226,7 @@ function doorCard(key,d){
 }
 function listRow(id,n,playing=false,hints={}){
   const r=db.get(id),i=currentStep(r),total=r.etapas.length,h=hints[id],qty=`<span class="conta">${done(id).length}/${total}</span>`;
-  return `<button class="linha-item" ${openAttrs(id,h)}>${playing?ring(r,i):foto(id,n%2===1)}<span class="linha-txt"><span class="t-titulo-s">${esc(r.titulo)}</span><span class="t-apoio">${esc(playing?`Etapa ${i+1} · ${r.etapas[i].nome}`:h?.label||r.local)}</span>${playing?`<span class="linha-led">${leds(r,i)}${qty}</span>`:''}</span>${playing?'':`${leds(r)}${qty}<span class="gota">${ico('chevron-right',18)}</span>`}</button>`;
+  return `<button class="linha-item" data-open="${id}">${playing?ring(r):foto(id,n%2===1)}<span class="linha-txt"><span class="t-titulo-s">${esc(r.titulo)}</span><span class="t-apoio">${esc(playing?`Etapa ${i+1} · ${r.etapas[i].nome}`:h?.label||r.local)}</span>${playing?`<span class="linha-led">${leds(r,i)}${qty}</span>`:''}</span>${playing?'':`${leds(r)}${qty}<span class="gota">${ico('chevron-right',18)}</span>`}</button>`;
 }
 function collection(title,ids,{desc='',emptyText='',playing=false,hints={},extra='',cls=''}={}){
   return `<section class="painel vidro ${cls}"><div class="painel-cab"><h2 class="t-secao">${title}</h2>${desc?`<p class="t-corpo">${desc}</p>`:''}</div>${ids.map((id,n)=>listRow(id,n,playing,hints)).join('')||`<p class="t-corpo">${emptyText}</p>`}${extra}</section>`;
@@ -227,7 +234,7 @@ function collection(title,ids,{desc='',emptyText='',playing=false,hints={},extra
 function homePage(){
   const playing=cards.filter(r=>status(r)==='andamento').map(r=>r.id);
   return featured()+ticket()+`<section class="secao"><div class="secao-cab"><div class="secao-txt"><h2 class="t-secao">Qual é a vontade de hoje?</h2><p class="t-corpo">Seis portas de entrada. Nenhuma mostra o desfecho.</p></div>${elo(`Ver as ${cards.length} vivências`,'data-all-cards')}</div><div class="portas">${Object.entries(doors).map(([k,d])=>doorCard(k,d)).join('')}</div></section>
-    <div class="duas">${collection('Já no seu mapa',mapQueue,{desc:'O que as suas capturas mostram em aberto.',cls:'duas-a',hints:routeHints})}${collection('Em andamento',playing,{cls:'duas-b',desc:playing.length?`${playing.length} ${playing.length===1?'vivência aberta':'vivências abertas'}.`:'',emptyText:'Quando você confirmar uma etapa, a vivência aparece aqui.',playing:true,extra:elo('Ver meu progresso','data-page="progresso"')})}</div>
+    <div class="duas">${collection('Roteiros pelo mapa',mapQueue,{cls:'duas-a',hints:routeHints})}${collection('Em andamento',playing,{cls:'duas-b',desc:playing.length?`${playing.length} ${playing.length===1?'vivência aberta':'vivências abertas'}.`:'',emptyText:'Quando você confirmar uma etapa, a vivência aparece aqui.',playing:true,extra:elo('Ver meu progresso','data-page="progresso"')})}</div>
     ${collection('Para outra noite',['no-flusher-tags','kirk','ufo','capri','celulares-cobertura','musica','naufragios','bancos'],{hints:routeHints})}`;
 }
 function heading(title,sub=''){return `<header class="secao-cab"><div class="secao-txt"><h1 class="t-secao">${title}</h1>${sub?`<p class="t-corpo">${sub}</p>`:''}</div></header>`;}
@@ -298,16 +305,18 @@ function progressMetrics(){
 }
 function progressPage(){
   const playing=cards.filter(r=>status(r)==='andamento').map(r=>r.id);
+  const oldMarks=reviewOldMarks && (isFull(db.get('merle'))||done('meta-trabalho').includes(0));
   return heading('Meu progresso','Suas marcações e anotações ficam salvas neste navegador.')+
     `<div class="metricas">${progressMetrics().map(({value,unit,label,action,icon},i)=>`<button class="painel vidro metrica partida-${i}" ${action}>${ico(icon,21)}<strong class="partida-num">${value}<small>${unit}</small></strong><span>${label}</span></button>`).join('')}</div>
-    <section class="painel vidro"><div class="painel-cab"><h2 class="t-secao">Minha partida</h2><p class="t-corpo">O atlas começa com os marcos de Merle e da campanha que você relatou. Você pode reabrir qualquer vivência. A porcentagem oficial fica nas estatísticas do jogo.</p></div>
+    ${oldMarks?`<section class="painel vidro"><div class="painel-cab"><h2 class="t-secao">Revisar marcas iniciais</h2><p class="t-corpo">Uma versão anterior marcava Merle e a campanha ao abrir o Atlas. Você pode desmarcar o que ainda não fez.</p></div><div class="acoes">${isFull(db.get('merle'))?button('Desmarcar as etapas de Merle','data-review-mark="merle"','rotate-ccw'):''}${done('meta-trabalho').includes(0)?button('Desmarcar a campanha','data-review-mark="meta-trabalho"','rotate-ccw'):''}${button('Manter as marcas atuais','data-review-keep','check')}</div></section>`:''}
+    <section class="painel vidro"><div class="painel-cab"><h2 class="t-secao">Minha partida</h2><p class="t-corpo">Os contadores usam as etapas e metas que você confirma. Confira a porcentagem oficial nas estatísticas do jogo.</p></div>
     <div class="acoes">${button('Checklist de 100%','data-map-tab="100"','circle-check')}${button('Troféus no mapa','data-map-tab="trofeus"','trophy')}${button('Capturas e fontes','data-page="caderno"','images')}</div></section>
     <div class="duas">${collection('Em andamento',playing,{cls:'duas-a',playing:true,emptyText:'Marque uma etapa de qualquer vivência para acompanhá-la aqui.'})}${collection('Favoritas',state.favorites,{cls:'duas-b',emptyText:'Use o marcador de uma vivência para guardá-la aqui.'})}</div>
     <div>${elo('Ver vivências concluídas','data-filter="feitas"')}</div>`;
 }
 function notebook(){
   const notes=[['sintese','Síntese e limites'],['misterios','Mistérios e conspirações'],['personagens','Personagens e diálogos'],['completude','Metas, troféus e trapaças'],['exploracao','Veículos, dinheiro e exploração']];
-  return '<div>'+button('Voltar ao progresso','data-page="progresso"','arrow-left')+'</div>'+heading('Capturas e fontes','As 15 telas da sua partida, na ordem em que você as enviou.')+
+  return '<div>'+button('Voltar ao progresso','data-page="progresso"','arrow-left')+'</div>'+heading('Capturas e fontes','As 15 capturas de referência usadas para montar o Atlas.')+
   `<div class="portas shots">${photos.map((p,i)=>`<button class="shot vidro-leve" data-picture="${i}"><img src="${p.src}" loading="lazy" alt=""><span class="t-titulo-s">${String(i+1).padStart(2,'0')} · ${esc(p.name)}</span></button>`).join('')}</div>
   <div class="duas"><section class="painel vidro duas-b"><h2 class="t-secao">Cadernos de pesquisa</h2><p>Os textos completos contêm spoilers e acompanham o ZIP na pasta pesquisa.</p>${notes.map(([id,t])=>`<a class="elo" target="_blank" rel="noopener" href="pesquisa/${id}.md">${t} ${ico('arrow-up-right',16)}</a>`).join('')}</section>
   <section class="painel vidro duas-b"><h2 class="t-secao">Relatos de jogadores</h2><p>Dois jogadores descreveram onde travaram no caso dos turistas. Outros contam por que escolheram Kyle, Billy ou Kenton e como alternaram coleções com corridas durante a platina.</p>${[['Fórum da Push Square','https://www.pushsquare.com/forums/ps5/gta6_thread?start=560'],['Secundárias favoritas · Reddit','https://www.reddit.com/r/GTA/comments/1y8fjfm/what_is_your_favourite_gta_vi_side_quest_thus_far/'],['Diário de platina · Reddit','https://www.reddit.com/r/Trophies/comments/1ye7mtv/grand_theft_auto_vi_just_got_the_gta_6_platinum/']].map(([t,u])=>`<a class="elo" target="_blank" rel="noopener" href="${u}">${t} ${ico('arrow-up-right',16)}</a>`).join('')}</section></div>

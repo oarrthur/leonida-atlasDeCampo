@@ -26,7 +26,7 @@ function drawReader(){
   const rel=pairs[r.id];
   $('#reader').innerHTML=`<div>${button('Voltar','data-back-reader','arrow-left')}</div>
     <header class="painel vidro ficha-cab">${foto(r.id,true)}<div class="secao-txt"><p class="t-rotulo">${esc(r.grupo)}</p><h1 class="t-secao" id="titleReader" tabindex="-1">${esc(r.titulo)}</h1><p class="t-apoio">${esc(r.local)}</p><p class="t-corpo">${esc(r.resumo)}</p></div>${favButton(r)}</header>
-    <section class="painel vidro ficha-etapa"><div class="stephead">${ring(r,step)}<div class="secao-txt"><label class="t-rotulo" for="stepSel">Etapa atual</label><label class="campo"><select id="stepSel" class="campo-entrada" aria-label="Ir para etapa">${menu}</select></label></div></div>
+    <section class="painel vidro ficha-etapa"><div class="stephead">${ring(r)}<div class="secao-txt"><label class="t-rotulo" for="stepSel">Etapa atual</label><label class="campo"><select id="stepSel" class="campo-entrada" aria-label="Ir para etapa">${menu}</select></label></div></div>
     <div class="linha-led">${leds(r,step)}<span class="conta">${marks.length}/${r.etapas.length}</span></div>
     <h2 id="stepTitle" class="t-secao" tabindex="-1">${esc(e.nome)}</h2><p class="t-corpo-l hint">${esc(e.pista)}</p>
     ${disclose(`<span>${ico('eye',18)} Revelar solução desta etapa</span>`,'<p>'+esc(e.solucao)+'</p>','solution')}
@@ -122,6 +122,22 @@ document.addEventListener('click',ev=>{
   }
   if(b.dataset.page){applyPage(b.dataset.page);return;}
   if(b.hasAttribute('data-reroll')){b.closest('.bilhete-apoio').outerHTML=ticket(true);document.querySelector('[data-reroll]')?.focus({preventScroll:true});return;}
+  if(b.hasAttribute('data-review-keep')){finishMarkReview();render();changedMessage('Marcas mantidas.');return;}
+  if(reviewOldMarks && ['merle','meta-trabalho'].includes(b.dataset.reviewMark)){
+    const id=b.dataset.reviewMark;
+    commit(s=>{
+      if(id==='merle'){
+        if(s.done.merle?.length!==db.get(id).etapas.length)return;
+        delete s.done.merle;delete s.beforeComplete.merle;
+      }else{
+        for(const marks of [s.done,s.beforeComplete]){
+          if(marks[id])marks[id]=marks[id].filter(i=>i!==0);
+        }
+      }
+    });
+    if(!isFull(db.get('merle'))&&!done('meta-trabalho').includes(0))finishMarkReview();
+    render();changedMessage('Marcação revisada.');return;
+  }
   if(b.dataset.open){openCard(b.dataset.open,b.dataset.index===undefined?undefined:Number(b.dataset.index),{outline:b.hasAttribute('data-outline')});return;}
   if(b.dataset.favorite){toggleFavorite(b.dataset.favorite);return;}
   if(b.dataset.complete){flipComplete(b.dataset.complete);return;}
@@ -130,7 +146,7 @@ document.addEventListener('click',ev=>{
   if(b.hasAttribute('data-export')){exportData();return;}
   if(b.hasAttribute('data-import')){$('#importFile').click();return;}
   if(b.hasAttribute('data-apply')&&restoreCandidate){
-    const s=restoreCandidate;commit(t=>Object.assign(t,s));restoreCandidate=null;$('#confirmImport').close();render();changedMessage('Progresso importado.');return;
+    const s=restoreCandidate;commit(t=>Object.assign(t,s));finishMarkReview();restoreCandidate=null;$('#confirmImport').close();render();changedMessage('Progresso importado.');return;
   }
   if(b.hasAttribute('data-picture')){showPhoto(Number(b.dataset.picture));return;}
   if(b.dataset.filter){door='';query='';group='Todas';visibility=b.dataset.filter;limit=12;applyPage('explorar',false);scrollCatalog();return;}
@@ -165,6 +181,7 @@ for(const d of document.querySelectorAll('dialog')){
   });
 }
 window.addEventListener('storage',e=>{
+  if(e.key===reviewKey && e.newValue==='1'){reviewOldMarks=false;if(activePage==='progresso')render();return;}
   if(e.key!==storageKey||!e.newValue)return;
   try{
     state=checkedSave(JSON.parse(e.newValue));storageIssue=false;renderRail();
