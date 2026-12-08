@@ -459,21 +459,30 @@ dialog.painel{background-color:var(--ceu)}
 .destaque-marcas{display:flex;align-items:center;gap:4px;max-width:210px;flex:1;margin:0 auto 0 12px}
 .destaque-marcas span{height:3px;flex:1;border-radius:4px;background:var(--aresta)}
 .destaque-marcas .atual{background:var(--ambar)}
+.destaque-passos{display:none}
 .destaque-controles button{display:grid;place-items:center;width:44px;height:44px;flex:none;border-radius:50%;color:var(--texto-2)}
 .destaque-controles button:hover,.destaque-controles button:focus-visible{background:rgba(255,255,255,.10);color:var(--texto)}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 @media(max-width:920px){
-  .destaques{border-radius:28px}
-  .destaque-slide .heroi{min-height:390px}
+  .destaques{position:relative;overflow:visible;border-radius:28px}
+  .destaque-slides{overflow:hidden;border-radius:inherit}
+  .destaque-slide .heroi{min-height:390px;padding-bottom:28px}
+  .destaque-controles{display:none}
+  .destaque-passos{position:absolute;inset:auto 0 -8px;display:flex;justify-content:center;pointer-events:none}
+  .destaque-passos button{display:grid;place-items:center;width:min(8.4%,26px);height:44px;border-radius:12px;pointer-events:auto}
+  .destaque-passos button::after{content:'';width:16px;height:3px;border-radius:4px;background:var(--texto-3);opacity:.65}
+  .destaque-passos button[aria-current]::after{background:var(--ambar);opacity:1}
+  .destaque-passos button:focus-visible{outline-offset:-4px}
 }
 @media(max-width:620px){
-  .destaque-slide .heroi{min-height:0;padding:0 16px 16px;gap:14px}
+  .destaque-slide .heroi{min-height:0;padding:0 16px 29px;gap:14px}
   .destaque-slide .heroi-topo{gap:6px;align-items:center;padding-top:14px}
   .destaque-slide .t-neon{font-size:clamp(22px,5.8vw,30px)}
   .destaque-slide .heroi-topo .placa{height:32px;padding-inline:15px;font-size:14px}
   .destaque-slide .heroi-centro{flex-direction:row;align-items:center;gap:12px}
-  .destaque-slide .heroi-centro>.foto{width:clamp(68px,22%,116px);margin:0 4px 0 0}
+  .destaque-slide .heroi-centro>.foto{width:clamp(48px,18%,100px);margin:0 4px 0 0}
   .destaque-slide .t-cartaz{font-size:clamp(36px,10vw,56px)}
+  .destaque-slide .heroi-foto:not(.heroi-catalogo) .t-cartaz{font-size:clamp(26px,7.6vw,43px);line-height:.94}
   .destaque-slide .heroi-painel{gap:10px;align-items:center}
   .destaque-slide .heroi-info{flex:1 1 135px}
   .destaque-slide .heroi-catalogo .heroi-info{flex-basis:100%}

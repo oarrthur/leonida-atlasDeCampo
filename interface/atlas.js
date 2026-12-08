@@ -239,9 +239,11 @@ function featured(){
   }
   highlightIndex=Math.min(highlightIndex,items.length-1);
   const slides=items.map((s,i)=>`<div class="destaque-slide" role="group" aria-roledescription="slide" aria-label="${i+1} de ${items.length}" ${i===highlightIndex?'':'inert aria-hidden="true"'}>${s.id?experienceHighlight(db.get(s.id),s):catalogHighlight(s)}</div>`).join('');
+  const steps=items.map((s,i)=>`<button type="button" data-highlight="step" data-index="${i}" aria-label="Convite ${i+1} de ${items.length} · ${esc(s.title||db.get(s.id).titulo)}"></button>`).join('');
   return `<section class="destaques" aria-roledescription="carrossel" aria-label="Convites para explorar Leonida"><div class="destaque-slides">${slides}</div>
     <div class="destaque-controles"><span class="destaque-indice" aria-hidden="true"></span><div class="destaque-marcas" aria-hidden="true">${items.map(()=>'<span></span>').join('')}</div>
     <button type="button" data-highlight="prev" aria-label="Convite anterior">${ico('chevron-left')}</button><button type="button" data-highlight="play"></button><button type="button" data-highlight="next" aria-label="Próximo convite">${ico('chevron-right')}</button></div>
+    <div class="destaque-passos" role="group" aria-label="Convites do carrossel">${steps}</div>
     <span class="sr-only" role="status" data-slide-status></span></section>`;
 }
 const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');
@@ -249,11 +251,15 @@ let highlightIndex=0,highlightsPaused=reducedMotion.matches,unmountHighlights=()
 function mountHighlights(){
   const root=$('.destaques'),slides=[...root.querySelectorAll('.destaque-slide')];
   const marks=[...root.querySelector('.destaque-marcas').children],play=root.querySelector('[data-highlight=play]');
+  const steps=[...root.querySelector('.destaque-passos').children];
   let timer,visible=false;
   function update(){
     slides.forEach((slide,i)=>{
       const active=i===highlightIndex;
       slide.inert=!active;slide.setAttribute('aria-hidden',String(!active));marks[i].classList.toggle('atual',active);
+      if(active)steps[i].setAttribute('aria-current','step');else steps[i].removeAttribute('aria-current');
+      steps[i].title=active?(highlightsPaused?'Reproduzir carrossel':'Pausar carrossel'):slide.querySelector('h1').textContent;
+      steps[i].setAttribute('aria-description',active?steps[i].title:'Mostrar este convite');
     });
     root.querySelector('.destaque-indice').textContent=String(highlightIndex+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0');
     play.innerHTML=ico(highlightsPaused?'circle-play':'pause',18);
@@ -264,7 +270,7 @@ function mountHighlights(){
     if(!visible||highlightsPaused||document.hidden)return;
     timer=setTimeout(()=>{
       const reading=slides[highlightIndex].matches(':focus-within')||
-        (matchMedia('(hover: hover)').matches&&slides[highlightIndex].matches(':hover'));
+        (matchMedia('(min-width: 921px) and (hover: hover)').matches&&slides[highlightIndex].matches(':hover'));
       if(reading)schedule();else advance(1,false);
     },9000);
   }
@@ -276,11 +282,15 @@ function mountHighlights(){
   }
   root.onclick=e=>{
     const control=e.target.closest('[data-highlight]');if(!control)return;
-    if(control===play){highlightsPaused=!highlightsPaused;update();schedule();return;}
+    if(control.dataset.highlight==='step'){
+      const index=Number(control.dataset.index);
+      if(index!==highlightIndex){advance(index-highlightIndex,true);return;}
+    }
+    if(control===play||control.dataset.highlight==='step'){highlightsPaused=!highlightsPaused;update();schedule();return;}
     highlightsPaused=true;advance(control.dataset.highlight==='next'?1:-1,true);
   };
   root.addEventListener('focusin',e=>{
-    if(e.target!==play){highlightsPaused=true;update();schedule();}
+    if(e.target!==play&&!e.target.matches('[data-highlight=step]')){highlightsPaused=true;update();schedule();}
   });
   const observeMotion=()=>{if(reducedMotion.matches){highlightsPaused=true;update();schedule();}};
   const observer=new IntersectionObserver(([entry])=>{visible=entry.intersectionRatio>=0.4;schedule();},{threshold:[0,.4]});
