@@ -1,0 +1,514 @@
+{
+  "bank": [
+    "Bancos",
+    "landmark"
+  ],
+  "fence": [
+    "Receptadores",
+    "hand-coins"
+  ],
+  "gang-operation": [
+    "Operações de gangues",
+    "flag"
+  ],
+  "kitty-litter-lab": [
+    "Laboratórios de Tyrone",
+    "flask-conical"
+  ],
+  "payday-loan": [
+    "Financeiras",
+    "banknote"
+  ],
+  "safe": [
+    "Cofres",
+    "vault"
+  ],
+  "smash-n-grab": [
+    "Lojas para saquear",
+    "store"
+  ],
+  "towable-atm": [
+    "Caixas eletrônicos rebocáveis",
+    "truck"
+  ],
+  "mural": [
+    "Murais de 1010",
+    "camera"
+  ],
+  "ahol-street-art": [
+    "Arte de rua de Ahol",
+    "spray-can"
+  ],
+  "base-jump": [
+    "Saltos BASE",
+    "wind"
+  ],
+  "book-swap": [
+    "Trocas de livros",
+    "book-open"
+  ],
+  "cocaine-flamingo": [
+    "Flamingos de cocaína",
+    "bird"
+  ],
+  "comics": [
+    "Quadrinhos",
+    "book-open-text"
+  ],
+  "hidden-package": [
+    "Pacotes escondidos",
+    "package"
+  ],
+  "easter-egg": [
+    "Easter eggs",
+    "egg"
+  ],
+  "vice-city-portal": [
+    "Portal de Vice City",
+    "zap"
+  ],
+  "knife-flight": [
+    "Voos de faca",
+    "plane"
+  ],
+  "luxury-watch": [
+    "Relógios de luxo",
+    "watch"
+  ],
+  "magazine": [
+    "Revistas e livros",
+    "library-big"
+  ],
+  "style-magazine": [
+    "Revistas de estilo",
+    "book-image"
+  ],
+  "meditation": [
+    "Meditações",
+    "flower-2"
+  ],
+  "message-bottle": [
+    "Mensagens em garrafas",
+    "mail"
+  ],
+  "meteorite": [
+    "Meteoritos",
+    "orbit"
+  ],
+  "stunt-jump": [
+    "Saltos acrobáticos",
+    "arrow-up-right"
+  ],
+  "treasure": [
+    "Tesouros de Kenton",
+    "briefcase"
+  ],
+  "doubloon": [
+    "Dobrões",
+    "coins"
+  ],
+  "shipwreck": [
+    "Mergulhos de Kenton",
+    "anchor"
+  ],
+  "underwater": [
+    "Descobertas subaquáticas",
+    "waves"
+  ],
+  "under-the-bridge": [
+    "Voos sob pontes",
+    "plane-takeoff"
+  ],
+  "playlist": [
+    "Playlists únicas",
+    "music-2"
+  ],
+  "waink-curiosity": [
+    "WAiNK · Curiosidades",
+    "scan-search"
+  ],
+  "waink-landmark": [
+    "WAiNK · Pontos de interesse",
+    "camera"
+  ],
+  "waink-sculpture": [
+    "WAiNK · Esculturas",
+    "shapes"
+  ],
+  "waink-peewee": [
+    "WAiNK · Outdoors do Peewees",
+    "scan"
+  ],
+  "waink-noflusher": [
+    "WAiNK · Marcas No Flushers",
+    "scan-line"
+  ],
+  "yellow-loot-box": [
+    "Caixas amarelas de saque",
+    "package-open"
+  ],
+  "scoop-container": [
+    "Contêineres SCOOP",
+    "container"
+  ],
+  "arcade": [
+    "Fliperamas",
+    "joystick"
+  ],
+  "basketball": [
+    "Basquete",
+    "volleyball"
+  ],
+  "car-meet": [
+    "Encontros de carros",
+    "car-front"
+  ],
+  "drone-race": [
+    "Corridas de drone",
+    "gamepad-2"
+  ],
+  "fishing": [
+    "Pontos de pesca",
+    "fish"
+  ],
+  "gang-compound": [
+    "Bases de gangues",
+    "warehouse"
+  ],
+  "golf": [
+    "Golfe",
+    "flag-triangle-right"
+  ],
+  "gym": [
+    "Academias",
+    "dumbbell"
+  ],
+  "hunting": [
+    "Caça",
+    "crosshair"
+  ],
+  "mini-golf": [
+    "Minigolfe",
+    "flag"
+  ],
+  "parachuting": [
+    "Paraquedas para coletar",
+    "wind"
+  ],
+  "pool": [
+    "Sinuca",
+    "circle-dot"
+  ],
+  "race": [
+    "Corridas",
+    "flag"
+  ],
+  "race-challenge": [
+    "Desafios de corrida",
+    "timer"
+  ],
+  "random-event": [
+    "Eventos aleatórios",
+    "circle-help"
+  ],
+  "shooting-range": [
+    "Estandes de tiro",
+    "target"
+  ],
+  "side-mission": [
+    "Missões secundárias",
+    "route"
+  ],
+  "garage": [
+    "Garagens",
+    "warehouse"
+  ],
+  "helipad": [
+    "Helipontos",
+    "circle-parking"
+  ],
+  "safehouse": [
+    "Residências",
+    "house"
+  ],
+  "bus-stop": [
+    "Pontos de ônibus",
+    "bus"
+  ],
+  "car-dealership": [
+    "Concessionárias",
+    "car-front"
+  ],
+  "car-wash": [
+    "Lava-rápidos",
+    "droplets"
+  ],
+  "parking-garage": [
+    "Estacionamentos",
+    "square-parking"
+  ],
+  "ev-charger": [
+    "Carregadores elétricos",
+    "plug-zap"
+  ],
+  "gas-station": [
+    "Postos de combustível",
+    "fuel"
+  ],
+  "vehicle-mod-shop": [
+    "Oficinas de personalização",
+    "wrench"
+  ],
+  "pay-n-spray": [
+    "Pay 'n' Spray",
+    "paintbrush"
+  ],
+  "public-transport": [
+    "Estações de trem e metrô",
+    "train-front"
+  ],
+  "airport": [
+    "Aeroportos e pistas de pouso",
+    "plane"
+  ],
+  "ferry": [
+    "Terminais de balsa",
+    "ship"
+  ],
+  "standout-vehicle": [
+    "Veículos de destaque",
+    "sparkles"
+  ],
+  "vehicle-rental": [
+    "Locadoras",
+    "key-round"
+  ],
+  "vehicle-request": [
+    "Encomendas de veículos",
+    "clipboard-list"
+  ],
+  "vehicle-spawn": [
+    "Modelos de veículos",
+    "car"
+  ],
+  "wyman-car": [
+    "Peças dos clássicos de Wyman",
+    "cog"
+  ],
+  "ammu-nation": [
+    "Lojas Ammu-Nation",
+    "store"
+  ],
+  "armor-spawn": [
+    "Coletes para coletar",
+    "shield"
+  ],
+  "weapon-spawn": [
+    "Armas para coletar",
+    "crosshair"
+  ],
+  "unique-weapon": [
+    "Armas únicas",
+    "target"
+  ],
+  "clothing": [
+    "Moda casual e urbana",
+    "shirt"
+  ],
+  "clothing-sportswear": [
+    "Moda esportiva",
+    "dumbbell"
+  ],
+  "clothing-formal": [
+    "Moda social",
+    "briefcase-business"
+  ],
+  "clothing-souvenir": [
+    "Lembranças e moda praia",
+    "umbrella"
+  ],
+  "clothing-thrift": [
+    "Brechós",
+    "shopping-bag"
+  ],
+  "clothing-pickups": [
+    "Roupas para coletar",
+    "shirt"
+  ],
+  "electronics": [
+    "Eletrônicos",
+    "headphones"
+  ],
+  "footwear": [
+    "Calçados",
+    "footprints"
+  ],
+  "haircut": [
+    "Salões e barbearias",
+    "scissors"
+  ],
+  "phone-store": [
+    "Lojas de celular",
+    "smartphone"
+  ],
+  "tattoo": [
+    "Estúdios de tatuagem",
+    "pen-tool"
+  ],
+  "bar": [
+    "Bares",
+    "martini"
+  ],
+  "cafe-takeout": [
+    "Cafés e comida para viagem",
+    "coffee"
+  ],
+  "convenience-store": [
+    "Lojas de conveniência",
+    "store"
+  ],
+  "food-and-drink": [
+    "Fast-food",
+    "sandwich"
+  ],
+  "liquor-store": [
+    "Lojas de bebidas",
+    "wine"
+  ],
+  "street-food": [
+    "Comida de rua",
+    "utensils"
+  ],
+  "atm": [
+    "Caixas eletrônicos",
+    "banknote"
+  ],
+  "fire-station": [
+    "Quartéis de bombeiros",
+    "flame"
+  ],
+  "hospital": [
+    "Hospitais",
+    "hospital"
+  ],
+  "landmark": [
+    "Pontos de interesse",
+    "map-pin"
+  ],
+  "marina": [
+    "Marinas",
+    "anchor"
+  ],
+  "nightclub": [
+    "Casas noturnas",
+    "disc-3"
+  ],
+  "police-station": [
+    "Delegacias",
+    "shield-check"
+  ],
+  "wild-hunting": [
+    "Caça",
+    "crosshair"
+  ],
+  "wild-fishing": [
+    "Pesca",
+    "fish"
+  ],
+  "wild-mammals": [
+    "Mamíferos",
+    "rabbit"
+  ],
+  "wild-pets": [
+    "Cães e gatos",
+    "dog"
+  ],
+  "wild-reptiles": [
+    "Répteis e anfíbios",
+    "turtle"
+  ],
+  "wild-birds": [
+    "Aves",
+    "bird"
+  ],
+  "wild-aquatic": [
+    "Fauna aquática",
+    "waves"
+  ],
+  "wild-other": [
+    "Outros animais",
+    "paw-print"
+  ],
+  "card-americas-next-top-hooker": [
+    "America's Next Top Hooker",
+    "layers"
+  ],
+  "card-backyard-wrestling": [
+    "Backyard Wrestling",
+    "layers"
+  ],
+  "card-delights": [
+    "Delights Dancers",
+    "layers"
+  ],
+  "card-ed-comics": [
+    "Ed Comics Universe",
+    "layers"
+  ],
+  "card-jack-of-hearts": [
+    "Jack of Hearts Dancers",
+    "layers"
+  ],
+  "card-liberty-city-penetrators": [
+    "Liberty City Penetrators",
+    "layers"
+  ],
+  "card-liberty-city-swingers": [
+    "Liberty City Swingers",
+    "layers"
+  ],
+  "card-liberty-city-wrath": [
+    "Liberty City Wrath",
+    "layers"
+  ],
+  "card-los-santos-corkers": [
+    "Los Santos Corkers",
+    "layers"
+  ],
+  "card-los-santos-panic": [
+    "Los Santos Panic",
+    "layers"
+  ],
+  "card-los-santos-pounders": [
+    "Los Santos Pounders",
+    "layers"
+  ],
+  "card-nine1nine": [
+    "Nine1Nine Dancers",
+    "layers"
+  ],
+  "card-right-wing": [
+    "Right Wing: America's Hero",
+    "layers"
+  ],
+  "card-legends-of-ratface": [
+    "The Legends of Ratface",
+    "layers"
+  ],
+  "card-vice-city-club-de-futbol": [
+    "Vice City Club De Fútbol",
+    "layers"
+  ],
+  "card-vice-city-flamingos": [
+    "Vice City Flamingos",
+    "layers"
+  ],
+  "card-vice-city-manatees": [
+    "Vice City Manatees",
+    "layers"
+  ],
+  "card-vice-city-narcos": [
+    "Vice City Narcos",
+    "layers"
+  ]
+}

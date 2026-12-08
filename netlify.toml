@@ -1,0 +1,3 @@
+[build]
+  command = "python3 interface/gerar.py --web"
+  publish = "dist"

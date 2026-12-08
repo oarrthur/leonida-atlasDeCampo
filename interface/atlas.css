@@ -1,0 +1,438 @@
+/* ==========================================================================
+   ATLAS DE LEONIDA · sistema visual v3  (atlas-ds.css)
+   Direção: "Vidro ao pôr do sol".
+   Nada é chapado: toda superfície é VIDRO sobre uma CENA de luz colorida,
+   com GRÃO por cima, e os controles são OBJETOS (botão com brilho e borda,
+   bilhete picotado, foto com moldura, odômetro, leds).
+   ========================================================================== */
+
+
+:root{
+  /* Céu: a base atrás de tudo. Nunca aparece sozinha, sempre com a cena por cima. */
+  --ceu:#090516;
+
+  /* Texto */
+  --texto:#FFF8F1;      /* principal */
+  --texto-2:#E2D8EF;    /* secundário sobre vidro */
+  --texto-3:#BDB0D0;    /* apoio, só sobre vidro escuro */
+  --tinta:#24122E;      /* texto sobre papel (bilhete, postal) */
+  --tinta-2:#4A2F45;
+
+  /* Sol: o sinal da marca */
+  --rosa:#FF4F9A;
+  --coral:#FF7A6B;
+  --laranja:#FFA53D;
+  --sol:linear-gradient(100deg,#FF4F9A 0%,#FF7A6B 52%,#FFA53D 100%);
+  --sol-v:linear-gradient(180deg,#FFB65C 0%,#FF7A6B 48%,#FF4F9A 100%);
+  --sol-tinta:#2A0A1C;  /* texto sobre o sol */
+
+  /* Semânticas */
+  --mangue:#58E8C4;     /* FEITO */
+  --ambar:#FFCB6B;      /* PRAZO, PERDÍVEL, FAVORITO */
+  --lacre:#C3B0FF;      /* SPOILER */
+  --postal:#F6ECDC;     /* papel */
+
+  /* Vidro: preenchimento, arestas e sombra */
+  --vidro:linear-gradient(180deg,rgba(255,255,255,.10) 0%,rgba(255,255,255,.03) 32%,rgba(255,255,255,0) 100%),rgba(26,13,54,.44);   /* mesma tinta em todo cartão */
+  --aresta:rgba(255,255,255,.22);       /* aro igual nos quatro lados */
+  --vidro-sombra:inset 0 1px 0 rgba(255,255,255,.5),inset 0 -14px 26px -14px rgba(255,255,255,.10),0 24px 60px rgba(4,2,14,.5);
+  --fosco:blur(38px) saturate(1.8) brightness(.76);   /* desfoca, satura e escurece o que está atrás */
+  --rebaixo:inset 0 2px 6px rgba(0,0,0,.7),0 1px 0 rgba(255,255,255,.14);  /* tudo que é "cavado" */
+
+  /* Tipos */
+  --f-display:'Barlow Condensed','Arial Narrow',sans-serif;
+  --f-texto:'DM Sans',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;
+  --f-neon:'Yellowtail','Brush Script MT',cursive;
+}
+
+*{box-sizing:border-box}
+:focus-visible{outline:3px solid var(--ambar);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/*@helmet*/
+.tx-grao{background-image:url(texturas/grao.png);background-size:256px 256px}
+/*@end*/
+
+/* ---------- TIPOGRAFIA ---------- */
+.t-cartaz{margin:0;font:italic 800 104px/.84 var(--f-display);letter-spacing:-.01em;text-transform:uppercase;color:var(--texto);text-shadow:0 2px 0 #E0457F,0 4px 0 #B8356F,0 6px 0 #8C2860,0 20px 38px rgba(0,0,0,.6);text-wrap:balance}
+.t-secao{margin:0;font:italic 800 40px/.95 var(--f-display);text-transform:uppercase;text-shadow:0 2px 0 rgba(140,40,96,.9),0 10px 24px rgba(0,0,0,.5)}
+.t-titulo{margin:0;font:italic 800 26px/1 var(--f-display);text-transform:uppercase;letter-spacing:.01em}
+.t-titulo-s{margin:0;font:700 22px/1.08 var(--f-display)}
+.t-rotulo{margin:0;font:700 13px/1.2 var(--f-display);letter-spacing:.16em;text-transform:uppercase;color:var(--texto-2)}
+.t-neon{margin:0;font:400 34px/1 var(--f-neon);color:#FFE6F0;text-shadow:0 0 6px rgba(255,79,154,.95),0 0 18px rgba(255,79,154,.7),0 0 40px rgba(255,79,154,.45)}
+.t-corpo-l{margin:0;font:400 17px/1.5 var(--f-texto);color:var(--texto)}
+.t-corpo{margin:0;font:400 15px/1.5 var(--f-texto);color:var(--texto-2)}
+.t-apoio{margin:0;font:400 14px/1.4 var(--f-texto);color:var(--texto-2)}
+.ic{flex:none;display:block}
+
+/* ---------- CENA: luz + véu + grão ---------- */
+.cena{position:relative;isolation:isolate;display:flex;flex-wrap:wrap;align-items:flex-start;gap:24px;min-height:100vh;padding:20px;overflow:hidden;background:var(--ceu);color:var(--texto);font:400 15px/1.55 var(--f-texto);-webkit-font-smoothing:antialiased}
+/* luz: a imagem da vivência em foco, muito desfocada. É o que dá cor ao vidro. */
+.cena-luz{position:absolute;left:-10%;top:-140px;z-index:-3;width:120%;height:calc(100% + 280px);object-fit:cover;filter:blur(72px) saturate(1.55) brightness(.7)}
+.cena-veu{position:absolute;inset:0;z-index:-2;background:linear-gradient(180deg,rgba(9,5,22,.20) 0px,rgba(9,5,22,.48) 560px,rgba(9,5,22,.62) 1100px,rgba(9,5,22,.70) 100%)}
+.cena-brilho{position:absolute;right:-180px;bottom:-260px;z-index:-2;width:900px;height:700px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,79,154,.30),rgba(255,122,107,.12) 55%,rgba(255,122,107,0));filter:blur(20px)}
+/* grão: SÓ NO FUNDO. Fica atrás de todo cartão; o vidro desfoca o grão e sai liso. */
+.grao{position:absolute;inset:0;z-index:-1;opacity:.34;mix-blend-mode:overlay;pointer-events:none}
+/* sombra de palmeira: também só no fundo */
+.cena-palmas{position:absolute;right:-60px;top:-30px;z-index:-1;width:1040px;opacity:.13;mix-blend-mode:screen;pointer-events:none}
+.cena-palmas-b{right:auto;top:auto;left:-120px;bottom:-60px;width:900px;opacity:.08;transform:rotate(180deg)}
+
+/* ---------- VIDRO ---------- */
+.vidro{border:1px solid var(--aresta);border-radius:28px;background:var(--vidro);box-shadow:var(--vidro-sombra);-webkit-backdrop-filter:var(--fosco);backdrop-filter:var(--fosco)}
+/* vidro leve: mesmo aro e raio, sem filtro de fundo. Para grades com dezenas de cartões. */
+.vidro-leve{border:1px solid var(--aresta);border-radius:28px;background:rgba(26,13,54,.72);box-shadow:var(--vidro-sombra)}
+.neon-linha{height:3px;border-radius:2px;background:var(--sol);box-shadow:0 0 10px rgba(255,79,154,.95),0 0 28px rgba(255,79,154,.6)}
+
+/* ---------- TRILHO (flutuante) ---------- */
+.rail{flex:1 1 264px;display:flex;flex-direction:column;gap:22px;padding:22px 14px 14px}
+.marca{display:flex;align-items:center;gap:10px;padding:0 6px;color:var(--texto);text-decoration:none}
+.marca-nome{display:block;font:400 42px/.9 var(--f-neon);color:#FFE6F0;text-shadow:0 0 6px rgba(255,79,154,.95),0 0 18px rgba(255,79,154,.7),0 0 40px rgba(255,79,154,.45)}
+.marca-sub{display:block;margin-top:6px;font:700 12px/1 var(--f-display);letter-spacing:.24em;color:var(--texto-2)}
+.rail-nav{display:flex;flex-direction:column;gap:4px}
+.rail-item{display:flex;align-items:center;gap:12px;min-height:52px;padding:5px 12px 5px 5px;white-space:nowrap;border:1px solid transparent;border-radius:18px;color:var(--texto-2);font:500 15px/1 var(--f-texto);text-decoration:none}
+.rail-ic{display:grid;place-items:center;flex:none;width:40px;height:40px;border:1px solid rgba(255,255,255,.16);border-radius:13px;background:linear-gradient(180deg,rgba(255,255,255,.12),rgba(255,255,255,.02));box-shadow:inset 0 1px 0 rgba(255,255,255,.2)}
+.rail-item:hover{background:rgba(255,255,255,.06);color:var(--texto)}
+/* ativo = botão aceso */
+.rail-item.is-ativo{border-color:rgba(255,170,195,.5);background:linear-gradient(100deg,rgba(255,79,154,.34),rgba(255,165,61,.12));box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 10px 26px rgba(255,79,154,.24);color:#FFFFFF;font-weight:600}
+.rail-item.is-ativo .rail-ic{border-color:rgba(255,255,255,.6);background:linear-gradient(180deg,rgba(255,255,255,.45) 0%,rgba(255,255,255,0) 50%),var(--sol-v);box-shadow:inset 0 1px 0 rgba(255,255,255,.75),inset 0 -6px 10px rgba(190,30,100,.35),0 4px 14px rgba(255,79,154,.55);color:var(--sol-tinta)}
+.rail-conta{margin-left:auto;min-width:32px;height:24px;padding:0 8px;border-radius:12px;background:rgba(0,0,0,.38);box-shadow:var(--rebaixo);color:var(--texto);font:700 15px/24px var(--f-display);font-variant-numeric:tabular-nums;text-align:center}
+.rail-rotulo{padding:0 10px 8px}
+.rail-divisa{height:1px;margin:0 8px;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.22),rgba(255,255,255,0))}
+
+/* Odômetro: o progresso da partida como contador de painel de carro */
+.partida{display:flex;flex-direction:column;gap:10px;padding:14px;border:1px solid rgba(255,255,255,.12);border-radius:20px;background:rgba(5,2,14,.45);box-shadow:var(--rebaixo)}
+.odometro{display:flex;align-items:flex-end;gap:10px}
+.tambores{display:flex;gap:3px;padding:4px;border-radius:10px;background:#05030C;box-shadow:inset 0 2px 6px rgba(0,0,0,.95),0 1px 0 rgba(255,255,255,.18)}
+.tambor{display:grid;place-items:center;width:28px;height:40px;border-radius:5px;background:linear-gradient(180deg,#07050F 0%,#3A3152 44%,#4A3F66 52%,#07050F 100%);color:var(--texto);font:700 28px/1 var(--f-display);font-variant-numeric:tabular-nums}
+.tambor-fim{background:linear-gradient(180deg,#5A1235 0%,#FF4F9A 50%,#5A1235 100%)}
+
+/* ---------- PALCO E BARRA DE BUSCA ---------- */
+.palco{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:24px}
+.topo{display:flex;flex-wrap:wrap;align-items:center;gap:14px;padding:10px 18px 10px 10px;border-radius:26px}
+.campo{display:flex;align-items:center;gap:10px;flex:1 1 320px;max-width:560px;min-height:48px;padding:0 18px;border:1px solid rgba(255,255,255,.08);border-radius:18px;background:rgba(5,2,14,.5);box-shadow:var(--rebaixo);color:var(--texto-2)}
+.campo-entrada{flex:1;min-width:0;height:46px;border:0;outline:0;background:none;color:var(--texto);font:400 15px/1 var(--f-texto)}
+.campo-entrada::placeholder{color:var(--texto-2)}
+/* Meus dados: o progresso vive no navegador; exportar e importar o JSON é o jeito de guardar e retomar */
+.dados{margin-left:auto;display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.dados-rotulo{padding-right:4px}
+.conta-lacre{display:grid;place-items:center;flex:none;width:32px;height:32px;border:1px solid rgba(255,255,255,.5);border-radius:50%;background:linear-gradient(180deg,rgba(255,255,255,.5) 0%,rgba(255,255,255,0) 50%),linear-gradient(180deg,#D9CCFF,#8C6CF0);box-shadow:inset 0 -4px 8px rgba(70,30,160,.45),0 4px 12px rgba(140,108,240,.5);color:#1B0E3F}
+.conteudo{display:flex;flex-direction:column;gap:40px}
+.secao{display:flex;flex-direction:column;gap:20px}
+.secao-cab{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;padding:0 6px}
+.secao-txt{display:flex;flex-direction:column;gap:8px}
+.elo{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--texto);font:600 14px/1 var(--f-texto);text-decoration:none}
+.duas{display:flex;flex-wrap:wrap;align-items:flex-start;gap:24px}
+.duas-a{flex:3 1 520px;min-width:0}
+.duas-b{flex:2 1 320px;min-width:0}
+
+/* ---------- BOTÕES: objetos, com corpo, brilho e sombra de apoio ---------- */
+/* primário: cápsula de sol com botão-esfera na ponta */
+.btn-sol{display:inline-flex;align-items:center;gap:14px;min-height:56px;padding:0 8px 0 26px;border:1px solid rgba(255,255,255,.6);border-radius:28px;background:linear-gradient(180deg,rgba(255,255,255,.46) 0%,rgba(255,255,255,0) 50%),var(--sol);box-shadow:inset 0 1px 0 rgba(255,255,255,.8),inset 0 -8px 14px rgba(170,20,90,.38),0 3px 0 #B12C66,0 14px 30px rgba(255,79,154,.45);color:var(--sol-tinta);font:700 16px/1 var(--f-texto);text-decoration:none;white-space:nowrap;cursor:pointer}
+.esfera{display:grid;place-items:center;flex:none;width:40px;height:40px;border-radius:50%;background:radial-gradient(circle at 35% 28%,#FFFFFF 0%,#FFEBDD 46%,#F2C4B0 100%);box-shadow:inset 0 -3px 6px rgba(150,60,40,.35),0 2px 5px rgba(90,10,40,.55);color:var(--sol-tinta)}
+/* secundário: vidro claro */
+.btn-vidro{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 24px;border:1px solid rgba(255,255,255,.4);border-radius:28px;background:linear-gradient(180deg,rgba(255,255,255,.28),rgba(255,255,255,.08));box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 10px 24px rgba(4,2,14,.45);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);color:#FFFFFF;font:600 15px/1 var(--f-texto);text-decoration:none;white-space:nowrap;cursor:pointer}
+/* tamanho médio do botão de vidro (barra de busca, Meus dados) */
+.btn-m{min-height:46px;padding:0 20px;border-radius:23px;font-size:14px}
+/* sobre papel */
+.btn-tinta{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border:1px solid rgba(255,255,255,.25);border-radius:22px;background:linear-gradient(180deg,#4A2A5E,#24122E);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 3px 0 #150A1C,0 8px 16px rgba(60,20,40,.4);color:#FFF8F1;font:600 14px/1 var(--f-texto);white-space:nowrap}
+/* glifo: botão de ícone com aro de sol, como botão de controle */
+.glifo{display:grid;place-items:center;flex:none;width:46px;height:46px;padding:0;cursor:pointer;border:2px solid transparent;border-radius:50%;background:linear-gradient(180deg,#3A2760,#150A2C) padding-box,linear-gradient(140deg,#FFB65C,#FF4F9A) border-box;box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 6px 16px rgba(4,2,14,.6);color:#FFFFFF}
+.gota{display:grid;place-items:center;flex:none;width:36px;height:36px;border:1px solid rgba(255,255,255,.22);border-radius:50%;background:linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,.03));box-shadow:inset 0 1px 0 rgba(255,255,255,.3);color:var(--texto)}
+/* placa: etiqueta inclinada com sol e folha de palmeira dentro */
+.placa-apoio{display:inline-flex;filter:drop-shadow(0 6px 14px rgba(255,79,154,.5))}
+.placa{position:relative;display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 26px;overflow:hidden;background:linear-gradient(180deg,rgba(255,255,255,.38) 0%,rgba(255,255,255,0) 46%),var(--sol);clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 100%,0 100%);color:var(--sol-tinta);font:italic 800 20px/1 var(--f-display);letter-spacing:.06em;text-transform:uppercase}
+.placa-folha{position:absolute;left:-18px;top:-16px;width:176px;opacity:.62;transform:scaleX(-1);pointer-events:none}
+.placa-txt{position:relative}
+
+/* ---------- LEDS: trilho de etapas ---------- */
+.trilho{display:flex;gap:3px;flex:1;min-width:0;padding:3px;border-radius:7px;background:rgba(0,0,0,.42);box-shadow:var(--rebaixo)}
+.seg{flex:1;min-width:2px;height:6px;border-radius:3px;background:rgba(255,255,255,.13)}
+.seg-f{background:var(--mangue);box-shadow:0 0 8px rgba(88,232,196,.8)}
+.seg-a{background:var(--sol);box-shadow:0 0 8px rgba(255,79,154,.9)}
+.conta{color:var(--texto);font:700 16px/1 var(--f-display);font-variant-numeric:tabular-nums;white-space:nowrap}
+
+/* Anel: progresso como mostrador redondo */
+.anel{display:grid;place-items:center;flex:none;border-radius:50%;box-shadow:0 0 18px rgba(255,79,154,.42),inset 0 0 0 1px rgba(255,255,255,.28)}
+.anel-miolo{display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:50%;background:radial-gradient(circle at 35% 25%,#40306A 0%,#170B2E 72%);box-shadow:inset 0 2px 6px rgba(0,0,0,.75)}
+.anel-n{font:700 26px/.9 var(--f-display);font-variant-numeric:tabular-nums;color:var(--texto)}
+.anel-de{font:700 12px/1 var(--f-display);letter-spacing:.06em;color:var(--texto-2)}
+
+/* ---------- IMAGENS ----------
+   capa 3:2 (506×335) · panorama 3:1 (1920×640) · captura 16:9
+   A caixa define a proporção; a <img> só preenche. Capa nunca vira faixa larga:
+   quando precisa de área grande, ela vira LUZ (desfocada) + FOTO (inteira, com moldura). */
+.img{display:block;width:100%;height:100%;object-fit:cover}
+.foto{display:block;flex:none;width:96px;padding:4px;border-radius:3px;background:var(--postal);box-shadow:0 10px 18px rgba(0,0,0,.55),0 1px 2px rgba(0,0,0,.5);transform:rotate(-3deg)}
+.foto-b{transform:rotate(2.5deg)}
+.foto-caixa{display:block;aspect-ratio:3/2;overflow:hidden;border-radius:1px}
+
+/* ---------- HERÓI (panorama) ---------- */
+.heroi{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:space-between;gap:28px;min-height:520px;padding:0 32px 28px;overflow:hidden;border:1px solid rgba(255,255,255,.3);border-radius:36px;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 40px 90px rgba(4,2,14,.7)}
+.heroi-img{position:absolute;inset:0;z-index:-3;width:100%;height:100%;object-fit:cover;object-position:74% 50%}
+.heroi-veu{position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,rgba(9,5,22,.88) 0%,rgba(9,5,22,.62) 26%,rgba(9,5,22,.10) 54%,rgba(9,5,22,0) 72%),linear-gradient(0deg,rgba(9,5,22,.72) 0%,rgba(9,5,22,0) 46%)}
+.heroi-topo{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding-top:26px}
+.heroi-lado{display:flex;align-items:center;gap:12px}
+.heroi-meio{display:flex;flex-direction:column;gap:6px;max-width:640px}
+.heroi-painel{display:flex;flex-wrap:wrap;align-items:center;gap:20px;align-self:flex-start;max-width:100%;padding:14px 14px 14px 16px;border-radius:30px}
+.heroi-info{display:flex;flex-direction:column;gap:4px;min-width:0;padding-right:8px}
+.acoes{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+
+/* ---------- BILHETE (com prazo): papel picotado ---------- */
+.bilhete-apoio{display:block;filter:drop-shadow(0 18px 28px rgba(4,2,14,.6));text-decoration:none}
+.bilhete{position:relative;display:flex;align-items:stretch;border-radius:20px;overflow:hidden;color:var(--tinta);-webkit-mask:radial-gradient(circle 12px at calc(100% - 220px) 0,rgba(0,0,0,0) 98%,#000 100%),radial-gradient(circle 12px at calc(100% - 220px) 100%,rgba(0,0,0,0) 98%,#000 100%);-webkit-mask-composite:source-in;mask:radial-gradient(circle 12px at calc(100% - 220px) 0,rgba(0,0,0,0) 98%,#000 100%),radial-gradient(circle 12px at calc(100% - 220px) 100%,rgba(0,0,0,0) 98%,#000 100%);mask-composite:intersect}
+.bilhete-corpo{position:relative;display:flex;align-items:center;gap:22px;flex:1;min-width:0;padding:18px 26px;background:linear-gradient(115deg,#FFEBC2 0%,#FFD08A 55%,#FFB56B 100%)}
+.bilhete-canhoto{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;flex:none;width:220px;padding:16px;border-left:2px dashed rgba(70,20,45,.5);background:linear-gradient(115deg,#FFB56B 0%,#FF8F66 100%)}
+.meio-tom{position:absolute;inset:0;background-image:radial-gradient(rgba(120,30,60,.20) 1px,rgba(120,30,60,0) 1.5px);background-size:6px 6px;pointer-events:none}
+.bilhete-txt{position:relative;display:flex;flex-direction:column;gap:4px;flex:1;min-width:0}
+.bilhete-rotulo{display:inline-flex;align-items:center;gap:8px;color:#8A1F4A;font:italic 800 16px/1 var(--f-display);letter-spacing:.12em;text-transform:uppercase}
+.bilhete-titulo{font:italic 800 30px/1 var(--f-display);text-transform:uppercase;color:var(--tinta)}
+.bilhete-serie{position:relative;color:var(--tinta);font:700 13px/1 var(--f-display);letter-spacing:.2em;text-transform:uppercase}
+
+/* ---------- PORTAS ("vontade de hoje"): vidro aceso pela própria capa ---------- */
+.portas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:18px}
+.porta{position:relative;isolation:isolate;display:flex;align-items:stretch;min-height:148px;overflow:hidden;border:1px solid var(--aresta);border-radius:28px;background:rgba(26,13,54,.5);box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 20px 44px rgba(4,2,14,.5);color:#FFFFFF;text-decoration:none}
+.porta-luz{position:absolute;left:-20%;top:-45%;z-index:-2;width:140%;height:190%;object-fit:cover;filter:blur(30px) saturate(1.8) brightness(.8)}
+.porta-veu{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(14,7,30,.74) 0%,rgba(14,7,30,.44) 56%,rgba(14,7,30,0) 100%)}
+.porta-txt{display:flex;flex-direction:column;justify-content:center;gap:8px;min-width:0;max-width:56%;padding:18px 0 18px 22px}
+/* a capa esmaece da direita para a esquerda até sumir antes do texto */
+.porta-capa{position:absolute;right:0;top:0;bottom:0;z-index:-1;width:60%;-webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.35) 34%,#000 74%);mask-image:linear-gradient(90deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.35) 34%,#000 74%)}
+.porta-esfera{position:absolute;right:14px;bottom:14px}
+
+/* ---------- PAINEL COM LISTA ---------- */
+.painel{display:flex;flex-direction:column;gap:6px;padding:26px 26px 14px}
+.painel-cab{display:flex;flex-direction:column;gap:8px;padding-bottom:14px}
+.linha-item{display:flex;align-items:center;gap:18px;min-height:92px;padding:12px 2px;border-top:1px solid rgba(255,255,255,.10);color:var(--texto);text-decoration:none}
+.linha-txt{display:flex;flex-direction:column;gap:5px;flex:1;min-width:0}
+.linha-led{display:flex;align-items:center;gap:10px}
+
+/* ---------- RESPONSIVO (no app) ----------
+   ≥ 921px  o trilho fica preso no topo, flutuando, enquanto o conteúdo rola
+   ≤ 920px  o trilho some e vira barra de abas de vidro no rodapé (a desenhar) */
+@media(min-width:921px){
+  .rail{position:sticky;top:20px;flex:0 0 264px}
+}
+@media(max-width:920px){
+  .rail{display:none}
+  .cena{padding:12px;gap:16px}
+  .t-cartaz{font-size:56px}
+  .t-secao{font-size:30px}
+  .heroi{min-height:440px;padding:0 18px 18px;border-radius:28px}
+  .bilhete-canhoto{width:150px}
+}
+
+/* Composição das telas do atlas com as peças do kit. */
+:where(body){margin:0;background:var(--ceu);color:var(--texto);font:400 15px/1.5 var(--f-texto)}
+:where(button){border:0;background:transparent;color:inherit;font:inherit;padding:0;text-align:inherit;cursor:pointer}
+:where(select,textarea,input){font:inherit;color:inherit}
+:where(select option){background:var(--ceu);color:var(--texto)}
+:where(a){color:var(--texto)}
+[hidden]{display:none!important}
+button:disabled{cursor:default;opacity:.55}
+button:focus-visible,a:focus-visible,summary:focus-visible,.campo:focus-within{outline:3px solid var(--ambar);outline-offset:3px}
+.cena{overflow:clip}
+.cena-luz{position:fixed;height:calc(100vh + 280px);height:calc(100dvh + 280px)}
+.btn-vidro{-webkit-backdrop-filter:none;backdrop-filter:none}
+.marca-sub,.anel-de{font-size:13px}
+.skip{position:fixed;top:8px;left:12px;z-index:1100;transform:translateY(-160%);padding:12px 20px;border-radius:18px;background:var(--postal);color:var(--tinta)}
+.skip:focus{transform:translateY(0)}
+.mobnav{display:none}
+.palco,.conteudo,.secao{min-width:0}
+.rail-item,.linha-item,.bilhete-apoio,.porta{width:100%}
+.rail-item:hover,.linha-item:hover,.elo:hover,.mission h3 button:hover,.porta:hover .t-titulo{text-decoration:underline;text-underline-offset:4px}
+.heroi .neon-linha{margin:0 28px}
+.heroi-centro{display:flex;align-items:center;gap:24px;justify-content:space-between}
+.heroi-centro>.foto{width:min(28%,320px);margin-inline-end:8px}
+.heroi-meio{min-width:0}
+.t-cartaz{overflow-wrap:break-word}
+.heroi-painel>.heroi-info{flex:1 1 180px;max-width:36ch}
+.heroi-foto .t-cartaz{font-size:clamp(48px,6vw,96px)}
+.anel{width:64px;height:64px;background:conic-gradient(from 0deg,var(--laranja) 0%,var(--rosa) var(--arco),var(--aresta) var(--arco) 100%)}
+.anel-miolo{width:48px;height:48px}
+.anel-n{font-size:22px}
+.anel-grande{width:76px;height:76px}.anel-grande .anel-miolo{width:60px;height:60px}.anel-grande .anel-n{font-size:26px}
+.bilhete-corpo>.foto{position:relative;width:116px}
+.bilhete-canhoto>.btn-tinta{position:relative}
+.bilhete-pista{font:400 15px/1.4 var(--f-texto);color:var(--tinta-2)}
+.painel .t-secao{font-size:32px}
+.linha-item>.trilho{flex:0 1 116px}
+.linha-item .seg{min-width:0}
+.painel>.elo{align-self:flex-start}
+.vazio{grid-column:1/-1}
+.fim-lista{height:1px;width:100%;pointer-events:none}
+.filtros,.stephead,.stepfoot,.mission-foot,.mission-top,.dialogbar,.dados{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.filtros{flex-direction:row;flex-wrap:wrap;padding:20px}
+.filtros .campo{flex:1 1 200px;max-width:320px}
+.filtros [aria-pressed=true]{border-color:var(--ambar);color:var(--ambar)}
+.campo select{min-width:0;max-width:100%;cursor:pointer}
+.mission{padding:20px;gap:12px}
+.mission-photo{width:min(55%,180px)}.mission-photo .foto{width:100%}
+.mission .t-titulo button{display:block;font:inherit;text-transform:inherit;color:inherit;min-height:44px}
+.mission .linha-led{margin-top:auto}
+.mission[data-state=feitas] .mission-foot>.t-apoio{color:var(--mangue)}
+.mission-foot{flex-wrap:wrap}
+#reader{min-width:0}
+.ficha-cab{padding:24px;display:grid;grid-template-columns:minmax(100px,200px) minmax(0,1fr) auto;gap:24px;align-items:center}
+.ficha-cab .foto{width:100%}
+.ficha-cab .glifo{align-self:start}
+.ficha-etapa{gap:20px;padding-bottom:26px}
+.stephead{justify-content:flex-start}
+.stephead .secao-txt{min-width:0}
+.stephead .campo{flex:auto}
+.disclosure{padding:0;border-top:1px solid var(--aresta);color:var(--texto-2)}
+.disclosure summary{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:52px;cursor:pointer;font-weight:600;color:var(--texto);list-style:none}
+.disclosure summary::-webkit-details-marker{display:none}
+.disclosure summary>span{display:inline-flex;align-items:center;gap:8px}
+.disclosure[open]>summary>.ic:last-child{transform:rotate(180deg)}
+.disclosure>div{padding:0 0 16px}.disclosure p{margin:0 0 8px}
+.disclosure.solution summary{color:var(--lacre)}
+#outline [aria-current=step]{color:var(--ambar)}
+#noteText{height:auto;min-height:96px;width:100%;resize:vertical;padding:12px 0}
+button.gota,.dialogbar button{width:44px;height:44px}
+.shot{display:flex;flex-direction:column;gap:12px;padding:12px}
+.shot img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;border-radius:18px}
+.shot span{padding:0 4px 8px}
+dialog{width:min(560px,calc(100% - 24px));max-height:92dvh;color:var(--texto);font:400 15px/1.55 var(--f-texto);overflow:auto}
+dialog:not([open]){display:none}
+dialog.painel[open]{gap:16px;padding:24px}
+dialog::backdrop{background:color-mix(in srgb,var(--ceu) 78%,transparent)}
+dialog.painel{background-color:var(--ceu)}
+#picture{width:min(1080px,calc(100% - 24px))}
+#fullPhoto{display:block;width:100%;max-height:68dvh;object-fit:contain}
+#photoDesc,#importbody p{margin:0 0 12px}
+.modal-open{overflow:hidden}
+#toast{display:flex;align-items:center;gap:16px;position:fixed;bottom:20px;right:20px;z-index:1100;padding:12px 20px;max-width:calc(100% - 40px);color:var(--texto);background-color:var(--ceu)}
+@media(min-width:921px) and (max-height:730px){.rail{max-height:calc(100dvh - 40px);overflow:auto;scrollbar-width:thin}}
+@media(max-width:920px){
+  .cena{padding-bottom:calc(100px + env(safe-area-inset-bottom))}
+  .mobnav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));position:fixed;bottom:max(8px,env(safe-area-inset-bottom));inset-inline:12px;z-index:990;padding:4px;max-width:560px;margin:auto}
+  .mobnav .rail-item{padding:4px;gap:4px;flex-direction:column;justify-content:center;white-space:normal;font-size:13px;min-height:54px;color:var(--texto)}
+  .mobnav .rail-ic{width:24px;height:24px;border:0;background:none;box-shadow:none;color:inherit}
+  .mobnav .rail-conta{display:none}
+  #toast{bottom:calc(84px + env(safe-area-inset-bottom))}
+  .topo{gap:8px;padding:8px 12px}.dados{gap:8px}
+  .heroi-centro{gap:16px}.heroi-foto .t-cartaz{font-size:clamp(40px,6vw,56px)}
+  .heroi-painel{align-self:stretch}
+}
+@media(max-width:620px){
+  .conteudo{gap:24px}.palco{gap:16px}
+  .topo>.campo{flex:1 1 100%;max-width:none}
+  .dados{width:100%;justify-content:flex-end}.dados-rotulo{margin-right:auto}
+  .dados .btn-m{padding:0 12px}
+  .heroi{gap:20px}.heroi-topo{align-items:flex-start;gap:12px;padding-top:16px}
+  .heroi .t-neon{font-size:30px}.heroi .placa{font-size:16px;padding:0 16px}
+  .heroi-lado{gap:8px}
+  .heroi-foto .heroi-centro{align-items:flex-start;flex-direction:column-reverse}
+  .heroi-centro>.foto{width:128px;margin:0 0 4px}
+  .heroi-painel{padding:12px;gap:12px}.heroi-info{padding-right:0}
+  .heroi-painel .acoes{gap:8px}.heroi-painel .btn-sol,.heroi-painel .btn-vidro{padding-inline:16px;white-space:normal}
+  .heroi-painel .btn-sol{padding-right:8px}
+  .bilhete{flex-direction:column;mask:none}
+  .bilhete-corpo{gap:12px;padding:16px}.bilhete-corpo>.foto{width:72px}
+  .bilhete-canhoto{flex-direction:row;justify-content:space-between;width:100%;border-left:0;border-top:2px dashed var(--tinta-2);padding:8px 16px}
+  .porta-txt{max-width:60%}
+  .bilhete-titulo{font-size:24px}
+  .painel{padding:16px}.linha-item{gap:12px}
+  .linha-item>.foto{width:72px}.linha-item>.trilho{display:none}
+  .linha-item>.gota{width:32px;height:32px}
+  .ficha-cab{grid-template-columns:minmax(0,1fr) auto;gap:16px}
+  .ficha-cab>.foto{width:104px}.ficha-cab>.secao-txt{grid-column:1/-1;grid-row:2}.ficha-cab>.glifo{grid-column:2;grid-row:1}
+  .stepfoot{flex-wrap:wrap}.stephead .campo{padding:0 8px}
+  .filtros{align-items:stretch}.filtros .campo{max-width:none}
+  .t-titulo-s{overflow-wrap:anywhere}
+}
+
+.dialogbar .gota svg{width:20px;height:20px}
+
+/* Catálogos de campo */
+@media(min-width:921px){
+  .rail{gap:14px;max-height:calc(100dvh - 40px);overflow-y:auto;scrollbar-width:thin;scrollbar-color:var(--aresta) transparent}
+  #railBooks{gap:0}#railBooks .rail-item{min-height:44px}
+  #railBooks .rail-ic{width:32px;height:32px}
+}
+.acervo-cab{display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:24px;padding:20px 26px}
+.acervo-cab .secao-txt{max-width:64ch}
+.acervo-retrato{width:clamp(136px,21%,220px);flex:none}
+.acervo-cab .acervo-retrato img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:18px}
+.acervo-atalho{gap:10px;padding:20px;text-decoration:none;min-height:112px;justify-content:center}
+.acervo-atalho>.ic,.registro .t-rotulo{color:var(--ambar)}
+.acervo-atalho:hover h3,.acervo-atalho:hover h2{text-decoration:underline;text-underline-offset:4px}
+.acervo .acervo-abas{gap:8px}
+.acervo-abas [aria-current=page]{border-color:var(--ambar);color:var(--ambar)}
+.acervo-filtros{display:flex;gap:12px;flex-wrap:wrap}
+.acervo-filtros .campo{flex:1 1 220px;max-width:none}
+.acervo-contagem{margin:0}
+.acervo-grade{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,248px),1fr));align-items:start}
+.registro{overflow:hidden;min-width:0}
+.registro-corpo{display:flex;flex-direction:column;gap:8px;padding:18px}
+.registro h3{line-height:1.12;overflow-wrap:anywhere}
+.registro-check{display:flex;align-items:center;gap:8px;min-height:44px;width:fit-content;cursor:pointer;color:var(--texto);font-weight:600}
+.registro-check input{accent-color:var(--mangue);width:20px;height:20px;margin:0}
+.registro-check:has(:checked){color:var(--mangue)}
+.registro-detalhe summary{font-size:14px}
+.registro-detalhe>div{display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.registro-detalhe .disclosure{width:100%}
+.registro .acervo-foto{display:block;width:100%;background:var(--ceu);padding:8px}
+.registro .acervo-foto img{display:block;width:100%;height:134px;object-fit:contain}
+.acervo-foto:focus-visible{outline-offset:-4px}
+#catalogPhoto{width:min(760px,calc(100% - 24px))}
+#catalogImg{width:100%;height:min(52dvh,420px);object-fit:contain}
+@media(max-width:920px){
+ .mobnav{grid-template-columns:repeat(5,minmax(0,1fr));max-width:620px;inset-inline:6px}
+ .mobnav .rail-item{min-width:0;padding-inline:0;letter-spacing:-.02em}
+}
+@media(max-width:540px){
+ .mobnav .rail-item{font:700 14px/1 var(--f-display)}
+ .acervo-cab{gap:12px;padding:16px;align-items:flex-start}
+ .acervo-retrato{width:88px}
+ .acervo-grade{grid-template-columns:1fr}
+ .registro.com-foto{display:grid;grid-template-columns:minmax(82px,30%) minmax(0,1fr)}
+ .registro.com-foto .acervo-foto img{height:112px}
+ .registro.com-foto .acervo-foto{align-self:start;margin-top:12px;background:transparent}
+ .registro-corpo{padding:14px}
+}
+
+
+@media(min-width:921px){
+  .rail{overflow:hidden}
+  .rail>.marca,.rail>.partida{flex:none}
+  .rail-scroll{display:flex;flex-direction:column;gap:14px;min-height:0;overflow-y:auto;scrollbar-width:thin;scrollbar-color:var(--aresta) transparent}
+  .rail-scroll>*{flex:none}
+}
+
+.registro-revelar .acervo-foto{margin:0;padding:0;background:transparent}
+.registro-revelar .acervo-foto img{height:auto;max-height:220px}
+.registro-revelar summary{min-height:44px;gap:8px;justify-content:flex-start}
+.registro-revelar summary .ic:last-child{margin-left:auto}
+.partida-contas{display:grid}
+.partida-linha{display:grid;grid-template-columns:96px 1fr;align-items:center;gap:9px;width:100%;min-height:44px;color:var(--texto-2);font:500 13px/1.25 var(--f-texto);text-align:left}
+.partida-linha+.partida-linha{border-top:1px solid var(--aresta)}
+.partida-linha{padding-block:3px}
+.partida-linha .tambores{display:grid;width:100%;box-sizing:border-box;grid-template-columns:repeat(var(--casas),minmax(0,1fr))}
+.partida-linha .tambor{width:auto;min-width:0}
+.partida-linha .tambor-curto{font-size:16px;letter-spacing:-.03em}
+.partida-1 .tambor-fim{background:linear-gradient(180deg,#315a89,#89c9ff 50%,#315a89);color:var(--ceu)}
+.partida-2 .tambor-fim{background:linear-gradient(180deg,#875820,#ffd35e 50%,#875820);color:var(--ceu)}
+.partida-num{font:800 26px/1 var(--f-display);color:var(--texto);font-variant-numeric:tabular-nums}
+.partida-num small{font-size:.55em;font-weight:600}
+.partida-1 .partida-num,.partida-1>.ic{color:#89c9ff}
+.partida-2 .partida-num,.partida-2>.ic{color:#ffd35e}
+.metricas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.metrica{display:grid;gap:12px;align-content:start;text-align:left;color:var(--texto-2)}
+.metrica .partida-num{font-size:clamp(38px,4vw,64px)}
+.metrica:hover,.partida-linha:hover{color:var(--texto)}
+.bilhete-trocar{position:relative;display:inline-flex;align-items:center;gap:7px;min-height:44px;color:var(--tinta);font:600 14px var(--f-texto)}
+.bilhete-trocar:hover{text-decoration:underline}
+.bilhete-titulo{margin:0}
+#storePreview{width:min(520px,calc(100vw - 30px))}
+#storeMap{height:clamp(180px,38dvh,310px);width:100%;border-radius:18px;overflow:hidden}
+#storeActions{margin-top:12px}
+.registro-original{display:grid;align-content:start;justify-items:start;margin-block:4px}
+.registro-original .elo{min-height:44px}
+@media(max-width:600px){.metricas{gap:8px}.metrica{padding:12px 8px;border-radius:18px;gap:8px;font-size:12px}.metrica .partida-num{font-size:clamp(24px,7vw,38px)}}
+@media(min-width:921px) and (max-height:610px){.rail>.partida{padding:8px}.partida-linha{min-height:44px}.rail{gap:6px}}
+#catalogPhoto #catalogImg{object-fit:contain;display:block;width:100%;max-height:65dvh;height:auto;border-radius:18px}
+.porta.acervo-atalho{padding:0;min-height:144px;justify-content:flex-start}
+.acervo-atalho .porta-txt{max-width:68%;align-items:flex-start}
+.acervo-atalho .porta-txt>.ic{color:var(--ambar)}
+#catalogByline,#catalogLicense{margin-block:8px}
+#catalogLicense a{color:var(--texto);text-decoration:underline}

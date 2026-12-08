@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="dark"><meta name="theme-color" content="#090516"><title>Leônidas · GTA VI</title><style>@@STYLE@@</style></head>
+<body>@@ICONS@@
+<a class="skip" href="#main">Pular para o conteúdo</a>
+<div class="cena">
+<img class="cena-luz" id="sceneLight" alt="">
+<div class="cena-veu"></div>
+<div class="cena-brilho"></div>
+<img class="cena-palmas" src="@@PALMS@@" alt="">
+<img class="cena-palmas cena-palmas-b" src="@@PALMS@@" alt="">
+<div class="grao tx-grao"></div>
+<aside class="rail vidro">
+<a class="marca brand" href="#inicio" aria-label="Leônidas, início"><svg class="ic" width="46" height="46" viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="sol" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFA245"/><stop offset="1" stop-color="#FF5C93"/></linearGradient></defs><path d="M4 25a16 16 0 0 1 32 0z" fill="url(#sol)"/><rect x="1" y="28.5" width="38" height="2.6" rx="1.3" fill="#FF5C93"/><rect x="7" y="33.6" width="26" height="2.6" rx="1.3" fill="#FF5C93" opacity=".6"/></svg><span><span class="marca-nome">Leônidas</span><span class="marca-sub">ATLAS DE CAMPO</span></span></a>
+<div class="rail-scroll">
+<nav class="rail-nav" id="railnav" aria-label="Navegação principal"></nav>
+<div class="rail-colecoes"><p class="t-rotulo rail-rotulo">Catálogos</p><nav class="rail-nav" id="railBooks" aria-label="Catálogos de Leonida"></nav></div>
+<div class="rail-divisa"></div>
+<div>
+<p class="t-rotulo rail-rotulo">Minha lista</p>
+<nav class="rail-nav" id="railstatus" aria-label="Minha lista"></nav>
+</div>
+</div>
+<div class="partida">
+<p class="t-rotulo">Minha partida</p>
+<div class="partida-contas" id="odometer" aria-label="Progresso da partida"></div>
+</div>
+</aside>
+<div class="palco">
+<header class="topo vidro">
+<label class="campo"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg><input id="search" class="campo-entrada" type="search" placeholder="Buscar vivência, lugar ou personagem" aria-label="Buscar no atlas"></label>
+<div class="dados" role="group" aria-label="Meus dados"><span class="t-rotulo dados-rotulo">Meus dados</span><button class="btn-vidro btn-m" type="button" data-import="1"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m17 8-5-5-5 5"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/></svg>Importar</button><button class="btn-vidro btn-m" type="button" data-export="1"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg>Exportar</button></div>
+</header>
+<main class="conteudo" id="main" tabindex="-1"></main>
+</div></div>
+<nav class="mobnav vidro" id="mobnav" aria-label="Navegação no celular"></nav>
+<dialog id="mapSession" aria-labelledby="mapTitle"><header class="mapbar"><button type="button" id="mapBack" class="btn-vidro btn-m"></button><div class="mapheading"><small id="mapContext"></small><h2 id="mapTitle"></h2></div><button type="button" id="mapCenter" class="btn-vidro btn-m">Centralizar</button></header><div id="mapCanvas" aria-label="Mapa interativo de Leonida"></div><div class="mapbottom"><span id="mapStatus" role="status"></span><span>Cartografia · GTADB e colaboradores · CC BY 4.0</span></div></dialog>
+<dialog id="picture" class="painel vidro" aria-labelledby="photoTitle"><div class="dialogbar"><strong class="t-titulo" id="photoTitle"></strong><button class="gota" data-close="picture" aria-label="Fechar captura"><svg><use href="#i-x"/></svg></button></div><img id="fullPhoto" alt=""><p id="photoDesc"></p></dialog>
+<dialog id="catalogPhoto" class="painel vidro" aria-labelledby="catalogCredit"><div class="dialogbar"><strong id="catalogCredit" class="t-titulo-s"></strong><button class="gota" data-close="catalogPhoto" aria-label="Fechar imagem"><svg width="20" height="20" aria-hidden="true"><use href="#i-x"/></svg></button></div><img id="catalogImg" alt=""><p id="catalogByline" class="t-apoio"></p><p id="catalogLicense" class="t-apoio" hidden>Captura do jogo © Rockstar Games. Miniatura adaptada do <a href="https://github.com/fbritoferreira/gta6" rel="noopener noreferrer" target="_blank">Open GTA 6 Map</a> sob <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer" target="_blank">CC BY 4.0</a>.</p><a class="elo" id="catalogOrig" target="_blank" rel="noopener noreferrer">Ver na fonte ↗</a></dialog>
+<dialog id="confirmImport" class="painel vidro" aria-labelledby="confirmTitle"><div class="dialogbar"><strong class="t-titulo" id="confirmTitle">Importar progresso</strong><button class="gota" data-close="confirmImport" aria-label="Cancelar importação"><svg><use href="#i-x"/></svg></button></div><div class="importbody" id="importbody"></div></dialog>
+  <dialog id="storePreview" class="painel vidro" aria-labelledby="storeTitle"><div class="dialogbar"><h2 class="t-titulo-s" id="storeTitle"></h2><button type="button" class="gota" data-close="storePreview" aria-label="Fechar prévia do mapa"><svg class="ic" width="20" height="20" aria-hidden="true"><use href="#i-x"/></svg></button></div><p class="t-apoio" id="storeAddress"></p><div id="storeMap" role="img"></div><div id="storeActions"></div></dialog>
+  <input type="file" accept=".json,application/json" id="importFile" aria-label="Arquivo JSON de progresso" hidden><div id="toast" class="vidro-leve" hidden><span role="status" id="toastmsg"></span><button id="undo" class="btn-vidro btn-m" hidden>Desfazer</button></div>
+<script id="dataset" type="application/json">@@DATA@@</script><script>@@SCRIPT@@</script></body></html>

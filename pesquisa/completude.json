@@ -1,0 +1,2045 @@
+[
+  {
+    "id": "meta-trabalho",
+    "titulo": "O que entra no seu 100%",
+    "grupo": "100%",
+    "local": "Progresso › Estatísticas › Conclusão de 100%",
+    "resumo": "A tela liberada após os créditos contabiliza também o que você fez antes. São 35 metas. Estas 12 cobrem a campanha e os trabalhos.",
+    "etapas": [
+      {
+        "nome": "Campanha",
+        "pista": "Confira se o jogo registrou o fim da história.",
+        "solucao": "Chegue aos créditos. Se a lista de 100% já aparece, consulte nela a linha de conclusão da história."
+      },
+      {
+        "nome": "100 tarefas opcionais",
+        "pista": "As entregas de veículos também alimentam a conta.",
+        "solucao": "Complete quaisquer 100 tarefas. Inclua os pedidos de Moses e de Randy e os eventos indicados no mapa. Em vez de contar personagens, acompanhe o total em Estatísticas."
+      },
+      {
+        "nome": "39 operações de gangue",
+        "pista": "Veja o que falta no ícone amarelo antes de deixar o local.",
+        "solucao": "Conclua as 39, recolhendo todos os objetos-chave de cada endereço. Encoste o cursor no marcador para ler o total. A história sinaliza parte delas e as demais aparecem durante a exploração."
+      },
+      {
+        "nome": "22 serviços de banco",
+        "pista": "No mapa, aponte o cursor para cada agência.",
+        "solucao": "Conclua os 22 marcadores de Bank Jobs. Confira a gaveta e o cofre menor. As oito agências grandes têm também o objetivo de tesouraria (Vault). Em Roubos/Robberies, a ficha indica o que falta."
+      },
+      {
+        "nome": "7 casas de empréstimo",
+        "pista": "O filtro de roubos distingue esses ícones dos bancos.",
+        "solucao": "Conclua os sete trabalhos Payday Loan, disponíveis após Credit Check. Confira os objetivos internos indicados em cada marcador."
+      },
+      {
+        "nome": "34 vitrines",
+        "pista": "Há uma margem de uma loja nesta categoria.",
+        "solucao": "Complete 34 dos 35 marcadores Smash ’n’ Grab, que abrangem penhores e joalherias. Verifique no ícone se a coleta no interior também foi reconhecida."
+      },
+      {
+        "nome": "50 pequenos comércios",
+        "pista": "Escolha endereços distintos pelo filtro Stick Ups.",
+        "solucao": "Conclua 50 dos 91 pequenos comércios. Uma segunda visita ao mesmo estabelecimento não acrescenta outro endereço."
+      },
+      {
+        "nome": "US$ 100 mil em narcóticos",
+        "pista": "Reaproveite o que achou nas operações ou nos flamingos.",
+        "solucao": "Venda a receptadores mercadorias da categoria Narcotics até o valor acumulado chegar a US$ 100.000."
+      },
+      {
+        "nome": "US$ 100 mil em joias",
+        "pista": "Guarde as peças recolhidas nos trabalhos das joalherias.",
+        "solucao": "Entregue joias a um receptador até o contador da categoria indicar US$ 100.000."
+      },
+      {
+        "nome": "US$ 250 mil em notas marcadas",
+        "pista": "É uma categoria de mercadoria no seu inventário.",
+        "solucao": "Com o Dye Pack Jammer de Credit Check disponível, negocie as notas com seus contatos. O contador soma entregas até US$ 250.000 e coincide com Dez Centavos por Dólar."
+      },
+      {
+        "nome": "8 tesourarias",
+        "pista": "Alguns bancos têm um objetivo a mais na ficha.",
+        "solucao": "Faça a tarefa opcional That’s Where the Money Is… e conclua a tesouraria dos oito bancos grandes. A tutoria do jogo apresenta a dinâmica específica. Confira oito locais distintos no mapa."
+      },
+      {
+        "nome": "US$ 200 mil em veículos",
+        "pista": "Os pedidos da lista de Randy também rendem dinheiro para esta linha.",
+        "solucao": "Entregue veículos a Moses, a Pay ’n’ Spray ou a Randy, conforme a aceitação indicada pelo jogo. Some US$ 200.000 em vendas. O valor recebido varia conforme o modelo e seu estado."
+      }
+    ],
+    "premio": "A Long Road exige todas as 35 linhas da checklist do jogo.",
+    "leitura": "Os trabalhos podem ser intercalados com exploração. Um jogador que obteve a platina começou por eles para pagar garagens e registros.",
+    "fontes": [
+      {
+        "nome": "Metas e condições · PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+      },
+      {
+        "nome": "Checklist de jogadores · r/Trophies",
+        "url": "https://www.reddit.com/r/Trophies/comments/1y8uygf/gta_6_a_long_road_100_checklist/"
+      },
+      {
+        "nome": "Relato de platina · r/Trophies",
+        "url": "https://www.reddit.com/r/Trophies/comments/1ye7mtv/grand_theft_auto_vi_just_got_the_gta_6_platinum/"
+      },
+      {
+        "nome": "Operações de gangue · mapa ou guia",
+        "url": "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/"
+      },
+      {
+        "nome": "Bancos e cofres · mapa ou guia",
+        "url": "https://www.powerpyx.com/gta-6-all-bank-jobs-locations-bank-vaults/"
+      },
+      {
+        "nome": "Lojas de empréstimos · mapa ou guia",
+        "url": "https://www.powerpyx.com/gta-6-all-payday-loans-jobs-locations/"
+      },
+      {
+        "nome": "Joalherias e penhores · mapa ou guia",
+        "url": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
+      }
+    ],
+    "evidencia": "Guia consultado"
+  },
+  {
+    "id": "meta-colecoes",
+    "titulo": "Coleções que movem a porcentagem",
+    "grupo": "100%",
+    "local": "Progresso › Coleções",
+    "resumo": "Nove metas têm limites diferentes. Em algumas, repetir uma peça só rende um duplicado. Em outras, os dois protagonistas podem contribuir no mesmo lugar.",
+    "etapas": [
+      {
+        "nome": "5 conjuntos de Kenton",
+        "pista": "O contato KR marca grupos de busca no mar.",
+        "solucao": "Conclua 5 dos 7 conjuntos de tesouros, entregando os achados a Kenton. Consulte Coleções › Tesouros de Kenton. Para o troféu do personagem, continue até a missão final dele."
+      },
+      {
+        "nome": "15 álbuns de cartas",
+        "pista": "Abra os álbuns e veja quais têm menos espaços vazios.",
+        "solucao": "Complete 15 dos 18 conjuntos. Cada variante de cor pode ocupar um espaço próprio. Vender a carta depois de registrada preserva a descoberta. Para três álbuns já há um troféu."
+      },
+      {
+        "nome": "100 leituras WAiNK",
+        "pista": "A pé, repare nas notificações perto de objetos escaneáveis.",
+        "solucao": "Use o aplicativo em 100 dos 108 locais. Há 31 marcos, 35 curiosidades, 23 esculturas, 4 outdoors Peewees e 15 inscrições No Flusher. Modelos de veículos usam outro contador."
+      },
+      {
+        "nome": "33 achados submersos",
+        "pista": "Tesouros entregues e descobertas submersas têm abas diferentes.",
+        "solucao": "Visite os 33 pontos de Underwater Discoveries. Confira a aba de exploração a cada sessão de mergulho, mesmo que já tenha concluído cinco grupos de Kenton."
+      },
+      {
+        "nome": "30 publicações",
+        "pista": "Inclua também as caixas de troca de livros.",
+        "solucao": "Registre 30 de 34: há 27 revistas, livros e quadrinhos e 7 Book Swaps. Cópias idênticas de uma publicação só contam uma vez."
+      },
+      {
+        "nome": "15 meditações",
+        "pista": "Seu menu mostra “Aprendam a meditar juntos” com a exigência de parceiro.",
+        "solucao": "Reúna Jason e Lucia e faça essa introdução se o marcador estiver aberto. Vá aos locais roxos em dupla, alternando quem lidera onde o jogo registra ambos. A checklist pede 15 de 18 registros. O troféu tem sua própria regra. Na captura 06 enviada por você, o marcador informa “Requer parceiro”."
+      },
+      {
+        "nome": "100 flamingos",
+        "pista": "Observe o bico antes de gastar tempo com uma peça decorativa.",
+        "solucao": "Destrua 100 dos 125 flamingos com bico preto e branco. A verificação está em Coleções › Exploração. Os pacotes que caem também podem ser vendidos."
+      },
+      {
+        "nome": "2 playlists",
+        "pista": "Ao circular em Vice City, procure cartazes dentro de lojas e clubes.",
+        "solucao": "Para The Sniper of La Perle, leia no WAiNK os cartazes em Aunt Zola’s Soul Food, TWA Ponya Tattoo, Drip Drops e no estúdio do segundo andar do Jack of Hearts. Para The Vault Radio, use o cartaz vermelho dentro da entrada do The Vault em Downtown."
+      },
+      {
+        "nome": "70 estilos",
+        "pista": "Relógios de luxo e páginas de revistas contribuem para a mesma meta.",
+        "solucao": "Descubra 70 dos 79 estilos. O conjunto reúne 13 estilos de Jason, 15 de Lucia, 17 tatuagens de revista e 34 relógios. Verifique a lista antes de comprar ou procurar outra cópia."
+      }
+    ],
+    "premio": "As duas playlists ficam disponíveis no áudio do jogo. Os relógios também liberam dois comandos de tempo.",
+    "leitura": "O guia de meditação documenta uma alternativa para quem perdeu a varanda no início. Seu próprio menu mostra esse encontro disponível.",
+    "fontes": [
+      {
+        "nome": "Metas e condições · PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+      },
+      {
+        "nome": "Checklist de jogadores · r/Trophies",
+        "url": "https://www.reddit.com/r/Trophies/comments/1y8uygf/gta_6_a_long_road_100_checklist/"
+      },
+      {
+        "nome": "Meditação e ponto alternativo · PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/"
+      },
+      {
+        "nome": "Tesouros de Kenton · mapa ou guia",
+        "url": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+      },
+      {
+        "nome": "Álbuns de cartas · mapa ou guia",
+        "url": "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/"
+      },
+      {
+        "nome": "Leituras WAiNK · mapa ou guia",
+        "url": "https://www.powerpyx.com/gta-6-all-waink-scan-locations/"
+      },
+      {
+        "nome": "Achados submersos · mapa ou guia",
+        "url": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+      },
+      {
+        "nome": "Publicações · mapa ou guia",
+        "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+      },
+      {
+        "nome": "Pontos de troca de livros · mapa ou guia",
+        "url": "https://www.powerpyx.com/gta-6-all-book-swap-locations/"
+      },
+      {
+        "nome": "Locais de meditação · mapa ou guia",
+        "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/"
+      },
+      {
+        "nome": "Flamingos · mapa ou guia",
+        "url": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+      },
+      {
+        "nome": "Playlists · mapa ou guia",
+        "url": "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/"
+      },
+      {
+        "nome": "Estilos · mapa ou guia",
+        "url": "https://www.powerpyx.com/gta-6-all-styles-locations/"
+      },
+      {
+        "nome": "Relógios · mapa ou guia",
+        "url": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+      }
+    ],
+    "evidencia": "Guia consultado"
+  },
+  {
+    "id": "meta-lazer",
+    "titulo": "Esportes, corridas e desafios",
+    "grupo": "100%",
+    "local": "Progresso › Atividades / Desafios",
+    "resumo": "Onze metas cobrem desde uma visita ao fliperama até circuitos que exigem ouro em todas as provas.",
+    "etapas": [
+      {
+        "nome": "30 vitórias em corridas distintas",
+        "pista": "Escolha novas provas pelo filtro de corrida.",
+        "solucao": "Vença 30 das 40 corridas únicas. A linha de desafios cronometrados é separada. Consulte Atividades › Corridas por grupo."
+      },
+      {
+        "nome": "10 ouros em desafios de corrida",
+        "pista": "Olhe a medalha no canto da ficha antes de repetir.",
+        "solucao": "Ganhe ouro em 10 dos 13 desafios de tempo ou pontuação. Você pode deixar as três provas mais difíceis para depois."
+      },
+      {
+        "nome": "42 ouros no estande",
+        "pista": "Griffin e Rodgers Ranch possuem séries distintas.",
+        "solucao": "Compre o passe de US$ 5 no balcão de cada estande. Alcance ouro em cada variante dos dois locais até ter 42 ouros, conferindo Progresso › Atividades › Estandes."
+      },
+      {
+        "nome": "4 videogames experimentados",
+        "pista": "Há três na TV de casa e um jogo de máquina.",
+        "solucao": "Inicie Tenebrae Lux, Street Trash III e Time Jackers Rewind em casa. Jogue Bang For Your Buck num fliperama. Basta iniciar cada jogo para esta meta. Mestre do Joystick exige terminar um deles."
+      },
+      {
+        "nome": "5 adversários de sinuca",
+        "pista": "Experimente outro bar quando já tiver vencido a pessoa daquele local.",
+        "solucao": "Vença cinco dos sete adversários distintos. Consulte Atividades › Esportes › Sinuca e o índice de locais."
+      },
+      {
+        "nome": "2 campos de minigolfe",
+        "pista": "Verifique se o nome da atividade diz minigolfe.",
+        "solucao": "Jogue em dois entre King Gator Adventure Golf, Frontier Adventure Golf e Dino Golf Challenge. Os campos convencionais têm outro registro."
+      },
+      {
+        "nome": "90 cestas distintas",
+        "pista": "Comece pelas praças que já aparecem na lupa do mapa.",
+        "solucao": "Marque pelo menos uma cesta em 90 dos 100 aros de Leonida. Atividades › Basquete registra locais. Um desafio adicional pede os 100."
+      },
+      {
+        "nome": "42 provas de drone",
+        "pista": "Abra o filtro Top Fun Drones e escolha uma pista nova.",
+        "solucao": "Há três provas em cada um de 14 locais. Faça o tempo de referência nas duas primeiras para abrir a terceira. Na terceira basta cruzar a chegada para esta checklist."
+      },
+      {
+        "nome": "300 acrobacias distintas",
+        "pista": "Misture as quatro categorias ao viajar.",
+        "solucao": "Das 397 oportunidades, há 130 Saltos Acrobáticos, 202 Pontes Aéreas, 40 Voos de Faca e 25 Base Jumps. Combine 300 como quiser. A lupa do mapa lista locais e o menu Atividades detalha por região. O troféu chega aos 250."
+      },
+      {
+        "nome": "70 desafios",
+        "pista": "Use o visto de concluído em cada linha das oito categorias.",
+        "solucao": "Faça quaisquer 70 dos 80 desafios. Cada família tem dez. Oito famílias inteiras são exigidas só se quiser liberar o jato Lazer."
+      },
+      {
+        "nome": "15 listas de Bret",
+        "pista": "Jogue como Jason e procure a mensagem de Bret após Coffee Break.",
+        "solucao": "Faça Veteran Hunted. Use o Target Deck para identificar o pedido corrente e cumpra as 15 listas seguindo as condições do próprio contato. Há também um troféu por um animal único."
+      }
+    ],
+    "premio": "A faixa de 300 manobras vai além do troféu. Fazer 70 desafios cobre também Só Mais Uma Coisa.",
+    "leitura": "Um platinador relata ter usado o pequeno Sea Sparrow nas pontes e escolhido saltos para completar o restante. A rota é uma opção para quem prefere pilotagem a saltos de paraquedas.",
+    "fontes": [
+      {
+        "nome": "Metas e condições · PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+      },
+      {
+        "nome": "Checklist de jogadores · r/Trophies",
+        "url": "https://www.reddit.com/r/Trophies/comments/1y8uygf/gta_6_a_long_road_100_checklist/"
+      },
+      {
+        "nome": "Relato de platina · r/Trophies",
+        "url": "https://www.reddit.com/r/Trophies/comments/1ye7mtv/grand_theft_auto_vi_just_got_the_gta_6_platinum/"
+      },
+      {
+        "nome": "Corridas · mapa ou guia",
+        "url": "https://www.powerpyx.com/gta-6-all-unique-race-locations-racing-activities/"
+      },
+      {
+        "nome": "Desafios de corrida · mapa ou guia",
+        "url": "https://www.powerpyx.com/gta-6-all-race-challenge-locations-gold-medals/"
+      },
+      {
+        "nome": "Estandes de tiro · mapa ou guia",
+        "url": "https://www.powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges/"
+      },
+      {
+        "nome": "Videogames · mapa ou guia",
+        "url": "https://www.powerpyx.com/gta-6-all-video-game-locations/"
+      },
+      {
+        "nome": "Sinuca · mapa ou guia",
+        "url": "https://www.powerpyx.com/gta-6-all-pool-opponent-locations/"
+      },
+      {
+        "nome": "Minigolfe · mapa ou guia",
+        "url": "https://www.powerpyx.com/gta-6-all-golf-course-locations/"
+      },
+      {
+        "nome": "Cestas de basquete · mapa ou guia",
+        "url": "https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/"
+      },
+      {
+        "nome": "Pistas de drone · mapa ou guia",
+        "url": "https://www.powerpyx.com/gta-6-all-top-fun-drone-race-time-trial-locations/"
+      },
+      {
+        "nome": "Saltos Acrobáticos · mapa ou guia",
+        "url": "https://www.powerpyx.com/gta-6-all-stunt-jump-locations/"
+      },
+      {
+        "nome": "Pontes Aéreas · mapa ou guia",
+        "url": "https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/"
+      },
+      {
+        "nome": "Voos de Faca · mapa ou guia",
+        "url": "https://www.powerpyx.com/gta-6-all-knife-flight-locations/"
+      },
+      {
+        "nome": "Base Jumps · mapa ou guia",
+        "url": "https://www.powerpyx.com/gta-6-all-base-jump-locations/"
+      },
+      {
+        "nome": "Desafios · mapa ou guia",
+        "url": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+      },
+      {
+        "nome": "Listas de Bret · mapa ou guia",
+        "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/"
+      }
+    ],
+    "evidencia": "Guia consultado"
+  },
+  {
+    "id": "meta-descobertas",
+    "titulo": "Modelos, arsenal e fauna",
+    "grupo": "100%",
+    "local": "Progresso › Veículos / Armas / Animais",
+    "resumo": "As últimas três linhas contam descobertas. Uma variação visual pode aparecer no catálogo sem avançar a meta de modelos básicos.",
+    "etapas": [
+      {
+        "nome": "200 modelos básicos",
+        "pista": "Escaneie também motos, barcos e aeronaves.",
+        "solucao": "Abra o WAiNK e examine 200 dos 277 modelos básicos de veículo. Consulte a linha Base Model Vehicles no contador de 100% ao comparar sua garagem com o catálogo."
+      },
+      {
+        "nome": "50 armas de série",
+        "pista": "Use a categoria Standard Issue no catálogo.",
+        "solucao": "Registre 50 das 66 armas de série. O total publicado é de 53 armas de fogo, 9 corpo a corpo e 4 explosivos. Variantes especiais têm outra categoria."
+      },
+      {
+        "nome": "100 animais estudados",
+        "pista": "Leve os binóculos em passeios por praias, parques e bairros.",
+        "solucao": "Estude 100 das 255 entradas. Mantenha o animal em foco até o nome registrar. Raças de cães e gatos são entradas distintas. Para esta meta basta observar."
+      }
+    ],
+    "premio": "Com as 35 linhas preenchidas, o jogo concede Uma Longa Estrada.",
+    "leitura": "A descoberta e a propriedade são contadores diferentes. Você pode avançar no catálogo de veículos apenas observando-os com o aplicativo.",
+    "fontes": [
+      {
+        "nome": "Metas e condições · PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+      },
+      {
+        "nome": "Checklist de jogadores · r/Trophies",
+        "url": "https://www.reddit.com/r/Trophies/comments/1y8uygf/gta_6_a_long_road_100_checklist/"
+      },
+      {
+        "nome": "Relato de platina · r/Trophies",
+        "url": "https://www.reddit.com/r/Trophies/comments/1ye7mtv/grand_theft_auto_vi_just_got_the_gta_6_platinum/"
+      },
+      {
+        "nome": "Catálogo de modelos · mapa ou guia",
+        "url": "https://www.powerpyx.com/gta-6-all-vehicles-cars/"
+      },
+      {
+        "nome": "Catálogo de armas · mapa ou guia",
+        "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+      },
+      {
+        "nome": "Catálogo de fauna · mapa ou guia",
+        "url": "https://www.powerpyx.com/gta-6-all-animals/"
+      }
+    ],
+    "evidencia": "Guia consultado"
+  },
+  {
+    "id": "trofeus-exploracao",
+    "titulo": "A cidade, os esportes e a coleção",
+    "grupo": "Troféus",
+    "local": "Lista da plataforma › Atividades e exploração",
+    "resumo": "Um troféu pode sair antes de a linha correspondente dos 100% estar completa. Confira os requisitos individuais.",
+    "etapas": [
+      {
+        "nome": "Vício Tem Preço! · Vice Got a Price!",
+        "pista": "Confira as demais conquistas da plataforma.",
+        "solucao": "Platina no PS5, 0G no Xbox. Desbloqueie as outras 54 conquistas do modo história. No Xbox o reconhecimento equivalente vale 0G."
+      },
+      {
+        "nome": "Uma Longa Estrada · A Long Road",
+        "pista": "Abra Estatísticas depois dos créditos.",
+        "solucao": "Ouro no PS5, 100G no Xbox. Complete as 35 metas do menu de 100%. Os segredos fora dessa lista podem continuar a ser visitados."
+      },
+      {
+        "nome": "Manobras Astutas · Cunning Stunts",
+        "pista": "As quatro categorias de manobra compartilham este total.",
+        "solucao": "Prata no PS5, 40G no Xbox. Faça 250 acrobacias distintas. Os 100% pedem 300."
+      },
+      {
+        "nome": "Mestre de Nada · Master of None",
+        "pista": "Varie as atividades que aparecem no mapa.",
+        "solucao": "Bronze no PS5, 20G no Xbox. Experimente pesca, caça, golfe, tiro ao alvo, sinuca, basquete, videogame, corrida e uma acrobacia. Verifique o progresso pelos nove tipos."
+      },
+      {
+        "nome": "O Atirador · The Shootist",
+        "pista": "Consulte os dois estandes.",
+        "solucao": "Prata no PS5, 40G no Xbox. Obtenha os 42 ouros entre Griffin e Rodgers Ranch. Cada variante de prova tem sua medalha."
+      },
+      {
+        "nome": "Diversão Máxima · Top Fun",
+        "pista": "Faça pelo menos uma vitória por local.",
+        "solucao": "Bronze no PS5, 15G no Xbox. Vença uma corrida Top Fun Drone em cada um dos 14 locais. Para os 100%, avance nas três provas de cada pista."
+      },
+      {
+        "nome": "Ganhe Grana, Não Elogios · Earn Cash, Not Kudos",
+        "pista": "Varie as pistas em que termina em primeiro.",
+        "solucao": "Bronze no PS5, 20G no Xbox. Vença 20 corridas diferentes. A checklist geral pede 30."
+      },
+      {
+        "nome": "Mordeu a Isca · Baited My Tackle",
+        "pista": "Confira os convites de Cal.",
+        "solucao": "Bronze no PS5, 10G no Xbox. Aceite o desafio de pesca anunciado por Cal a oeste de Key Lento e vença. Surge depois de Feng Shui."
+      },
+      {
+        "nome": "Mestre do Joystick · Stick Fiddler",
+        "pista": "Escolha o videogame de que mais gostou.",
+        "solucao": "Bronze no PS5, 10G no Xbox. Termine todos os níveis de um dos quatro videogames. Só iniciar o jogo basta para a linha dos 100%, mas este troféu requer a conclusão de um."
+      },
+      {
+        "nome": "Estranhos e Malucos · Strangers & Freaks",
+        "pista": "Observe o contador da plataforma antes e depois da última etapa de um arco.",
+        "solucao": "Prata no PS5, 30G no Xbox. Complete oito linhas válidas. O roteiro da PowerPyx cita Kirk, Kyle, Alvan, Yago, Pilot Pete, Merle, Freddie e Papa Audacity. No Reddit, Dodos Rising contou para alguns e não para outros. Missões de personagens com troféus próprios podem ter outro contador."
+      },
+      {
+        "nome": "Atitude Mental Positiva · Positive Mental Attitude",
+        "pista": "Seu menu já oferece “Aprendam a meditar juntos”.",
+        "solucao": "Bronze no PS5, 10G no Xbox. Faça a introdução em dupla e os pontos roxos com Jason e Lucia. Depois dos pontos anteriores surge o último no círculo de pedras de Mount Kalaga. A varanda opcional da casa do Jason no capítulo 1 é dispensável segundo o guia dedicado."
+      },
+      {
+        "nome": "Não Toque no Meu Baralho · Don’t Touch My Deck",
+        "pista": "Complete integralmente os álbuns mais adiantados.",
+        "solucao": "Prata no PS5, 30G no Xbox. Preencha três álbuns de cartas. O rastreador de 100% pede quinze coleções completas."
+      },
+      {
+        "nome": "Seu WAiNKer! · You WAiNKer!",
+        "pista": "Procure notificações ao passar a pé perto de marcos.",
+        "solucao": "Prata no PS5, 30G no Xbox. Leia 100 locais com o WAiNK. Inclua esculturas, curiosidades, outdoors e tags no percurso."
+      },
+      {
+        "nome": "Só Mais Uma Coisa · One Last Thing",
+        "pista": "Consulte o visto de conclusão em Desafios.",
+        "solucao": "Bronze no PS5, 5G no Xbox. Feche 50 dos 80 desafios. Faltam depois mais 20 para o limiar de 100%."
+      },
+      {
+        "nome": "O Estado da Diversão · The Goodtime State",
+        "pista": "Abra o mapa e procure trechos ainda encobertos.",
+        "solucao": "Bronze no PS5, 20G no Xbox. Revele todo o mapa de Leonida. Um voo pelos trechos com neblina é a rota que o guia recomenda."
+      }
+    ],
+    "premio": "A lista combina 1 platina, 2 ouros, 6 pratas e 46 bronzes. Os 55 itens somam 1.000G no Xbox.",
+    "leitura": "A lista de troféus pertence à plataforma. No jogo, a porcentagem de história e o painel de 35 objetivos têm funções próprias.",
+    "fontes": [
+      {
+        "nome": "Roteiro de troféus · PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+      },
+      {
+        "nome": "Nomes em português e Gamerscore · Game Overdrive",
+        "url": "https://gameoverdrive.com.br/gta-6-veja-lista-completa-trofeus-conquistas/"
+      },
+      {
+        "nome": "Lista de conquistas · The Leonida",
+        "url": "https://theleonida.com/checklists/trophies-achievements"
+      },
+      {
+        "nome": "Checklist de jogadores · r/Trophies",
+        "url": "https://www.reddit.com/r/Trophies/comments/1y8uygf/gta_6_a_long_road_100_checklist/"
+      },
+      {
+        "nome": "Meditação e ponto alternativo · PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/"
+      },
+      {
+        "nome": "Contadores divergentes · r/Trophies",
+        "url": "https://www.reddit.com/r/Trophies/comments/1y458ut/gta_vi_does_anyone_know_which_stranger_and_freaks/"
+      }
+    ],
+    "evidencia": "Guia consultado"
+  },
+  {
+    "id": "trofeus-trabalhos",
+    "titulo": "Trabalhos e propriedade",
+    "grupo": "Troféus",
+    "local": "Vice City e demais condados",
+    "resumo": "Estas conquistas envolvem a parceria, veículos, compras e os trabalhos do mapa.",
+    "etapas": [
+      {
+        "nome": "Quentes Juntos · Hot Together",
+        "pista": "Chame seu parceiro antes de iniciar uma atividade.",
+        "solucao": "Bronze no PS5, 20G no Xbox. Escape com Jason e Lucia de uma busca de quatro estrelas e saia também da área de calor indicada em vermelho no mapa do jogo."
+      },
+      {
+        "nome": "Terapia de Compras · Retail Therapy",
+        "pista": "Planeje três comércios próximos e mantenha a dupla junta.",
+        "solucao": "Bronze no PS5, 20G no Xbox. Faça três Stick Ups seguidos com a dupla sem perder a procura entre eles. A notificação pode chegar com atraso depois que saem da terceira loja."
+      },
+      {
+        "nome": "Máquina Boa · Whip It Good",
+        "pista": "Procure modelos diferentes nos arredores dos seus destinos.",
+        "solucao": "Bronze no PS5, 20G no Xbox. Descubra 100 veículos. Escaneá-los pelo WAiNK avança o contador, mesmo que você não os registre na garagem."
+      },
+      {
+        "nome": "Pistoleiro · Gunslinger",
+        "pista": "Observe a barra roxa de Foco de Combate.",
+        "solucao": "Bronze no PS5, 10G no Xbox. Derrube cinco inimigos do jogo durante uma única ativação de Foco de Combate. O guia recomenda verificar antes o nível do atributo."
+      },
+      {
+        "nome": "Ladrão Sorrateiro · Sneakthief",
+        "pista": "Leia as opções de interação da joalheria após as missões de Yasmani.",
+        "solucao": "Bronze no PS5, 10G no Xbox. Conclua discretamente a atividade de joalheria sem ser detectado. O jogo libera o gadget Snap Gun em Yasmani’s Jewelry Jobs. Confira na ficha do trabalho se concluiu os objetivos."
+      },
+      {
+        "nome": "Saque Máximo · Maximum Withdrawal",
+        "pista": "Compare as tesourarias já registradas no mapa.",
+        "solucao": "Prata no PS5, 40G no Xbox. Complete cinco trabalhos de cofre grande e escape. A introdução é a tarefa opcional That’s Where the Money Is…"
+      },
+      {
+        "nome": "Uma Jogada Blitz Clássica · A Classic Blitz Play",
+        "pista": "Fique atento ao evento de carro-forte na estrada.",
+        "solucao": "Bronze no PS5, 10G no Xbox. Conclua o evento de roubo de carro-forte dentro do jogo e saia da área de calor para receber a conquista."
+      },
+      {
+        "nome": "Controle de Pragas · Pest Control",
+        "pista": "O menu de gangues registra quais organizações você já visitou.",
+        "solucao": "Bronze no PS5, 20G no Xbox. Conclua uma operação de cada uma das nove gangues. Para essa conquista não é necessário completar todas as 39."
+      },
+      {
+        "nome": "Dez Centavos por Dólar · Dime on the Dollar",
+        "pista": "Notas marcadas têm uma linha própria no inventário.",
+        "solucao": "Bronze no PS5, 20G no Xbox. Entregue notas marcadas aos receptadores até totalizar US$ 250.000. O jogo acumula o valor de várias entregas."
+      },
+      {
+        "nome": "Mime-se · Treat Yo Self",
+        "pista": "Confira o gasto total antes de comprar algo só para o contador.",
+        "solucao": "Bronze no PS5, 15G no Xbox. Gaste US$ 100.000 em lojas. Modificações de veículos, lojas de roupa e tatuagens são exemplos de despesas aceitas."
+      },
+      {
+        "nome": "Caixinhas · Little Boxes",
+        "pista": "Abra o aplicativo imobiliário no celular.",
+        "solucao": "Bronze no PS5, 15G no Xbox. Compre as oito propriedades de garagem oferecidas para venda. As garagens recebidas por história ou recompensa são outra categoria."
+      },
+      {
+        "nome": "Na Hora · On the Spot",
+        "pista": "Confira se há vagas antes de levar o próximo veículo.",
+        "solucao": "Bronze no PS5, 15G no Xbox. Registre dez veículos no Scooter Bros via Moses ou Pay ’n’ Spray. Use o comando Register da oficina e verifique o espaço disponível."
+      }
+    ],
+    "premio": "Os patamares de veículos, gangues e cofres se sobrepõem a várias metas da checklist.",
+    "leitura": "Ao registrar um raro, você também avança o contador do Scooter Bros. Apenas descobrir o modelo já ajuda em Máquina Boa.",
+    "fontes": [
+      {
+        "nome": "Roteiro de troféus · PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+      },
+      {
+        "nome": "Nomes em português e Gamerscore · Game Overdrive",
+        "url": "https://gameoverdrive.com.br/gta-6-veja-lista-completa-trofeus-conquistas/"
+      },
+      {
+        "nome": "Lista de conquistas · The Leonida",
+        "url": "https://theleonida.com/checklists/trophies-achievements"
+      }
+    ],
+    "evidencia": "Guia consultado"
+  },
+  {
+    "id": "trofeus-pessoas",
+    "titulo": "Seis pessoas, seis conquistas",
+    "grupo": "Troféus",
+    "local": "Missões opcionais de personagens",
+    "resumo": "Os nomes das missões finais e o que elas desbloqueiam ficam dentro da solução de cada pessoa.",
+    "etapas": [
+      {
+        "nome": "Andy",
+        "pista": "Entre com Lucia e confira as mensagens de Belville.",
+        "solucao": "Caminho da Reabilitação · Road to Rehabilitation. Bronze no PS5, 15G no Xbox. Após o contato de Andy no capítulo 3, faça a sequência da Cellerica e conclua Puff Puff Pass."
+      },
+      {
+        "nome": "Kenton",
+        "pista": "Procure KR em Key Lento e acompanhe o telefone de Jason.",
+        "solucao": "Isso Não Foi um Acidente de Barco · This Was No Boat Accident. Bronze no PS5, 15G no Xbox. Entregue os conjuntos que ele pede, volte à loja após o aviso e conclua Maritime Dispute. Cinco conjuntos satisfazem uma meta de 100%, mas este troféu exige a missão final."
+      },
+      {
+        "nome": "Billy",
+        "pista": "Volte ao clube de lama em Kelly County.",
+        "solucao": "O Cavaleiro Solitário · The Lone Rider. Bronze no PS5, 15G no Xbox. Depois de Coffee Break, siga os convites desde Thrillbillies até Hometown Heroes, quinto trabalho da linha."
+      },
+      {
+        "nome": "Randy",
+        "pista": "Veja os modelos na lista de desejos.",
+        "solucao": "Oferta e Demanda · Supply & Demand. Bronze no PS5, 20G no Xbox. Entregue os 16 veículos pedidos, acompanhe os serviços especiais liberados e termine Delivery Day."
+      },
+      {
+        "nome": "Tyrone",
+        "pista": "Veja os ícones roxos como Jason.",
+        "solucao": "Gira Essa Aqui! · Spin On This!. Bronze no PS5, 15G no Xbox. Após Here, Kitty Kitty, faça Take Out Kitty Litter e o trabalho final Spin On This. Confira o telefone de Jason entre eles."
+      },
+      {
+        "nome": "Bret",
+        "pista": "Há pedidos especiais fora da caça comum.",
+        "solucao": "Caça Liberada · Fair Game. Bronze no PS5, 15G no Xbox. Como Jason, complete o pedido de um animal único de Bret. Nas dicas Snapmatic ele pede foto e ligação para a coleta. Os últimos alvos das listas também podem liberar o troféu."
+      }
+    ],
+    "premio": "Cada personagem tem sua própria conquista de bronze.",
+    "leitura": "O troféu de Bret pode chegar antes de completar as 15 listas de alvos.",
+    "fontes": [
+      {
+        "nome": "Roteiro de troféus · PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+      },
+      {
+        "nome": "Nomes em português e Gamerscore · Game Overdrive",
+        "url": "https://gameoverdrive.com.br/gta-6-veja-lista-completa-trofeus-conquistas/"
+      },
+      {
+        "nome": "As 15 listas de Bret · PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/"
+      }
+    ],
+    "evidencia": "Guia consultado"
+  },
+  {
+    "id": "trofeus-secretos",
+    "titulo": "Dez conquistas escondidas",
+    "grupo": "Troféus",
+    "local": "Leonida",
+    "resumo": "Cada pista identifica um lugar ou atividade para experimentar. Abra a solução para ver o título e a condição exata.",
+    "etapas": [
+      {
+        "nome": "Uma passagem pelo aeroporto",
+        "pista": "Procure uma aeronave estacionada junto a um portão de embarque.",
+        "solucao": "Prenda-me Se For Capaz · Catch Me If You Can. Bronze no PS5, 10G no Xbox. No VCIA, use o avião de passageiros acoplado à ponte nos portões E3/E4. Decole no jogo e afaste-se cerca de 1 km do aeroporto."
+      },
+      {
+        "nome": "O veículo de Mile Zero",
+        "pista": "O jogo tem um modelo militar próprio em Mariana County.",
+        "solucao": "Tanque Desafiador · Challenging Tank. Bronze no PS5, 10G no Xbox. Use o tanque Rhino em Mile Zero Air Station e conclua a ação de combate do veículo até surgir a conquista."
+      },
+      {
+        "nome": "Uma bebida com vista",
+        "pista": "Veja o que o terraço de Ocean Beach oferece.",
+        "solucao": "No Princípio… · In The Beginning…. Bronze no PS5, 5G no Xbox. No Ocean View Rooftop Bar, compre um Apple Martini e beba junto ao balcão."
+      },
+      {
+        "nome": "A vitrine clássica",
+        "pista": "Observe o modelo e a cor na concessionária do sul de Vice City.",
+        "solucao": "Crime Capital · Capital Offense. Bronze no PS5, 5G no Xbox. Com o Key Cloner já liberado, use o Banshee azul do showroom para sair pela vitrine e siga mais alguns metros."
+      },
+      {
+        "nome": "Os bastidores do boliche",
+        "pista": "O nome remete a uma operação do mapa.",
+        "solucao": "Bora Jogar Boliche · Let’s Go Bowling. Bronze no PS5, 5G no Xbox. Na Kingpin Bowling, em Port Gellhorn, complete a lista de três objetos-chave: relógio, Gutterball Moreland 850 e conteúdo do cofre. Confira os três vistos no marcador."
+      },
+      {
+        "nome": "Um treino a dois",
+        "pista": "Consulte a força de cada personagem no painel da dupla.",
+        "solucao": "Recorde Pessoal · Personal Best. Bronze no PS5, 5G no Xbox. Chegue à força máxima com Jason e Lucia ao mesmo tempo. Vá à academia com os dois e confira o nível de ambos."
+      },
+      {
+        "nome": "Seu perfil em Leonida",
+        "pista": "Uma notificação opcional do HUD mostra quando uma ação mudou o perfil.",
+        "solucao": "Ações Falam Mais Alto · Actions Speak Louder. Bronze no PS5, 5G no Xbox. Some 500 ações que alteram o perfil criminal no jogo. Ative as notificações de perfil em Configurações › Interface para ver quando contam."
+      },
+      {
+        "nome": "Uma lembrança do começo",
+        "pista": "Volte a Little Cuba como Lucia, sem companhia.",
+        "solucao": "Azar, Eu Acho · Bad Luck, I Guess. Bronze no PS5, 5G no Xbox. Refaça a atividade Payday Loans no mesmo local do prólogo. Complete o objetivo de dinheiro e afaste-se a pé da área de procura."
+      },
+      {
+        "nome": "Um encontro na madrugada",
+        "pista": "Explore as estradas próximas ao Starlet Motel com um só protagonista.",
+        "solucao": "A Verdade Está Lá Fora · The Truth Is Out There. Bronze no PS5, 5G no Xbox. No encontro do veículo parado, acompanhe a pista e aceite ajudar a pessoa. A PowerPyx documenta o disparo ao voltar ao carro. O mistério segue além desse ponto."
+      },
+      {
+        "nome": "Uma manobra de moto",
+        "pista": "O jogo oferece uma ação lateral quando se pilota uma motocicleta.",
+        "solucao": "Dez Pinos · Ten Pin. Bronze no PS5, 5G no Xbox. No minidesafio, registre dez acertos de ataque corpo a corpo lateral a partir da moto em até 60 segundos."
+      }
+    ],
+    "premio": "Cada ação concede um troféu de bronze. O evento da madrugada também inicia uma experiência mais longa.",
+    "leitura": "O troféu do boliche verifica itens da operação, enquanto o troféu referido como Dez Pinos acompanha a ação de moto. Os nomes escondem a diferença.",
+    "fontes": [
+      {
+        "nome": "Roteiro de troféus · PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+      },
+      {
+        "nome": "Nomes em português e Gamerscore · Game Overdrive",
+        "url": "https://gameoverdrive.com.br/gta-6-veja-lista-completa-trofeus-conquistas/"
+      },
+      {
+        "nome": "Lista de conquistas · The Leonida",
+        "url": "https://theleonida.com/checklists/trophies-achievements"
+      }
+    ],
+    "evidencia": "Guia consultado"
+  },
+  {
+    "id": "trofeus-campanha",
+    "titulo": "Registro da campanha concluída",
+    "grupo": "Troféus",
+    "local": "Lista da plataforma › Troféus ocultos",
+    "resumo": "Doze registros automáticos. No seu retorno a Abe, você pode cotejá-los com as notificações da plataforma sem refazer a história.",
+    "etapas": [
+      {
+        "nome": "Primeiro trabalho",
+        "pista": "Registro automático da abertura.",
+        "solucao": "Igualzinho ao Paraíso · Just Like Paradise. Bronze no PS5, 5G no Xbox. Conclua Gone Fishing."
+      },
+      {
+        "nome": "Primeiro capítulo",
+        "pista": "Registro da passagem de capítulo.",
+        "solucao": "Paraíso Perdido · Paradise Lost. Bronze no PS5, 20G no Xbox. Termine o capítulo 1. Pode aparecer no primeiro trabalho do capítulo 2."
+      },
+      {
+        "nome": "Segundo capítulo",
+        "pista": "Registro da passagem de capítulo.",
+        "solucao": "P****s, Bunda e Dinheiro de Droga · T**s Ass Drug Money. Bronze no PS5, 20G no Xbox. Termine o capítulo 2. A notificação pode aparecer na chegada ao capítulo 3."
+      },
+      {
+        "nome": "Terceiro capítulo",
+        "pista": "Registro da passagem de capítulo.",
+        "solucao": "Vice City, Meu Bem! · Vice City, Baby!. Bronze no PS5, 20G no Xbox. Termine o capítulo 3 e avance pela transição ao capítulo 4."
+      },
+      {
+        "nome": "Quarto capítulo",
+        "pista": "Registro da passagem de capítulo.",
+        "solucao": "No Topo do Mundo, Mãe · Top Of The World, Ma. Bronze no PS5, 20G no Xbox. Termine o capítulo 4."
+      },
+      {
+        "nome": "Créditos",
+        "pista": "Qualquer conclusão da história.",
+        "solucao": "Tem Que Saber a Hora de Descer · You Gotta Know When to Get Off. Ouro no PS5, 50G no Xbox. Termine a missão final. O caminho feliz relatado cumpre esse requisito."
+      },
+      {
+        "nome": "Um trabalho do segundo capítulo",
+        "pista": "Registro de missão da história.",
+        "solucao": "Confiança · Trust. Bronze no PS5, 10G no Xbox. Conclua Breakfast Run."
+      },
+      {
+        "nome": "Um trabalho do terceiro capítulo",
+        "pista": "Registro de missão da história.",
+        "solucao": "Quebrar a Banca · Break the Bank. Bronze no PS5, 25G no Xbox. Conclua The Cartel Heist."
+      },
+      {
+        "nome": "Um encontro do quarto capítulo",
+        "pista": "Registro de missão da história.",
+        "solucao": "Assuntos de Família · Family Matters. Bronze no PS5, 15G no Xbox. Conclua Child’s Play."
+      },
+      {
+        "nome": "Uma apresentação do quarto capítulo",
+        "pista": "Registro de missão da história.",
+        "solucao": "DWNFALL · DWNFALL. Bronze no PS5, 15G no Xbox. Conclua Headliners."
+      },
+      {
+        "nome": "Um trabalho no VCIA",
+        "pista": "Registro de missão da história.",
+        "solucao": "Sequestrado · Hi-Jacked. Bronze no PS5, 25G no Xbox. Conclua VCIA Takedown."
+      },
+      {
+        "nome": "Um trabalho do quinto capítulo",
+        "pista": "Registro de missão da história.",
+        "solucao": "Tempestade de Neve · Snow Storm. Bronze no PS5, 25G no Xbox. Conclua Operation Savage Glory."
+      }
+    ],
+    "premio": "Ao terminar a história você terá os doze registros automáticos.",
+    "leitura": "O painel deste guia é manual. O status real dos troféus fica na plataforma.",
+    "fontes": [
+      {
+        "nome": "Roteiro de troféus · PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+      },
+      {
+        "nome": "Nomes em português e Gamerscore · Game Overdrive",
+        "url": "https://gameoverdrive.com.br/gta-6-veja-lista-completa-trofeus-conquistas/"
+      },
+      {
+        "nome": "Lista de conquistas · The Leonida",
+        "url": "https://theleonida.com/checklists/trophies-achievements"
+      }
+    ],
+    "evidencia": "Guia consultado"
+  },
+  {
+    "id": "cheats-jogador",
+    "titulo": "Trapaças de personagem",
+    "grupo": "Trapaças",
+    "local": "Celular · PS5 / Xbox Series X|S",
+    "resumo": "Após os créditos, abra Progresso › Trapaças. Para testar no mundo livre, salve primeiro. Abra o celular com ↑, segure L1/LB, pressione R1/RB e digite a sequência no direcional. O ↑ de abrir o telefone fica fora do código.",
+    "etapas": [
+      {
+        "nome": "Dinheiro imediato · $250,000",
+        "pista": "Consulte a categoria revenda no seu progresso.",
+        "solucao": "A PowerPyx e a eXputer indicam apenas terminar a história. All Things How pede US$ 250.000 vendidos a receptadores. Veja se já aparece liberado no seu save antes de fazer entregas extras. Direcional: ↑ → ↓ ← ↑ ← ↓ →."
+      },
+      {
+        "nome": "Embriaguez · Drunk",
+        "pista": "Consulte a categoria gastos no seu progresso.",
+        "solucao": "Gaste US$ 2.500 em bebidas alcoólicas no jogo. Direcional: ↑ ← → ↑ ↑ ← → ↑ ← →."
+      },
+      {
+        "nome": "Aumentar o calor · Raise Heat Level",
+        "pista": "Consulte a categoria procura no seu progresso.",
+        "solucao": "Perca uma procura de três estrelas 25 vezes. Direcional: ← ↓ → ↓ ↑ ↓ ↑."
+      },
+      {
+        "nome": "Aumentar o nível de procurado · Raise Wanted Level",
+        "pista": "Consulte a categoria procura no seu progresso.",
+        "solucao": "Perca uma procura de três estrelas 50 vezes. Direcional: ← ↓ → ↓ ↑ → ↑."
+      },
+      {
+        "nome": "Foco ilimitado · Unlimited Focus",
+        "pista": "Consulte a categoria foco no seu progresso.",
+        "solucao": "A PowerPyx e a eXputer indicam terminar a campanha. All Things How atribui o desbloqueio a 100 eliminações com acerto na cabeça. O menu do seu save desempata. Direcional: ↓ ↑ ↑ ↓ ↑ ↓ ↑ ↓ ↑ →."
+      },
+      {
+        "nome": "Sem dano de queda · No Fall Damage",
+        "pista": "Consulte a categoria deslocamento no seu progresso.",
+        "solucao": "Sobreviva a 20 quedas livres iniciadas a pelo menos 40 pés, cerca de 12 m. Direcional: ↓ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↓."
+      },
+      {
+        "nome": "Paraquedas · Parachute",
+        "pista": "Consulte a categoria acrobacias no seu progresso.",
+        "solucao": "Faça 50 saltos de paraquedas ou Base Jumps iniciados a pelo menos 300 pés, cerca de 91,5 m. Direcional: → ↑ ← ↑ → ↑ ← ↑ →."
+      },
+      {
+        "nome": "Colete · Body Armor",
+        "pista": "Consulte a categoria treino no seu progresso.",
+        "solucao": "Faça 100 sessões de treino. Direcional: ↓ ↑ ← ↑ ↑ ↑ ↑ ↑ ↓ ↓."
+      },
+      {
+        "nome": "Consertar veículo · Repair Vehicle",
+        "pista": "Consulte a categoria corridas no seu progresso.",
+        "solucao": "Some 10 vitórias nas atividades de Gellhorn Raceway, Thrillbilly Mud Club e Boone Speedway. As fontes citam os três locais sem discriminar a divisão de vitórias. Confira o registro do menu entre as pistas. Direcional: → ↓ ↓ → ↓ → → ↓."
+      },
+      {
+        "nome": "Nitro ilimitado · Unlimited Nitrous",
+        "pista": "Consulte a categoria acrobacias no seu progresso.",
+        "solucao": "Complete 50 Saltos Acrobáticos. Direcional: → ↓ ↓ → ↓ → → ←."
+      }
+    ],
+    "premio": "A sequência só funciona depois do requisito. Usar uma trapaça suspende salvamento e troféus na sessão. Recarregue o save anterior para retomar o progresso.",
+    "leitura": "As setas indicam a ordem de entrada no direcional. Desbloquear o comando e ativá-lo são ações distintas. O menu do seu jogo prevalece onde fontes divergem.",
+    "fontes": [
+      {
+        "nome": "Catálogo de códigos · PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-all-cheats/"
+      },
+      {
+        "nome": "Teste de desbloqueio · PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/"
+      },
+      {
+        "nome": "Sequências e condições · All Things How",
+        "url": "https://allthings.how/gta-6-cheats/"
+      },
+      {
+        "nome": "Entrada dos comandos · eXputer",
+        "url": "https://gta.exputer.com/gta-6/guides/unlock-cheats/"
+      }
+    ],
+    "evidencia": "Guias com divergências pontuais"
+  },
+  {
+    "id": "cheats-combate",
+    "titulo": "Trapaças de combate",
+    "grupo": "Trapaças",
+    "local": "Celular · PS5 / Xbox Series X|S",
+    "resumo": "Após os créditos, abra Progresso › Trapaças. Para testar no mundo livre, salve primeiro. Abra o celular com ↑, segure L1/LB, pressione R1/RB e digite a sequência no direcional. O ↑ de abrir o telefone fica fora do código.",
+    "etapas": [
+      {
+        "nome": "Munição máxima · Max Ammo",
+        "pista": "Consulte a categoria estande de tiro no seu progresso.",
+        "solucao": "PC Gamer cita 20 medalhas de bronze ou melhores. A PowerPyx e a eXputer indicam 25. Verifique no vigésimo bronze e continue até 25 se a linha estiver bloqueada. Direcional: ↓ ↑ → ↓ ← ← ↑ ↑ ↓ ←."
+      },
+      {
+        "nome": "Munição infinita · Infinite Ammo",
+        "pista": "Consulte a categoria estande de tiro no seu progresso.",
+        "solucao": "Conquiste ao menos prata em 25 provas de estande. Direcional: ↓ ↑ → ↓ ← ← ↑ ↓ ↓ ↓."
+      },
+      {
+        "nome": "Sem recarga · No Reload",
+        "pista": "Consulte a categoria estande de tiro no seu progresso.",
+        "solucao": "Obtenha 25 ouros nos estandes. Direcional: ↓ ↑ → ↓ ← ← ↑ ↓ ↓ ↑."
+      },
+      {
+        "nome": "Arsenal explosivo · All Explosive Weapons",
+        "pista": "Consulte a categoria contador de combate do jogo no seu progresso.",
+        "solucao": "O contador do menu pede lançar 100 granadas no jogo. Direcional: → ↑ ← ↑ → ↑ ← ↑ ←."
+      },
+      {
+        "nome": "Munição incendiária · Incendiary Ammo",
+        "pista": "Consulte a categoria contador de combate do jogo no seu progresso.",
+        "solucao": "A condição do menu é aplicar dano de fogo a 100 inimigos. Direcional: ↓ ↑ → ↓ ← ↓ ↑ → ↓ ↓."
+      },
+      {
+        "nome": "Garrafas explosivas · Exploding Bottles",
+        "pista": "Consulte a categoria contador de combate do jogo no seu progresso.",
+        "solucao": "O contador pede lançar 100 coquetéis molotov no jogo. Direcional: ↓ ↑ ← ← → ↓ ↓ ↑ ←."
+      },
+      {
+        "nome": "Escopeta explosiva · Explosive Shotgun",
+        "pista": "Consulte a categoria contador de combate do jogo no seu progresso.",
+        "solucao": "Registre 100 inimigos atingidos por dano explosivo no jogo. Direcional: ↓ ↑ → ↓ ← ↓ ↑ → ↓ ←."
+      },
+      {
+        "nome": "Hauners H-AT",
+        "pista": "Consulte a categoria contador de veículos no seu progresso.",
+        "solucao": "O requisito de desbloqueio contabiliza 100 veículos destruídos no jogo. Direcional: → ↑ ← ↑ → ↑ ← ↑ ↑."
+      },
+      {
+        "nome": "Força de impacto · Attack Force",
+        "pista": "Consulte a categoria atributos de combate no seu progresso.",
+        "solucao": "PowerPyx e eXputer registram liberação ao terminar a história. All Things How pede 100 nocautes ou eliminações corpo a corpo. Confira o requisito exibido na sua lista. Direcional: ↓ ↑ ← ← → ↓ ↓ ↑ ↓."
+      },
+      {
+        "nome": "Bolas explosivas · Exploding Balls",
+        "pista": "Consulte a categoria contador de combate do jogo no seu progresso.",
+        "solucao": "O menu contabiliza 20 inimigos atingidos por dano explosivo. Direcional: ↓ ↑ ← ← → ↓ ↓ ↑ →."
+      },
+      {
+        "nome": "Força do veículo · Vehicle Force",
+        "pista": "Consulte a categoria contador de combate do jogo no seu progresso.",
+        "solucao": "O requisito registra 25 eliminações de inimigos com veículo no mundo do jogo. Direcional: ↓ ↑ ← ← → ↓ ← ↑ ↓."
+      }
+    ],
+    "premio": "A sequência só funciona depois do requisito. Usar uma trapaça suspende salvamento e troféus na sessão. Recarregue o save anterior para retomar o progresso.",
+    "leitura": "As setas indicam a ordem de entrada no direcional. Desbloquear o comando e ativá-lo são ações distintas. O menu do seu jogo prevalece onde fontes divergem.",
+    "fontes": [
+      {
+        "nome": "Catálogo de códigos · PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-all-cheats/"
+      },
+      {
+        "nome": "Teste de desbloqueio · PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/"
+      },
+      {
+        "nome": "Sequências e condições · All Things How",
+        "url": "https://allthings.how/gta-6-cheats/"
+      },
+      {
+        "nome": "Entrada dos comandos · eXputer",
+        "url": "https://gta.exputer.com/gta-6/guides/unlock-cheats/"
+      }
+    ],
+    "evidencia": "Guias com divergências pontuais"
+  },
+  {
+    "id": "cheats-veiculos",
+    "titulo": "Veículos por comando",
+    "grupo": "Trapaças",
+    "local": "Celular · PS5 / Xbox Series X|S",
+    "resumo": "Após os créditos, abra Progresso › Trapaças. Para testar no mundo livre, salve primeiro. Abra o celular com ↑, segure L1/LB, pressione R1/RB e digite a sequência no direcional. O ↑ de abrir o telefone fica fora do código.",
+    "etapas": [
+      {
+        "nome": "Ambulância · Interstate Ambulance",
+        "pista": "Consulte a categoria descoberta de modelo no seu progresso.",
+        "solucao": "Descubra a Interstate Ambulance e confira seu registro em Progresso › Veículos. Direcional: ← ↑ → ↓ ← → → →."
+      },
+      {
+        "nome": "Aerobarco · Airboat 09",
+        "pista": "Consulte a categoria desafios no seu progresso.",
+        "solucao": "Complete cinco desafios de Sobrevivência. Direcional: ← ↑ → ↓ ← ↓ ↑ →."
+      },
+      {
+        "nome": "Banshee · Bravado Banshee",
+        "pista": "Consulte a categoria desafios no seu progresso.",
+        "solucao": "Complete os dez desafios de Combate. Direcional: ← ↑ → ↓ ← → ↑ ←."
+      },
+      {
+        "nome": "BMX · Tuff BMX",
+        "pista": "Consulte a categoria desafios no seu progresso.",
+        "solucao": "Complete cinco desafios de Condicionamento. Direcional: ← ↑ → ↓ ← ← ↑ →."
+      },
+      {
+        "nome": "Boomazoom · Maibatsu Boomazoom",
+        "pista": "Consulte a categoria desafios no seu progresso.",
+        "solucao": "Complete cinco desafios de Compras. Direcional: ← ↑ → ↓ ← ← ↑ ←."
+      },
+      {
+        "nome": "Carbon RS · Nagasaki Carbon RS",
+        "pista": "Consulte a categoria desafios no seu progresso.",
+        "solucao": "Complete os dez desafios de Exploração. Direcional: ← ↑ → ↓ ← ← ↑ ↑."
+      },
+      {
+        "nome": "Dominator 1965 · ’65 Vapid Dominator",
+        "pista": "Consulte a categoria desafios no seu progresso.",
+        "solucao": "Complete os dez desafios de Condicionamento. Direcional: ← ↑ → ↓ ← → ← →."
+      },
+      {
+        "nome": "Emerus · Progen Emerus",
+        "pista": "Consulte a categoria desafios no seu progresso.",
+        "solucao": "Complete os dez desafios de Veículos. Direcional: ← ↑ → ↓ ← → ↑ →."
+      },
+      {
+        "nome": "Flamingo inflável · Inflatable Flamingo",
+        "pista": "Consulte a categoria coleção no seu progresso.",
+        "solucao": "Destrua 50 flamingos colecionáveis. Direcional: ← ↑ → ↓ ← ↓ ↑ ↓."
+      },
+      {
+        "nome": "Caminhão de bombeiros · MTL Pumper",
+        "pista": "Consulte a categoria descoberta de modelo no seu progresso.",
+        "solucao": "PC Gamer e All Things How indicam descobrir e registrar o MTL Pumper em Progresso › Veículos. A PowerPyx deixa o requisito em aberto. Direcional: ← ↑ → ↓ ← → → ↑."
+      },
+      {
+        "nome": "Táxi Stanier G2 · Vapid Stanier G2 Taxi",
+        "pista": "Consulte a categoria desafios no seu progresso.",
+        "solucao": "Complete cinco desafios de Esportes. Direcional: ← ↑ → ↓ ← → → ←."
+      },
+      {
+        "nome": "Jato Lazer · Hauners P-996 Lazer",
+        "pista": "Consulte a categoria desafios no seu progresso.",
+        "solucao": "Complete os 80 desafios, dez de cada uma das oito categorias. Direcional: ← ↑ → ↓ ← ↑ ↑ ↓."
+      },
+      {
+        "nome": "Escavadeira · HVY Bulldozer",
+        "pista": "Consulte a categoria descoberta de modelo no seu progresso.",
+        "solucao": "Descubra o HVY Bulldozer e consulte o modelo em Progresso. Direcional: ← ↑ → ↓ ← → → ↓."
+      },
+      {
+        "nome": "Mallard · Lapwing Mallard",
+        "pista": "Consulte a categoria desafios no seu progresso.",
+        "solucao": "Complete cinco desafios de Veículos. Direcional: ← ↑ → ↓ ← ↑ ↑ ↑."
+      },
+      {
+        "nome": "Golfer · Brimstone Golfer",
+        "pista": "Consulte a categoria desafios no seu progresso.",
+        "solucao": "Complete os dez desafios de Esportes. Direcional: ← ↑ → ↓ ← → ↑ ↓."
+      },
+      {
+        "nome": "Tanque Rhino · Hauners Rhino Tank",
+        "pista": "Consulte a categoria desafios no seu progresso.",
+        "solucao": "Complete os dez desafios de Sobrevivência. O código publicado pela PowerPyx coincide com o do avião Mallard. All Things How fornece uma sequência diferente, enquanto GTACITY e eXputer deixam a entrada sem confirmação. Use como referência final o código mostrado no seu menu após o desbloqueio. Sequência alternativa publicada, ainda divergente: ← ↑ → ↓ ← → ← ↑."
+      },
+      {
+        "nome": "Sanchez · Maibatsu Sanchez",
+        "pista": "Consulte a categoria desafios no seu progresso.",
+        "solucao": "Complete cinco desafios de Crime. Direcional: ← ↑ → ↓ ← ← → ↑."
+      },
+      {
+        "nome": "Sea Sparrow · Nagasaki Sea Sparrow",
+        "pista": "Consulte a categoria desafios no seu progresso.",
+        "solucao": "Complete cinco desafios de Exploração. Direcional: ← ↑ → ↓ ← ↑ ↑ →."
+      },
+      {
+        "nome": "Speeder · Speeder 700 GT",
+        "pista": "Consulte a categoria desafios no seu progresso.",
+        "solucao": "Complete cinco desafios de Combate. Direcional: ← ↑ → ↓ ← ↓ ↑ ↑."
+      },
+      {
+        "nome": "Thrax · Truffade Thrax",
+        "pista": "Consulte a categoria desafios no seu progresso.",
+        "solucao": "Complete os dez desafios de Compras. Este comando invoca o modelo comum. O Thrax de Andrew Node vem da investigação das inscrições. Direcional: ← ↑ → ↓ ← → ↑ ↑."
+      },
+      {
+        "nome": "Zombie Bobber · Western Zombie Bobber",
+        "pista": "Consulte a categoria desafios no seu progresso.",
+        "solucao": "Complete os dez desafios de Crime. Direcional: ← ↑ → ↓ ← ← ↑ ↓."
+      }
+    ],
+    "premio": "A sequência só funciona depois do requisito. Usar uma trapaça suspende salvamento e troféus na sessão. Recarregue o save anterior para retomar o progresso.",
+    "leitura": "As setas indicam a ordem de entrada no direcional. Desbloquear o comando e ativá-lo são ações distintas. O menu do seu jogo prevalece onde fontes divergem.",
+    "fontes": [
+      {
+        "nome": "Catálogo de códigos · PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-all-cheats/"
+      },
+      {
+        "nome": "Teste de desbloqueio · PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/"
+      },
+      {
+        "nome": "Sequências e condições · All Things How",
+        "url": "https://allthings.how/gta-6-cheats/"
+      },
+      {
+        "nome": "Entrada dos comandos · eXputer",
+        "url": "https://gta.exputer.com/gta-6/guides/unlock-cheats/"
+      },
+      {
+        "nome": "Rhino em verificação · GTACITY",
+        "url": "https://gtacity.gg/en/gta-6/cheats/hauners-rhino-tank"
+      }
+    ],
+    "evidencia": "Guias com divergências pontuais"
+  },
+  {
+    "id": "cheats-ambiente",
+    "titulo": "Hora e clima",
+    "grupo": "Trapaças",
+    "local": "Celular · PS5 / Xbox Series X|S",
+    "resumo": "Após os créditos, abra Progresso › Trapaças. Para testar no mundo livre, salve primeiro. Abra o celular com ↑, segure L1/LB, pressione R1/RB e digite a sequência no direcional. O ↑ de abrir o telefone fica fora do código.",
+    "etapas": [
+      {
+        "nome": "Avançar a hora · Move Time Forward",
+        "pista": "Consulte a categoria relógios no seu progresso.",
+        "solucao": "Encontre dez relógios colecionáveis. Direcional: ↓ → ↑ ↓ → ↑ ↑."
+      },
+      {
+        "nome": "Pausar a hora · Pause Time of Day",
+        "pista": "Consulte a categoria relógios no seu progresso.",
+        "solucao": "Encontre vinte relógios colecionáveis. Direcional: ↓ → ↑ ↓ → ↑ ←."
+      },
+      {
+        "nome": "Alternar o clima · Cycle Weather",
+        "pista": "Consulte a categoria exploração no seu progresso.",
+        "solucao": "A PowerPyx indica terminar a história. All Things How informa que é preciso revelar o mapa inteiro. Veja se esse requisito aparece no seu menu. Direcional: ↓ → ↑ ↓ → ↑ →."
+      }
+    ],
+    "premio": "A sequência só funciona depois do requisito. Usar uma trapaça suspende salvamento e troféus na sessão. Recarregue o save anterior para retomar o progresso.",
+    "leitura": "As setas indicam a ordem de entrada no direcional. Desbloquear o comando e ativá-lo são ações distintas. O menu do seu jogo prevalece onde fontes divergem.",
+    "fontes": [
+      {
+        "nome": "Catálogo de códigos · PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-all-cheats/"
+      },
+      {
+        "nome": "Teste de desbloqueio · PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/"
+      },
+      {
+        "nome": "Sequências e condições · All Things How",
+        "url": "https://allthings.how/gta-6-cheats/"
+      },
+      {
+        "nome": "Entrada dos comandos · eXputer",
+        "url": "https://gta.exputer.com/gta-6/guides/unlock-cheats/"
+      }
+    ],
+    "evidencia": "Guias com divergências pontuais"
+  },
+  {
+    "id": "cheats-filtros",
+    "titulo": "Filtros de imagem",
+    "grupo": "Trapaças",
+    "local": "Celular · PS5 / Xbox Series X|S",
+    "resumo": "Após os créditos, abra Progresso › Trapaças. Para testar no mundo livre, salve primeiro. Abra o celular com ↑, segure L1/LB, pressione R1/RB e digite a sequência no direcional. O ↑ de abrir o telefone fica fora do código.",
+    "etapas": [
+      {
+        "nome": "Luz dourada · Golden Hour",
+        "pista": "Consulte a categoria parceria no seu progresso.",
+        "solucao": "Acumule quatro horas de mãos dadas com a dupla. Direcional: ↓ ↓ ↑ → → ↑ ← ← ↑ ↑."
+      },
+      {
+        "nome": "Açúcar de confeiteiro · Powdered Sugar",
+        "pista": "Consulte a categoria waink no seu progresso.",
+        "solucao": "Escaneie com o WAiNK todos os destroços espaciais. Direcional: ↓ ↓ ↑ → → ↑ ← ← ↑ →."
+      },
+      {
+        "nome": "Câmera de orifício · Pinhole",
+        "pista": "Consulte a categoria parceria no seu progresso.",
+        "solucao": "Conclua 25 operações de gangue com seu parceiro presente. Direcional: ↓ ↓ ↑ → → ↑ ← ← ↑ ↓."
+      },
+      {
+        "nome": "Selva neon · Neon Jungle",
+        "pista": "Consulte a categoria coleção no seu progresso.",
+        "solucao": "Descubra os 16 veículos Girlypop. Direcional: ↓ ↓ ↑ → → ↑ ← ← ↑ ←."
+      },
+      {
+        "nome": "Televisão antiga · Yesteryear",
+        "pista": "Consulte a categoria descoberta no seu progresso.",
+        "solucao": "Descubra o veículo Ridgway, também grafado Ridgeway em guias. Direcional: ↓ ↓ ↑ → → ↑ ← ← → ↑."
+      },
+      {
+        "nome": "Cataclismo · Cataclysm",
+        "pista": "Consulte a categoria descoberta no seu progresso.",
+        "solucao": "Descubra o veículo Martha’s Vamos e verifique o catálogo. Direcional: ↓ ↓ ↑ → → ↑ ← ← → →."
+      },
+      {
+        "nome": "Fita de vídeo · Videotape",
+        "pista": "Consulte a categoria parceria no seu progresso.",
+        "solucao": "Faça 50 atividades com a dupla. PC Gamer e PowerPyx publicam o comando. All Things How ainda o marca como pendente. Direcional: ↓ ↓ ↑ → → ↑ ← ← → ↓."
+      },
+      {
+        "nome": "Espelho escuro · Dark Mirror",
+        "pista": "Consulte a categoria comércio no seu progresso.",
+        "solucao": "Acumule US$ 500.000 em vendas de veículos. Direcional: ↓ ↓ ↑ → → ↑ ← ← → ←."
+      },
+      {
+        "nome": "Enxaqueca · Migraine",
+        "pista": "Consulte a categoria procura no seu progresso.",
+        "solucao": "Sobreviva por seis minutos com seis estrelas de procura no jogo. Direcional: ↓ ↓ ↑ → → ↑ ← ← ↓ ↑."
+      },
+      {
+        "nome": "Casa de bonecas · Dollhouse",
+        "pista": "Consulte a categoria parceria no seu progresso.",
+        "solucao": "Passe oito horas com o parceiro. Direcional: ↓ ↓ ↑ → → ↑ ← ← ↓ →."
+      },
+      {
+        "nome": "Chiclete · Bubblegum",
+        "pista": "Consulte a categoria álbum no seu progresso.",
+        "solucao": "Complete as 24 cartas da coleção Vice City Flamingos. Direcional: ↓ ↓ ↑ → → ↑ ← ← ↓ ↓."
+      },
+      {
+        "nome": "Avanço rápido · Fast Forward",
+        "pista": "Consulte a categoria meditação no seu progresso.",
+        "solucao": "Some 50 sessões de meditação. O contador de sessões permite repetir locais. Direcional: ↓ ↓ ↑ → → ↑ ← ← ↓ ←."
+      },
+      {
+        "nome": "Olho de peixe · Fisheye",
+        "pista": "Consulte a categoria pesca no seu progresso.",
+        "solucao": "Pesque 100 peixes. Direcional: ↓ ↓ ↑ → → ↑ ← ← ← ↑."
+      },
+      {
+        "nome": "Glória desbotada · Faded Glory",
+        "pista": "Consulte a categoria parceria no seu progresso.",
+        "solucao": "Conclua 50 roubos de loja ao lado do parceiro. Direcional: ↓ ↓ ↑ → → ↑ ← ← ← →."
+      },
+      {
+        "nome": "Pixel art · Pixel Art",
+        "pista": "Consulte a categoria coleção no seu progresso.",
+        "solucao": "Some US$ 250.000 em vendas de colecionáveis. Direcional: ↓ ↓ ↑ → → ↑ ← ← ← ↓."
+      },
+      {
+        "nome": "Paisagem infernal · Hellscape",
+        "pista": "Consulte a categoria descoberta e veículos no seu progresso.",
+        "solucao": "O contador exige 100 veículos policiais roubados no jogo. Direcional: ↓ ↓ ↑ → → ↑ ← ← ← ←."
+      }
+    ],
+    "premio": "A sequência só funciona depois do requisito. Usar uma trapaça suspende salvamento e troféus na sessão. Recarregue o save anterior para retomar o progresso.",
+    "leitura": "As setas indicam a ordem de entrada no direcional. Desbloquear o comando e ativá-lo são ações distintas. O menu do seu jogo prevalece onde fontes divergem.",
+    "fontes": [
+      {
+        "nome": "Catálogo de códigos · PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-all-cheats/"
+      },
+      {
+        "nome": "Teste de desbloqueio · PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/"
+      },
+      {
+        "nome": "Sequências e condições · All Things How",
+        "url": "https://allthings.how/gta-6-cheats/"
+      },
+      {
+        "nome": "Entrada dos comandos · eXputer",
+        "url": "https://gta.exputer.com/gta-6/guides/unlock-cheats/"
+      }
+    ],
+    "evidencia": "Guias consultados"
+  },
+  {
+    "id": "desafios-combate",
+    "titulo": "Desafios de combate",
+    "grupo": "100%",
+    "local": "Progresso › Desafios › Combate",
+    "resumo": "Cada visto soma um dos 70 desafios para a checklist. Completar uma família pode liberar veículos no menu de trapaças.",
+    "etapas": [
+      {
+        "nome": "Três em sequência · Speed Kills",
+        "pista": "Desafio 1 de 10 em Combate.",
+        "solucao": "Registre três eliminações em menos de 30 segundos."
+      },
+      {
+        "nome": "Corpo a corpo · Melee Combat",
+        "pista": "Desafio 2 de 10 em Combate.",
+        "solucao": "Consiga cinco nocautes ou eliminações corpo a corpo consecutivos sem morrer."
+      },
+      {
+        "nome": "Impacto em grupo · Explosive Combat",
+        "pista": "Desafio 3 de 10 em Combate.",
+        "solucao": "O desafio contabiliza três inimigos atingidos por um mesmo explosivo."
+      },
+      {
+        "nome": "Foco de Combate · Headshots",
+        "pista": "Desafio 4 de 10 em Combate.",
+        "solucao": "Registre quatro acertos finais na cabeça dentro de uma só ativação do Foco."
+      },
+      {
+        "nome": "A bordo · Drive-Bys",
+        "pista": "Desafio 5 de 10 em Combate.",
+        "solucao": "Some cinco eliminações a partir do veículo em menos de um minuto, permanecendo nele."
+      },
+      {
+        "nome": "Livre de alerta · Stealth Sniping",
+        "pista": "Desafio 6 de 10 em Combate.",
+        "solucao": "O objetivo de jogo contabiliza sete oponentes ainda desatentos usando o rifle com mira, sem morrer nem ser preso."
+      },
+      {
+        "nome": "Fogo · Incendiary",
+        "pista": "Desafio 7 de 10 em Combate.",
+        "solucao": "O contador pede atingir cinco inimigos com dano de fogo em menos de 15 segundos."
+      },
+      {
+        "nome": "Uma carga do revólver · Revolver Headshots",
+        "pista": "Desafio 8 de 10 em Combate.",
+        "solucao": "A exigência é registrar seis acertos na cabeça sem recarga nem troca de arma."
+      },
+      {
+        "nome": "Longa distância · Long-Range Sniping",
+        "pista": "Desafio 9 de 10 em Combate.",
+        "solucao": "A prova virtual exige três eliminações a pelo menos 91,5 m em menos de dez segundos com rifle de mira."
+      },
+      {
+        "nome": "Explosivos · High Explosive",
+        "pista": "Desafio 10 de 10 em Combate.",
+        "solucao": "O desafio contabiliza oito inimigos atingidos em menos de 20 segundos sem que o personagem sofra dano."
+      }
+    ],
+    "premio": "Com cinco, o jogo libera Speeder 700 GT. Com os dez, libera Bravado Banshee. Os comandos ficam disponíveis depois dos créditos.",
+    "leitura": "Os prazos em dias seguem o relógio do jogo. Nas provas cronometradas, acompanhe o tempo do desafio.",
+    "fontes": [
+      {
+        "nome": "Desafios por categoria · PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+      },
+      {
+        "nome": "Exigências de cada desafio · GTA Guide",
+        "url": "https://gta.guide/gta-6/guides/challenges"
+      },
+      {
+        "nome": "Índice dos 80 desafios · VI Field Guide",
+        "url": "https://vifieldguide.com/guides/challenges/"
+      },
+      {
+        "nome": "Relato de platina · r/Trophies",
+        "url": "https://www.reddit.com/r/Trophies/comments/1ye7mtv/grand_theft_auto_vi_just_got_the_gta_6_platinum/"
+      }
+    ],
+    "evidencia": "Guia consultado"
+  },
+  {
+    "id": "desafios-crime",
+    "titulo": "Desafios de crime",
+    "grupo": "100%",
+    "local": "Progresso › Desafios › Crime",
+    "resumo": "Cada visto soma um dos 70 desafios para a checklist. Completar uma família pode liberar veículos no menu de trapaças.",
+    "etapas": [
+      {
+        "nome": "Pedestres · Mugging",
+        "pista": "Desafio 1 de 10 em Crime.",
+        "solucao": "Complete cinco ocorrências da atividade Mugging."
+      },
+      {
+        "nome": "Lojas no mesmo dia · Stick Ups",
+        "pista": "Desafio 2 de 10 em Crime.",
+        "solucao": "Complete três Stick Ups no mesmo dia do jogo sem morte nem prisão."
+      },
+      {
+        "nome": "Entregas · Carjacking",
+        "pista": "Desafio 3 de 10 em Crime.",
+        "solucao": "Leve três veículos roubados a Pay ’n’ Spray num dia, sem morte nem prisão."
+      },
+      {
+        "nome": "Dinheiro dos pedestres · Mugging Spree",
+        "pista": "Desafio 4 de 10 em Crime.",
+        "solucao": "Some US$ 500 na atividade Mugging em um dia, sem morte nem prisão."
+      },
+      {
+        "nome": "Veículo policial · Cop Car Theft",
+        "pista": "Desafio 5 de 10 em Crime.",
+        "solucao": "No jogo, mantenha a procura por cinco minutos conduzindo um veículo policial roubado."
+      },
+      {
+        "nome": "Porta-malas · Cop Weapon Theft",
+        "pista": "Desafio 6 de 10 em Crime.",
+        "solucao": "O contador da atividade exige recolher o objeto-arma em cinco veículos policiais distintos sem morte nem prisão."
+      },
+      {
+        "nome": "Passeio pelos condados · Stick Up Spree",
+        "pista": "Desafio 7 de 10 em Crime.",
+        "solucao": "Realize dois Stick Ups por condado nos cinco condados em até 20 minutos, sem morte nem prisão."
+      },
+      {
+        "nome": "Reboque · Cop Tow",
+        "pista": "Desafio 8 de 10 em Crime.",
+        "solucao": "A prova pede rebocar um veículo policial ocupado por 1,6 km sem parar."
+      },
+      {
+        "nome": "Marcas variadas · Carjacking Spree",
+        "pista": "Desafio 9 de 10 em Crime.",
+        "solucao": "Registre ou repinte veículos roubados de dez marcas distintas em Pay ’n’ Spray em até 30 minutos sem morte nem prisão."
+      },
+      {
+        "nome": "Faturamento diário · Carjacking Pro",
+        "pista": "Desafio 10 de 10 em Crime.",
+        "solucao": "Some US$ 100 mil em vendas de veículos roubados em um dia do jogo, sem morte nem prisão."
+      }
+    ],
+    "premio": "Com cinco, o jogo libera Maibatsu Sanchez. Com os dez, libera Western Zombie Bobber. Os comandos ficam disponíveis depois dos créditos.",
+    "leitura": "Os prazos em dias seguem o relógio do jogo. Nas provas cronometradas, acompanhe o tempo do desafio.",
+    "fontes": [
+      {
+        "nome": "Desafios por categoria · PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+      },
+      {
+        "nome": "Exigências de cada desafio · GTA Guide",
+        "url": "https://gta.guide/gta-6/guides/challenges"
+      },
+      {
+        "nome": "Índice dos 80 desafios · VI Field Guide",
+        "url": "https://vifieldguide.com/guides/challenges/"
+      },
+      {
+        "nome": "Relato de platina · r/Trophies",
+        "url": "https://www.reddit.com/r/Trophies/comments/1ye7mtv/grand_theft_auto_vi_just_got_the_gta_6_platinum/"
+      }
+    ],
+    "evidencia": "Guia consultado"
+  },
+  {
+    "id": "desafios-exploracao",
+    "titulo": "Desafios de exploração",
+    "grupo": "100%",
+    "local": "Progresso › Desafios › Exploração",
+    "resumo": "Cada visto soma um dos 70 desafios para a checklist. Completar uma família pode liberar veículos no menu de trapaças.",
+    "etapas": [
+      {
+        "nome": "Aplicativo · WAiNK Locations",
+        "pista": "Desafio 1 de 10 em Exploração.",
+        "solucao": "Leia quatro marcos, curiosidades ou esculturas no WAiNK."
+      },
+      {
+        "nome": "Arranha-céus · Skyscrapers",
+        "pista": "Desafio 2 de 10 em Exploração.",
+        "solucao": "Alcance o topo dos cinco prédios mais altos de Vice-Dale County."
+      },
+      {
+        "nome": "Cartas por condado · Collectible Cards",
+        "pista": "Desafio 3 de 10 em Exploração.",
+        "solucao": "Encontre três cartas em cada um dos cinco condados."
+      },
+      {
+        "nome": "Enciclopédia · Encyclopedia",
+        "pista": "Desafio 4 de 10 em Exploração.",
+        "solucao": "Descubra 100 entradas somando veículos, armas e animais."
+      },
+      {
+        "nome": "Mergulho · Underwater Discoveries",
+        "pista": "Desafio 5 de 10 em Exploração.",
+        "solucao": "Explore 25 achados especiais no fundo do mar."
+      },
+      {
+        "nome": "De trem · Rail Tour",
+        "pista": "Desafio 6 de 10 em Exploração.",
+        "solucao": "Viaje de trem por 1,6 km em cada condado no mesmo dia sem pular a viagem."
+      },
+      {
+        "nome": "Tesouros submersos · Underwater Treasures",
+        "pista": "Desafio 7 de 10 em Exploração.",
+        "solucao": "Encontre 85 tesouros submersos."
+      },
+      {
+        "nome": "Poços profundos · Black Hole Wrecks",
+        "pista": "Desafio 8 de 10 em Exploração.",
+        "solucao": "Localize os onze naufrágios Black Hole Wrecks."
+      },
+      {
+        "nome": "Viagem por estrada · Road Trip",
+        "pista": "Desafio 9 de 10 em Exploração.",
+        "solucao": "Visite todas as cidades e vilas de Leonida num dia com o mesmo veículo, saindo dele apenas para abastecer."
+      },
+      {
+        "nome": "Helipontos de Vice City · Helipad Flyovers",
+        "pista": "Desafio 10 de 10 em Exploração.",
+        "solucao": "Sobrevoe os 41 helipontos de Vice City e Vice Beach em menos de dez minutos, à altura máxima de 30,5 m."
+      }
+    ],
+    "premio": "Com cinco, o jogo libera Nagasaki Sea Sparrow. Com os dez, libera Nagasaki Carbon RS. Os comandos ficam disponíveis depois dos créditos.",
+    "leitura": "Os prazos em dias seguem o relógio do jogo. Nas provas cronometradas, acompanhe o tempo do desafio.",
+    "fontes": [
+      {
+        "nome": "Desafios por categoria · PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+      },
+      {
+        "nome": "Exigências de cada desafio · GTA Guide",
+        "url": "https://gta.guide/gta-6/guides/challenges"
+      },
+      {
+        "nome": "Índice dos 80 desafios · VI Field Guide",
+        "url": "https://vifieldguide.com/guides/challenges/"
+      },
+      {
+        "nome": "Relato de platina · r/Trophies",
+        "url": "https://www.reddit.com/r/Trophies/comments/1ye7mtv/grand_theft_auto_vi_just_got_the_gta_6_platinum/"
+      }
+    ],
+    "evidencia": "Guia consultado"
+  },
+  {
+    "id": "desafios-condicionamento",
+    "titulo": "Desafios de condicionamento",
+    "grupo": "100%",
+    "local": "Progresso › Desafios › Condicionamento",
+    "resumo": "Cada visto soma um dos 70 desafios para a checklist. Completar uma família pode liberar veículos no menu de trapaças.",
+    "etapas": [
+      {
+        "nome": "Academia · Gym Member",
+        "pista": "Desafio 1 de 10 em Condicionamento.",
+        "solucao": "Faça a matrícula em qualquer academia."
+      },
+      {
+        "nome": "Caminhada · Foot Travel",
+        "pista": "Desafio 2 de 10 em Condicionamento.",
+        "solucao": "Percorra a pé 8 km no mesmo dia do jogo."
+      },
+      {
+        "nome": "Ciclismo · Pro Cyclist",
+        "pista": "Desafio 3 de 10 em Condicionamento.",
+        "solucao": "Pedale cerca de 24 km em um dia do jogo."
+      },
+      {
+        "nome": "Natação · Pro Swimmer",
+        "pista": "Desafio 4 de 10 em Condicionamento.",
+        "solucao": "Nade cerca de 4,8 km em um dia do jogo."
+      },
+      {
+        "nome": "Treino variado · Balanced Workout",
+        "pista": "Desafio 5 de 10 em Condicionamento.",
+        "solucao": "Use todos os tipos de aparelho da academia no mesmo dia."
+      },
+      {
+        "nome": "Rotina de força · Strength Regime",
+        "pista": "Desafio 6 de 10 em Condicionamento.",
+        "solucao": "Mantenha o nível 4 de força em Jason e Lucia simultaneamente por cinco dias consecutivos."
+      },
+      {
+        "nome": "Rotina de cardio · Cardio Regime",
+        "pista": "Desafio 7 de 10 em Condicionamento.",
+        "solucao": "Mantenha o nível 4 de cardio em Jason e Lucia simultaneamente por cinco dias consecutivos."
+      },
+      {
+        "nome": "Corrida de Waning Sands · Waning Sands Run",
+        "pista": "Desafio 8 de 10 em Condicionamento.",
+        "solucao": "Corra do portão do píer The Tip a Waning Sands em menos de 13 minutos, sem sofrer dano."
+      },
+      {
+        "nome": "Travessia a nado · Tequesta Swim",
+        "pista": "Desafio 9 de 10 em Condicionamento.",
+        "solucao": "Nade de Tequesta Retreat até Starfish Island em menos de 15 minutos."
+      },
+      {
+        "nome": "Rota de bicicleta · Southwind Cycle",
+        "pista": "Desafio 10 de 10 em Condicionamento.",
+        "solucao": "Pedale da Williams Guest House em Grayson até Chicky’s Tiki Bar em Southwind em menos de 22 minutos sem cair."
+      }
+    ],
+    "premio": "Com cinco, o jogo libera Tuff BMX. Com os dez, libera ’65 Vapid Dominator. Os comandos ficam disponíveis depois dos créditos.",
+    "leitura": "Os prazos em dias seguem o relógio do jogo. Nas provas cronometradas, acompanhe o tempo do desafio.",
+    "fontes": [
+      {
+        "nome": "Desafios por categoria · PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+      },
+      {
+        "nome": "Exigências de cada desafio · GTA Guide",
+        "url": "https://gta.guide/gta-6/guides/challenges"
+      },
+      {
+        "nome": "Índice dos 80 desafios · VI Field Guide",
+        "url": "https://vifieldguide.com/guides/challenges/"
+      },
+      {
+        "nome": "Relato de platina · r/Trophies",
+        "url": "https://www.reddit.com/r/Trophies/comments/1ye7mtv/grand_theft_auto_vi_just_got_the_gta_6_platinum/"
+      }
+    ],
+    "evidencia": "Guia consultado"
+  },
+  {
+    "id": "desafios-compras",
+    "titulo": "Desafios de compras",
+    "grupo": "100%",
+    "local": "Progresso › Desafios › Compras",
+    "resumo": "Cada visto soma um dos 70 desafios para a checklist. Completar uma família pode liberar veículos no menu de trapaças.",
+    "etapas": [
+      {
+        "nome": "Oficina · Vehicle Modder",
+        "pista": "Desafio 1 de 10 em Compras.",
+        "solucao": "Compre cinco modificações de veículos numa oficina."
+      },
+      {
+        "nome": "Mercearia · Grocery Shopper",
+        "pista": "Desafio 2 de 10 em Compras.",
+        "solucao": "Gaste mais de US$ 250 em lojas de conveniência ou bebidas durante um dia."
+      },
+      {
+        "nome": "Armas de dois tipos · Well Armed",
+        "pista": "Desafio 3 de 10 em Compras.",
+        "solucao": "Adquira três armas curtas e três longas na rede Ammu-Nation."
+      },
+      {
+        "nome": "Salão · Well Groomed",
+        "pista": "Desafio 4 de 10 em Compras.",
+        "solucao": "Gaste mais de US$ 1.000 em serviços de cabelo e estética."
+      },
+      {
+        "nome": "Personalização · Stylishly Armed",
+        "pista": "Desafio 5 de 10 em Compras.",
+        "solucao": "Compre uma alteração cosmética para cada uma de cinco armas curtas e cinco longas na Ammu-Nation."
+      },
+      {
+        "nome": "Vestuário · Well Dressed",
+        "pista": "Desafio 6 de 10 em Compras.",
+        "solucao": "Ultrapasse US$ 5.000 em roupas."
+      },
+      {
+        "nome": "Visita à oficina · Custom Ride",
+        "pista": "Desafio 7 de 10 em Compras.",
+        "solucao": "Gaste mais de US$ 20.000 em uma única visita à oficina de modificações."
+      },
+      {
+        "nome": "Rede Ammu-Nation · Heavily Armed",
+        "pista": "Desafio 8 de 10 em Compras.",
+        "solucao": "Ultrapasse US$ 50.000 no total de gastos em Ammu-Nations."
+      },
+      {
+        "nome": "Oficinas de modificação · Serious Modder",
+        "pista": "Desafio 9 de 10 em Compras.",
+        "solucao": "Ultrapasse US$ 125.000 gastos em oficinas de modificações."
+      },
+      {
+        "nome": "Pé-de-meia · Nest Egg",
+        "pista": "Desafio 10 de 10 em Compras.",
+        "solucao": "Mantenha US$ 1,5 milhão simultaneamente na conta corrente BuckMe. O guia de desafios indica que a conta Premium do capítulo 4 comporta US$ 2 milhões."
+      }
+    ],
+    "premio": "Com cinco, o jogo libera Maibatsu Boomazoom. Com os dez, libera Truffade Thrax. Os comandos ficam disponíveis depois dos créditos.",
+    "leitura": "Os prazos em dias seguem o relógio do jogo. Nas provas cronometradas, acompanhe o tempo do desafio.",
+    "fontes": [
+      {
+        "nome": "Desafios por categoria · PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+      },
+      {
+        "nome": "Exigências de cada desafio · GTA Guide",
+        "url": "https://gta.guide/gta-6/guides/challenges"
+      },
+      {
+        "nome": "Índice dos 80 desafios · VI Field Guide",
+        "url": "https://vifieldguide.com/guides/challenges/"
+      },
+      {
+        "nome": "Relato de platina · r/Trophies",
+        "url": "https://www.reddit.com/r/Trophies/comments/1ye7mtv/grand_theft_auto_vi_just_got_the_gta_6_platinum/"
+      }
+    ],
+    "evidencia": "Guia consultado"
+  },
+  {
+    "id": "desafios-esportes",
+    "titulo": "Desafios de esportes",
+    "grupo": "100%",
+    "local": "Progresso › Desafios › Esportes",
+    "resumo": "Cada visto soma um dos 70 desafios para a checklist. Completar uma família pode liberar veículos no menu de trapaças.",
+    "etapas": [
+      {
+        "nome": "Iniciante no basquete · Basketball Rookie",
+        "pista": "Desafio 1 de 10 em Esportes.",
+        "solucao": "Acerte uma cesta em três aros diferentes no mesmo dia."
+      },
+      {
+        "nome": "Iniciante no golfe · Golf Rookie",
+        "pista": "Desafio 2 de 10 em Esportes.",
+        "solucao": "Jogue 18 buracos em King Gator ou Frontier Adventure Golf em até 30 minutos, três abaixo do par ou melhor."
+      },
+      {
+        "nome": "Sequência de cestas · Basketball Streak",
+        "pista": "Desafio 3 de 10 em Esportes.",
+        "solucao": "Converta dez arremessos consecutivos em menos de dois minutos."
+      },
+      {
+        "nome": "Sequência de sinuca · Pool Streak",
+        "pista": "Desafio 4 de 10 em Esportes.",
+        "solucao": "Vença em três locais no mesmo dia, sem perder ou abandonar entre as partidas."
+      },
+      {
+        "nome": "Basquete nos condados · Basketball Tour",
+        "pista": "Desafio 5 de 10 em Esportes.",
+        "solucao": "Acerte ao menos uma cesta em cada condado."
+      },
+      {
+        "nome": "Golfe avançado · Golf Pro",
+        "pista": "Desafio 6 de 10 em Esportes.",
+        "solucao": "Faça os 18 buracos de King Gator e os 18 de Frontier Adventure Golf no mesmo dia, terminando no par ou abaixo em ambos."
+      },
+      {
+        "nome": "Três tabelas · Triple Bank",
+        "pista": "Desafio 7 de 10 em Esportes.",
+        "solucao": "Faça a bola branca tocar três bordas da mesa antes de encaçapar uma bola."
+      },
+      {
+        "nome": "Todos os aros · Basketball Pro",
+        "pista": "Desafio 8 de 10 em Esportes.",
+        "solucao": "Registre ao menos uma cesta nos 100 aros de Leonida."
+      },
+      {
+        "nome": "Na saída · 8-Ball Break",
+        "pista": "Desafio 9 de 10 em Esportes.",
+        "solucao": "Vença uma partida encaçapando a bola 8 na tacada inicial."
+      },
+      {
+        "nome": "Duas tacadas perfeitas · Double Hole In One",
+        "pista": "Desafio 10 de 10 em Esportes.",
+        "solucao": "Faça dois holes-in-one consecutivos na mesma rodada em um dos campos."
+      }
+    ],
+    "premio": "Com cinco, o jogo libera Vapid Stanier G2 Taxi. Com os dez, libera Brimstone Golfer. Os comandos ficam disponíveis depois dos créditos.",
+    "leitura": "Os prazos em dias seguem o relógio do jogo. Nas provas cronometradas, acompanhe o tempo do desafio.",
+    "fontes": [
+      {
+        "nome": "Desafios por categoria · PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+      },
+      {
+        "nome": "Exigências de cada desafio · GTA Guide",
+        "url": "https://gta.guide/gta-6/guides/challenges"
+      },
+      {
+        "nome": "Índice dos 80 desafios · VI Field Guide",
+        "url": "https://vifieldguide.com/guides/challenges/"
+      },
+      {
+        "nome": "Relato de platina · r/Trophies",
+        "url": "https://www.reddit.com/r/Trophies/comments/1ye7mtv/grand_theft_auto_vi_just_got_the_gta_6_platinum/"
+      }
+    ],
+    "evidencia": "Guia consultado"
+  },
+  {
+    "id": "desafios-sobrevivencia",
+    "titulo": "Desafios de sobrevivência",
+    "grupo": "100%",
+    "local": "Progresso › Desafios › Sobrevivência",
+    "resumo": "Cada visto soma um dos 70 desafios para a checklist. Completar uma família pode liberar veículos no menu de trapaças.",
+    "etapas": [
+      {
+        "nome": "Jacarés · Alligator Kills",
+        "pista": "Desafio 1 de 10 em Sobrevivência.",
+        "solucao": "O desafio de fauna do jogo pede três jacarés selvagens."
+      },
+      {
+        "nome": "Peixe grande · Big Fish",
+        "pista": "Desafio 2 de 10 em Sobrevivência.",
+        "solucao": "Capture um peixe de pelo menos 20 libras, cerca de 9,1 kg."
+      },
+      {
+        "nome": "Pontaria · Marksman",
+        "pista": "Desafio 3 de 10 em Sobrevivência.",
+        "solucao": "Ganhe uma medalha em cada um dos dois estandes no mesmo dia."
+      },
+      {
+        "nome": "Iscas variadas · Catch of the Day",
+        "pista": "Desafio 4 de 10 em Sobrevivência.",
+        "solucao": "Pesque três peixes com cada tipo de isca durante um dia do jogo."
+      },
+      {
+        "nome": "Zoólogo · Zoologist",
+        "pista": "Desafio 5 de 10 em Sobrevivência.",
+        "solucao": "Estude vinte espécies de animais com os binóculos."
+      },
+      {
+        "nome": "Quatro espécies · Angler",
+        "pista": "Desafio 6 de 10 em Sobrevivência.",
+        "solucao": "Pesque quatro espécies diferentes em menos de seis minutos."
+      },
+      {
+        "nome": "Categoria Master · Pro Marksman",
+        "pista": "Desafio 7 de 10 em Sobrevivência.",
+        "solucao": "Consiga ouro no nível Master de três eventos distintos de estande consecutivamente, sem falhar nem desistir."
+      },
+      {
+        "nome": "Três animais · Hunting Spree",
+        "pista": "Desafio 8 de 10 em Sobrevivência.",
+        "solucao": "O jogo pede javali, cascavel e pantera em menos de 15 minutos, sem receber dano de inimigos ou animais."
+      },
+      {
+        "nome": "Pesca completa · Pro Angler",
+        "pista": "Desafio 9 de 10 em Sobrevivência.",
+        "solucao": "Capture pelo menos um peixe de cada espécie."
+      },
+      {
+        "nome": "Caçador lendário · Legendary Hunter",
+        "pista": "Desafio 10 de 10 em Sobrevivência.",
+        "solucao": "O texto do desafio pede oito animais únicos. Há nove oportunidades Snapmatic citadas no guia de Bret. Confira o contador deste desafio no menu."
+      }
+    ],
+    "premio": "Com cinco, o jogo libera Airboat 09. Com os dez, libera Hauners Rhino Tank. Os comandos ficam disponíveis depois dos créditos.",
+    "leitura": "Os prazos em dias seguem o relógio do jogo. Nas provas cronometradas, acompanhe o tempo do desafio.",
+    "fontes": [
+      {
+        "nome": "Desafios por categoria · PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+      },
+      {
+        "nome": "Exigências de cada desafio · GTA Guide",
+        "url": "https://gta.guide/gta-6/guides/challenges"
+      },
+      {
+        "nome": "Índice dos 80 desafios · VI Field Guide",
+        "url": "https://vifieldguide.com/guides/challenges/"
+      },
+      {
+        "nome": "Relato de platina · r/Trophies",
+        "url": "https://www.reddit.com/r/Trophies/comments/1ye7mtv/grand_theft_auto_vi_just_got_the_gta_6_platinum/"
+      }
+    ],
+    "evidencia": "Guia consultado"
+  },
+  {
+    "id": "desafios-veiculos",
+    "titulo": "Desafios de veículos",
+    "grupo": "100%",
+    "local": "Progresso › Desafios › Veículos",
+    "resumo": "Cada visto soma um dos 70 desafios para a checklist. Completar uma família pode liberar veículos no menu de trapaças.",
+    "etapas": [
+      {
+        "nome": "Primeiros modelos · Vehicle Discovery",
+        "pista": "Desafio 1 de 10 em Veículos.",
+        "solucao": "Examine ou descubra seis veículos."
+      },
+      {
+        "nome": "Empinada · Wheelie",
+        "pista": "Desafio 2 de 10 em Veículos.",
+        "solucao": "Complete cerca de 400 m em uma empinada."
+      },
+      {
+        "nome": "Três classes · Winning Streak",
+        "pista": "Desafio 3 de 10 em Veículos.",
+        "solucao": "Vença uma prova com muscle car, uma com esportivo e uma com supercarro."
+      },
+      {
+        "nome": "Velocidade sustentada · Throttled",
+        "pista": "Desafio 4 de 10 em Veículos.",
+        "solucao": "Mantenha mais de 161 km/h durante dois minutos seguidos no medidor do jogo."
+      },
+      {
+        "nome": "Ponte levadiça · Drawbridge Jump",
+        "pista": "Desafio 5 de 10 em Veículos.",
+        "solucao": "O desafio pede três saltos de pelo menos 30,5 m sobre uma ponte levadiça sem sair do veículo."
+      },
+      {
+        "nome": "Velocidade máxima · Top Speed",
+        "pista": "Desafio 6 de 10 em Veículos.",
+        "solucao": "Alcance 282 km/h em carro, caminhão ou motocicleta."
+      },
+      {
+        "nome": "Pouso no trem · Train Landing",
+        "pista": "Desafio 7 de 10 em Veículos.",
+        "solucao": "No minidesafio, aterrisse o avião sobre o trem em movimento preservando a aeronave."
+      },
+      {
+        "nome": "Salto no oceanário · Oceanarium Jump",
+        "pista": "Desafio 8 de 10 em Veículos.",
+        "solucao": "A prova pede partir a pelo menos 800 m de altura e concluir o salto com o personagem vivo no tanque de orcas ou de golfinhos do Vice City Oceanarium."
+      },
+      {
+        "nome": "Vitórias no rali · Rally Winner",
+        "pista": "Desafio 9 de 10 em Veículos.",
+        "solucao": "Vença três corridas seguidas no mesmo dia, uma em Thrillbilly Mud Club, outra em Gellhorn International Raceway e outra em Boone Speedway. Evite reiniciar ou abandonar."
+      },
+      {
+        "nome": "Salto no trem · Train Jump",
+        "pista": "Desafio 10 de 10 em Veículos.",
+        "solucao": "No desafio de moto, faça dois saltos de pelo menos 23 m terminando no trem em movimento dentro de 20 minutos."
+      }
+    ],
+    "premio": "Com cinco, o jogo libera Lapwing Mallard. Com os dez, libera Progen Emerus. Os comandos ficam disponíveis depois dos créditos.",
+    "leitura": "Os prazos em dias seguem o relógio do jogo. Nas provas cronometradas, acompanhe o tempo do desafio.",
+    "fontes": [
+      {
+        "nome": "Desafios por categoria · PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+      },
+      {
+        "nome": "Exigências de cada desafio · GTA Guide",
+        "url": "https://gta.guide/gta-6/guides/challenges"
+      },
+      {
+        "nome": "Índice dos 80 desafios · VI Field Guide",
+        "url": "https://vifieldguide.com/guides/challenges/"
+      },
+      {
+        "nome": "Relato de platina · r/Trophies",
+        "url": "https://www.reddit.com/r/Trophies/comments/1ye7mtv/grand_theft_auto_vi_just_got_the_gta_6_platinum/"
+      }
+    ],
+    "evidencia": "Guia consultado"
+  },
+  {
+    "id": "albuns-de-cartas",
+    "titulo": "Os dezoito álbuns de cartas",
+    "grupo": "100%",
+    "local": "Coleções › Cartas colecionáveis",
+    "resumo": "Para a checklist, escolha quinze álbuns. Cartas da mesma foto em versões de cor diferentes podem preencher espaços separados. Cada álbum tem um mapa próprio no índice abaixo.",
+    "etapas": [
+      {
+        "nome": "Vice City Flamingos",
+        "pista": "24 espaços no álbum. Compare com o seu catálogo.",
+        "solucao": "Abra o álbum Vice City Flamingos e procure, pelo mapa da coleção, as cartas ou cores ausentes até completar os 24 espaços. Você pode vender uma carta registrada sem apagar sua descoberta."
+      },
+      {
+        "nome": "Vice City Narcos",
+        "pista": "24 espaços no álbum. Compare com o seu catálogo.",
+        "solucao": "Abra o álbum Vice City Narcos e procure, pelo mapa da coleção, as cartas ou cores ausentes até completar os 24 espaços. Você pode vender uma carta registrada sem apagar sua descoberta."
+      },
+      {
+        "nome": "Vice City Manatees",
+        "pista": "24 espaços no álbum. Compare com o seu catálogo.",
+        "solucao": "Abra o álbum Vice City Manatees e procure, pelo mapa da coleção, as cartas ou cores ausentes até completar os 24 espaços. Você pode vender uma carta registrada sem apagar sua descoberta."
+      },
+      {
+        "nome": "Vice City Club De Fútbol",
+        "pista": "30 espaços no álbum. Compare com o seu catálogo.",
+        "solucao": "Abra o álbum Vice City Club De Fútbol e procure, pelo mapa da coleção, as cartas ou cores ausentes até completar os 30 espaços. Você pode vender uma carta registrada sem apagar sua descoberta."
+      },
+      {
+        "nome": "Liberty City Swingers",
+        "pista": "24 espaços no álbum. Compare com o seu catálogo.",
+        "solucao": "Abra o álbum Liberty City Swingers e procure, pelo mapa da coleção, as cartas ou cores ausentes até completar os 24 espaços. Você pode vender uma carta registrada sem apagar sua descoberta."
+      },
+      {
+        "nome": "Liberty City Penetrators",
+        "pista": "24 espaços no álbum. Compare com o seu catálogo.",
+        "solucao": "Abra o álbum Liberty City Penetrators e procure, pelo mapa da coleção, as cartas ou cores ausentes até completar os 24 espaços. Você pode vender uma carta registrada sem apagar sua descoberta."
+      },
+      {
+        "nome": "Liberty City Wrath",
+        "pista": "24 espaços no álbum. Compare com o seu catálogo.",
+        "solucao": "Abra o álbum Liberty City Wrath e procure, pelo mapa da coleção, as cartas ou cores ausentes até completar os 24 espaços. Você pode vender uma carta registrada sem apagar sua descoberta."
+      },
+      {
+        "nome": "Los Santos Corkers",
+        "pista": "24 espaços no álbum. Compare com o seu catálogo.",
+        "solucao": "Abra o álbum Los Santos Corkers e procure, pelo mapa da coleção, as cartas ou cores ausentes até completar os 24 espaços. Você pode vender uma carta registrada sem apagar sua descoberta."
+      },
+      {
+        "nome": "Los Santos Panic",
+        "pista": "24 espaços no álbum. Compare com o seu catálogo.",
+        "solucao": "Abra o álbum Los Santos Panic e procure, pelo mapa da coleção, as cartas ou cores ausentes até completar os 24 espaços. Você pode vender uma carta registrada sem apagar sua descoberta."
+      },
+      {
+        "nome": "Los Santos Pounders",
+        "pista": "24 espaços no álbum. Compare com o seu catálogo.",
+        "solucao": "Abra o álbum Los Santos Pounders e procure, pelo mapa da coleção, as cartas ou cores ausentes até completar os 24 espaços. Você pode vender uma carta registrada sem apagar sua descoberta."
+      },
+      {
+        "nome": "Backyard Wrestling",
+        "pista": "12 espaços no álbum. Compare com o seu catálogo.",
+        "solucao": "Abra o álbum Backyard Wrestling e procure, pelo mapa da coleção, as cartas ou cores ausentes até completar os 12 espaços. Você pode vender uma carta registrada sem apagar sua descoberta."
+      },
+      {
+        "nome": "America’s Next Top Hooker",
+        "pista": "24 espaços no álbum. Compare com o seu catálogo.",
+        "solucao": "Abra o álbum America’s Next Top Hooker e procure, pelo mapa da coleção, as cartas ou cores ausentes até completar os 24 espaços. Você pode vender uma carta registrada sem apagar sua descoberta."
+      },
+      {
+        "nome": "Delights Dancers",
+        "pista": "18 espaços no álbum. Compare com o seu catálogo.",
+        "solucao": "Abra o álbum Delights Dancers e procure, pelo mapa da coleção, as cartas ou cores ausentes até completar os 18 espaços. Você pode vender uma carta registrada sem apagar sua descoberta."
+      },
+      {
+        "nome": "Jack of Hearts Dancers",
+        "pista": "36 espaços no álbum. Compare com o seu catálogo.",
+        "solucao": "Abra o álbum Jack of Hearts Dancers e procure, pelo mapa da coleção, as cartas ou cores ausentes até completar os 36 espaços. Você pode vender uma carta registrada sem apagar sua descoberta."
+      },
+      {
+        "nome": "Nine1Nine Dancers",
+        "pista": "36 espaços no álbum. Compare com o seu catálogo.",
+        "solucao": "Abra o álbum Nine1Nine Dancers e procure, pelo mapa da coleção, as cartas ou cores ausentes até completar os 36 espaços. Você pode vender uma carta registrada sem apagar sua descoberta."
+      },
+      {
+        "nome": "The Legends of Ratface",
+        "pista": "36 espaços no álbum. Compare com o seu catálogo.",
+        "solucao": "Abra o álbum The Legends of Ratface e procure, pelo mapa da coleção, as cartas ou cores ausentes até completar os 36 espaços. Você pode vender uma carta registrada sem apagar sua descoberta."
+      },
+      {
+        "nome": "Right Wing: America’s Hero",
+        "pista": "36 espaços no álbum. Compare com o seu catálogo.",
+        "solucao": "Abra o álbum Right Wing: America’s Hero e procure, pelo mapa da coleção, as cartas ou cores ausentes até completar os 36 espaços. Você pode vender uma carta registrada sem apagar sua descoberta."
+      },
+      {
+        "nome": "Ed Comics Universe",
+        "pista": "36 espaços no álbum. Compare com o seu catálogo.",
+        "solucao": "Abra o álbum Ed Comics Universe e procure, pelo mapa da coleção, as cartas ou cores ausentes até completar os 36 espaços. Você pode vender uma carta registrada sem apagar sua descoberta."
+      }
+    ],
+    "premio": "O baralho Vice City Flamingos libera o filtro Bubblegum. Três álbuns completos liberam o troféu de cartas.",
+    "leitura": "O guia conta 480 cartas únicas. Uma rota de 15 álbuns exige ao menos 372 cartas, dependendo dos tamanhos escolhidos. As três coleções de 36 com mais lacunas podem ficar para depois.",
+    "fontes": [
+      {
+        "nome": "Álbuns e cartões · PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/"
+      },
+      {
+        "nome": "Checklist de jogadores · r/Trophies",
+        "url": "https://www.reddit.com/r/Trophies/comments/1y8uygf/gta_6_a_long_road_100_checklist/"
+      },
+      {
+        "nome": "Relato de platina · r/Trophies",
+        "url": "https://www.reddit.com/r/Trophies/comments/1ye7mtv/grand_theft_auto_vi_just_got_the_gta_6_platinum/"
+      },
+      {
+        "nome": "Catálogo de códigos · PowerPyx",
+        "url": "https://www.powerpyx.com/gta-6-all-cheats/"
+      }
+    ],
+    "evidencia": "Guia consultado"
+  }
+]

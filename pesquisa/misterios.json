@@ -1,0 +1,1440 @@
+[
+  {
+    "id": "merle",
+    "titulo": "O caso Merle",
+    "grupo": "Mistérios",
+    "local": "Corsair Key → Gloriana Key → Frampton Island",
+    "resumo": "Reconstitua os marcos que Jason já viu. A investigação que ainda rende uma visita está na ficha Marcas de Vice Beach.",
+    "etapas": [
+      {
+        "nome": "O cartaz",
+        "pista": "Procure um aviso impresso perto de um banheiro público.",
+        "solucao": "No banheiro masculino ao norte de Corsair Key, escaneie o panfleto No Flushers no WAiNK. Responda TRUTH à mensagem e guarde 00-00-02."
+      },
+      {
+        "nome": "O encontro",
+        "pista": "Confira o contato à noite e dê tempo para o sujeito terminar de falar.",
+        "solucao": "No Frank’s Waffles, use a opção do código. Espere Merle retornar à mesa e embarque na van. Os comandos de voz dele substituem o marcador durante a viagem."
+      },
+      {
+        "nome": "O painel",
+        "pista": "Na estação de Gloriana Key, procure uma plataforma elevada.",
+        "solucao": "Ao surgir o objetivo de descer, acione a alavanca do console, deixe verdes as três luzes e acione-a novamente. Antes de sair do laboratório, examine o quadro perto da passagem."
+      },
+      {
+        "nome": "A máquina",
+        "pista": "Acompanhe a iniciativa do pesquisador e observe o que o jogo deixa você fazer logo depois.",
+        "solucao": "Ative a câmara com Merle dentro. Entre nela também. O despertar na residência e o aviso de Stamina registram o fim da missão."
+      },
+      {
+        "nome": "A ilha",
+        "pista": "Cruze até a extremidade norte de Frampton Island com o número do quadro.",
+        "solucao": "Digite 3612. Compare os ocupantes do bunker com o protagonista que entrou na câmara. Você já relatou ter feito essa visita com Jason."
+      },
+      {
+        "nome": "O reencontro",
+        "pista": "Na cidade, dê atenção às cabines do clube.",
+        "solucao": "O walkthrough fotografado localiza o diálogo no banheiro da NINE1NINE. Merle não reconhece o protagonista e elogia Andrew Node. Você já viu esse marco."
+      }
+    ],
+    "premio": "Stamina máxima permanente para o protagonista da missão. O bunker serve à investigação.",
+    "leitura": "Outra pessoa publicou uma captura e descreveu exatamente a restrição que você percebeu: podia acertar os outros corpos, mas não o do protagonista ativo. Nos comentários aparecem a leitura de que o vivo é cópia e a hipótese de que o modelo herda a proteção de Jason/Lucia. Nenhuma delas identifica qual consciência atravessou a máquina.",
+    "evidencia": "Guia com imagens e relato de jogador",
+    "fontes": [
+      {
+        "nome": "The Based Otaku · roteiro fotografado",
+        "url": "https://thebasedotaku.com/guides/gta-6-dr-merles-the-final-flush-walkthrough/"
+      },
+      {
+        "nome": "Windows Central · teste da missão",
+        "url": "https://www.windowscentral.com/gaming/how-to-start-and-complete-the-final-flush-hidden-side-mission-in-gta-6-and-get-a-permanent-stamina-increase"
+      },
+      {
+        "nome": "r/GTAVIMystery · investigação e discussão",
+        "url": "https://www.reddit.com/r/GTAVIMystery/comments/1y9ltye/the_no_flusher_quest_so_far_from_what_i_gathered/"
+      },
+      {
+        "nome": "r/GTA · relato com captura do bunker",
+        "url": "https://www.reddit.com/r/GTA/comments/1yesa7l/why_cant_we_shoot_our_clone/"
+      }
+    ]
+  },
+  {
+    "id": "no-flusher-tags",
+    "titulo": "Marcas de Vice Beach",
+    "grupo": "Mistérios",
+    "local": "Vice Beach → Starfish Island",
+    "resumo": "O próximo fio para quem já conheceu Merle. Uma marca discreta na calçada abre uma conversa que pode ser acompanhada do começo ao fim.",
+    "etapas": [
+      {
+        "nome": "Reconheça a marca",
+        "pista": "Caminhe pela calçada vermelha nas ruas de Vice Beach com o WAiNK aberto.",
+        "solucao": "Parta de Maritime Court, no fim da Harborside Ave. Mire no pictograma de privada riscada, identificado como Utility Markings. O primeiro scan abre um grupo no WhatUp. Qualquer resposta à pergunta sobre clones permite seguir."
+      },
+      {
+        "nome": "Tootsie Katz",
+        "pista": "Ao norte do parque.",
+        "solucao": "Na calçada da Cabega St, diante da Tootsie Katz. Confirme a leitura no WAiNK antes de seguir."
+      },
+      {
+        "nome": "Sea Scoop Cafe",
+        "pista": "Continue pela zona dos cafés.",
+        "solucao": "Na Barlow St, diante da Sea Scoop Cafe. Confirme a leitura no WAiNK antes de seguir."
+      },
+      {
+        "nome": "Fuji Kitchen",
+        "pista": "Procure a esquina de uma avenida.",
+        "solucao": "Na junção de D St e Atlantic Ave, diante da Fuji Kitchen. Confirme a leitura no WAiNK antes de seguir."
+      },
+      {
+        "nome": "Jollies",
+        "pista": "Siga pela Grape St.",
+        "solucao": "Procure a marca na calçada diante do Jollies. Confirme a leitura no WAiNK antes de seguir."
+      },
+      {
+        "nome": "The Banana Hole",
+        "pista": "Desça em direção à orla.",
+        "solucao": "Na confluência de Shore Dr e Huevo St, junto ao The Banana Hole. Confirme a leitura no WAiNK antes de seguir."
+      },
+      {
+        "nome": "Bean Machine",
+        "pista": "Continue a pé pela Huevo St.",
+        "solucao": "Procure o desenho em frente à Bean Machine. Confirme a leitura no WAiNK antes de seguir."
+      },
+      {
+        "nome": "Luxx Artemis Heights",
+        "pista": "Encontre a passagem para a área da marina.",
+        "solucao": "Procure o risco no piso na esquina de Koko Blvd e Admiral Causeway. Confirme a leitura no WAiNK antes de seguir."
+      },
+      {
+        "nome": "Hathaway Apartments",
+        "pista": "Procure o cruzamento perto dos apartamentos.",
+        "solucao": "A marca fica na calçada de Seaview Blvd com Shore Dr. Confirme a leitura no WAiNK antes de seguir."
+      },
+      {
+        "nome": "Positano Towers",
+        "pista": "Siga até o extremo sul de Ocean Beach.",
+        "solucao": "Procure em Shore Dr diante das Positano Towers. A GTA Boss documenta quinze posições e indica que dez leituras distintas bastam. Se você já escaneou outras, o convite pode chegar antes de percorrer toda esta rota."
+      },
+      {
+        "nome": "Responda ao convite",
+        "pista": "O telefone dá o próximo destino. Investigue inclusive o verso dos papéis.",
+        "solucao": "Siga o marcador CantCloneThis89 até a unidade perto de Portside Lane. Vire o bilhete junto ao teclado. A combinação documentada é 8554013. Examine o laptop para receber a indicação de Sabal Circle, Starfish Island."
+      },
+      {
+        "nome": "Leia antes de pegar a estrada",
+        "pista": "No endereço final, reserve tempo para os eletrônicos da garagem.",
+        "solucao": "Procure a segunda casa à direita no círculo indicado pelo laptop. Um investigador no Reddit registrou no computador a galeria do contato, dados do experimento e mensagens dos Tallaloko Lovers. Compare a foto de Frampton às suas próprias imagens."
+      },
+      {
+        "nome": "Guarde a lembrança",
+        "pista": "Decida se quer manter a variante na sua coleção antes de personalizá-la.",
+        "solucao": "O Thrax de Andrew Node está na garagem. O registro custa US$ 70 mil. A rota e o preço aparecem em GTA Boss e Insider Gaming. Segundo a GTA Boss, personalizar o carro remove a variante única; mantenha a configuração original se for colecioná-lo."
+      }
+    ],
+    "premio": "Andrew Node’s Thrax. A leitura do computador acrescenta um motivo para visitar o destino mesmo se você já tiver outro Thrax.",
+    "leitura": "Dois jogadores em discussões distintas associaram o contato CantCloneThis89 ao terceiro corpo com base no ocupante da garagem e na foto do computador de Node. Essa comparação sustenta uma identificação proposta, ainda sem legenda inequívoca dentro do jogo. Um deles também liga ZB à empresa BURG.",
+    "evidencia": "Rota documentada; interpretação comunitária",
+    "fontes": [
+      {
+        "nome": "GTA Boss · rota com fotos e mapa",
+        "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-no-flusher-tags"
+      },
+      {
+        "nome": "Insider Gaming · investigação de Tom Henderson",
+        "url": "https://insider-gaming.com/how-to-get-the-truffage-andrew-nodes-thrax-no-flusher-locations/"
+      },
+      {
+        "nome": "r/GTAVIMystery · investigação e discussão",
+        "url": "https://www.reddit.com/r/GTAVIMystery/comments/1y9ltye/the_no_flusher_quest_so_far_from_what_i_gathered/"
+      },
+      {
+        "nome": "r/GTA6unmoderated · comparação de corpos e documentos",
+        "url": "https://www.reddit.com/r/GTA6unmoderated/comments/1y6mmiz/project_remus_i_identified_the_third_body_in_the/"
+      }
+    ]
+  },
+  {
+    "id": "merle-contraprova",
+    "titulo": "De volta à estação",
+    "grupo": "Mistérios",
+    "local": "Gloriana Key e Frampton Island",
+    "resumo": "Uma visita opcional para comparar duas versões da mesma cena.",
+    "etapas": [
+      {
+        "nome": "Estabeleça uma referência",
+        "pista": "Se quiser preservar seu ponto atual, faça a comparação num slot manual separado.",
+        "solucao": "Registre em foto os corpos no bunker e o protagonista em uso. As diferenças visuais são a pergunta deste teste."
+      },
+      {
+        "nome": "Troque de perspectiva",
+        "pista": "Volte com a personagem que ainda não entrou na máquina.",
+        "solucao": "The Based Otaku descreve o retorno ao laboratório com a outra personagem e uma nova passagem pela câmara. Com Lucia, repita apenas se houver interação disponível."
+      },
+      {
+        "nome": "Compare a ilha",
+        "pista": "Use as mesmas posições para verificar a mudança.",
+        "solucao": "Volte com o código 3612 e procure a aparência de Lucia entre os corpos. Se falhar o retorno à câmara, o teste fica inconclusivo nesse save."
+      }
+    ],
+    "premio": "Experimento de observação. Nenhum novo troféu ou aumento adicional de Stamina foi demonstrado por essa revisita.",
+    "leitura": "Outro investigador descreve ter levado os dois protagonistas à câmara em visitas diferentes e ter encontrado o corpo de Lucia depois da segunda travessia. Um terceiro jogador relata que os corpos do bunker diferem em tatuagens e cabelo. A comparação visual permanece possível sem determinar qual corpo seria o original.",
+    "evidencia": "Guia fotografado e interpretação comunitária",
+    "fontes": [
+      {
+        "nome": "The Based Otaku · roteiro fotografado",
+        "url": "https://thebasedotaku.com/guides/gta-6-dr-merles-the-final-flush-walkthrough/"
+      },
+      {
+        "nome": "r/GTAVIMystery · investigação e discussão",
+        "url": "https://www.reddit.com/r/GTAVIMystery/comments/1y9ltye/the_no_flusher_quest_so_far_from_what_i_gathered/"
+      },
+      {
+        "nome": "r/GTA6unmoderated · comparação de corpos e documentos",
+        "url": "https://www.reddit.com/r/GTA6unmoderated/comments/1y6mmiz/project_remus_i_identified_the_third_body_in_the/"
+      },
+      {
+        "nome": "r/GTA · relato sobre o perfil de Merle",
+        "url": "https://www.reddit.com/r/GTA/comments/1y7tg61/is_jasonlucia_a_clonenoflushers/"
+      }
+    ]
+  },
+  {
+    "id": "kirk",
+    "titulo": "Mr. Manguezal",
+    "grupo": "Mistérios",
+    "local": "Grassrivers · Pelican Valley · Cottonmouth Lake",
+    "resumo": "Siga uma lenda que começa com barulho no pântano e um anúncio de bar. Deixe a solução de cada visita fechada até o marcador parar de ajudar.",
+    "etapas": [
+      {
+        "nome": "O primeiro sinal",
+        "pista": "No pântano a sul de Hamlet, pare ao ouvir algo fora da estrada.",
+        "solucao": "Saindo do cais da casa de Jason em Key Lento, atravesse Gambit Bay em direção à estrada sem saída da península oposta. Quando surgir o aviso de Foco, siga o som pela vegetação e examine a efígie junto à árvore. A PC Gamer documenta esse trajeto com mapa. O panfleto também é uma forma de entrar na investigação."
+      },
+      {
+        "nome": "O contato",
+        "pista": "Leia o panfleto de procura no bar. Confira a lista de contatos antes de sair.",
+        "solucao": "No Rusty Anchor, olhe à direita da entrada. Outra opção fotografada pela PC Gamer fica fora da Ammu-Nation de Key Lento. Examine o panfleto e siga o comando que aparecer na sua tela. O sinal de avanço é Kirk entrar nos contatos do celular. Ligue para ele e confira o encontro noturno no mapa."
+      },
+      {
+        "nome": "A primeira saída",
+        "pista": "Leve uma lanterna. Espere os comentários de Kirk a cada parada.",
+        "solucao": "Siga o drone do ninho à área de alimentação. Examine as marcas na árvore a leste. A perseguição termina em uma efígie; examine-a e retorne à picape quando o minimapa indicar."
+      },
+      {
+        "nome": "A busca por marcas",
+        "pista": "Espere a mensagem de Kirk. Use a noite para varrer os troncos nas margens.",
+        "solucao": "Examine três efígies em Pelican Valley com o comando de estudar, até o personagem enviar cada foto/local. Há vários pontos possíveis. Um aerobarco poupa o contorno entre canais."
+      },
+      {
+        "nome": "O novo encontro",
+        "pista": "Volte ao lago numa noite posterior usando quem fez as buscas.",
+        "solucao": "O final exige capítulo 2 ou superior. Espere a mensagem longe do ponto marcado e volte a Cottonmouth Lake. O guia da PowerPyx pede o protagonista das etapas anteriores. Um jogador relata ter destravado o cadeado saindo da área antes do anoitecer."
+      },
+      {
+        "nome": "O trecho sem marcador",
+        "pista": "Acompanhe o holofote, o abrigo e a direção dos sons.",
+        "solucao": "No helicóptero espere o pouso. Investigue o barraco, depois acompanhe o sapo até as três concentrações de moscas e voe como mosca até o helicóptero."
+      },
+      {
+        "nome": "Sua escolha",
+        "pista": "Na última aproximação, reserve alguns segundos para ouvir todos.",
+        "solucao": "Agir contra Mr. Mangrove rende US$ 10 mil de Kirk. Se agir contra Kirk ou se esperar, o destino dele muda e o pagamento não ocorre. A arma e a conclusão do arco permanecem nos desfechos descritos."
+      }
+    ],
+    "premio": "Mister Mangrove Laird 350 e, conforme sua escolha, US$ 10 mil. O arco conta para Strangers & Freaks.",
+    "leitura": "O relato com vídeo e o guia de Kirk descrevem entradas alternativas. A sensação de que é preciso ver o animal, depois escanear obrigatoriamente um QR, mistura duas maneiras de conseguir o contato.",
+    "evidencia": "Guias e relato direto",
+    "fontes": [
+      {
+        "nome": "VGC · as três missões de Kirk",
+        "url": "https://www.videogameschronicle.com/guide/gta-6-skunk-ape-questline-walkthrough-all-effigy-locations-and-choices/"
+      },
+      {
+        "nome": "PowerPyx · missão final de Kirk",
+        "url": "https://www.powerpyx.com/gta-6-help-kirk-find-mr-mangrove-walkthrough/"
+      },
+      {
+        "nome": "r/GTA6unmoderated · jogador com vídeo e retorno sobre o cadeado",
+        "url": "https://www.reddit.com/r/GTA6unmoderated/comments/1y29kdp/skunk_ape_bigfoot_questline_guide_kirk_carved/"
+      },
+      {
+        "nome": "PC Gamer · avistamento, contato e mapas das efígies",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bigfoot-location-skunk-ape/"
+      }
+    ]
+  },
+  {
+    "id": "ufo",
+    "titulo": "Uma luz na estrada",
+    "grupo": "Mistérios",
+    "local": "Kelly County → Pelican Valley",
+    "resumo": "Um encontro de estrada pode continuar muito depois de você recuperar o controle. Anote os desenhos que aparecerem.",
+    "etapas": [
+      {
+        "nome": "A estrada",
+        "pista": "Saia sozinho de madrugada, após o capítulo 2, e rode devagar a leste de Port Gellhorn.",
+        "solucao": "Procure um carro com as portas abertas e os piscas ligados em vias rurais. O rádio falhando é uma pista relatada. Se várias noites passarem, tente antes conversar com Bud na costa sul de Kelly. A VGC encontrou o primeiro evento sem citar essa conversa como requisito."
+      },
+      {
+        "nome": "Siga o vestígio",
+        "pista": "Deixe o carro e procure marcas entre a estrada e a mata.",
+        "solucao": "Siga as roupas, fale com a mulher e concorde em buscar o veículo. Ao se reaproximar do carro, deixe a sequência terminar."
+      },
+      {
+        "nome": "Na volta para casa",
+        "pista": "Durma com a mesma pessoa e intercale descanso com outras atividades.",
+        "solucao": "O próximo trecho é um sonho. O intervalo relatado varia. Na passagem dos ovos, avance devagar até a luz. No sistema solar, examine a Terra e memorize as formas do prédio e da torre."
+      },
+      {
+        "nome": "Os quatro sinais",
+        "pista": "Trace no papel os grupos de linhas acima do teclado.",
+        "solucao": "Conte de uma a quatro linhas por grupo e leia da esquerda para a direita. Os guias obtiveram 2431 e 4231. Anote o valor do seu próprio jogo para a visita posterior."
+      },
+      {
+        "nome": "O painel de luz",
+        "pista": "Observe quais lâmpadas cada botão altera antes de tocar em todos.",
+        "solucao": "O objetivo é deixá-las azuis. Partindo de todas vermelhas, aperte os botões 2 e 4. Use a alavanca. Leve o recipiente da porta esquerda até a máquina da direita; a passagem central é perigosa."
+      },
+      {
+        "nome": "Reconheça o lugar",
+        "pista": "No mundo aberto, procure ao sul de Hamlet o que você viu perto da torre.",
+        "solucao": "A instalação fica em Pelican Valley a oeste da estrada que vem de Key Lento. Acesse a escotilha da cobertura, desça à porta e use o código anotado; o painel e o transporte do recipiente reaparecem."
+      },
+      {
+        "nome": "Complete a visita",
+        "pista": "Acompanhe quem precisa sair e espere a conclusão ao ar livre.",
+        "solucao": "Carregue o alienígena até o elevador e saia do prédio. É a evacuação que fecha a cadeia de melhorias, independentemente de o troféu já ter aparecido no primeiro contato."
+      }
+    ],
+    "premio": "Melhorias permanentes em Saúde, Stamina e Foco para os dois protagonistas. The Truth Is Out There foi observado pela Push Square na abdução inicial.",
+    "leitura": "A Push Square localizou Bud antes do carro. A VGC descreve o evento surgindo em busca livre. O rádio, o carro e o sonho são sinais melhores de progresso do que impor uma quantidade fixa de noites.",
+    "evidencia": "Guias independentes, inclusive em português",
+    "fontes": [
+      {
+        "nome": "VGC · investigação alienígena",
+        "url": "https://www.videogameschronicle.com/guide/gta-6-full-alien-ufo-questline-walkthrough/"
+      },
+      {
+        "nome": "Push Square · teste do primeiro contato",
+        "url": "https://www.pushsquare.com/guides/gta-6-ufo-walkthrough"
+      },
+      {
+        "nome": "O Vício · relato em português",
+        "url": "https://ovicio.com.br/entenda-a-saga-do-alienigena-em-gta-vi/"
+      }
+    ]
+  },
+  {
+    "id": "russo",
+    "titulo": "A versão de Jose",
+    "grupo": "Mistérios",
+    "local": "Downtown → Little Cuba → Sharktooth Island → Big Pine",
+    "resumo": "Um homem ao lado de um memorial quer dar outra versão de um fato histórico. Vale ouvir as gravações por inteiro.",
+    "etapas": [
+      {
+        "nome": "O memorial",
+        "pista": "À luz do dia, visite o Friends of Freedom em Catalan Boulevard.",
+        "solucao": "Fale com Jose Bermudez junto ao muro. Escolha “What really happened?” e depois “Russo?”. O endereço que ele menciona fica na NW 4th Avenue, em Little Cuba."
+      },
+      {
+        "nome": "O apartamento",
+        "pista": "Suba no prédio salmão com bandeiras cubanas perto da oficina.",
+        "solucao": "Examine a planta e a foto e ouça toda a gravação. A foto aponta Sharktooth Island, ao norte de Waning Sands. Vá de barco e examine a costa norte."
+      },
+      {
+        "nome": "O primeiro arquivo",
+        "pista": "Restabeleça a energia e descubra por que o gabinete ainda tem linha telefônica.",
+        "solucao": "A porta da ilha aceita 010317. O painel de força fica à direita no corredor. Na mesa presidencial, examine a gaveta e os charutos. Use o telefone e escute o rádio; cruze os dígitos com o Protocol #2."
+      },
+      {
+        "nome": "A foto do cofre",
+        "pista": "Leia os documentos como uma instrução de ordenação. Vire a fotografia.",
+        "solucao": "O cofre abre em 2975. Recolha a pistola e observe OBSESS no verso da foto. O visor de sete segmentos converte a palavra em 085355."
+      },
+      {
+        "nome": "O segundo arquivo",
+        "pista": "Procure uma escotilha, não uma porta monumental, na mata de Big Pine.",
+        "solucao": "O teclado está na árvore. Entre com 085355, devolva energia ao sítio e ative o botão vermelho da sala de controle. Explore o hangar. Depois volte à televisão para iniciar a ficha A sala de projeção."
+      }
+    ],
+    "premio": "Russo’s 1922, Cold War 556 e acesso ao Hauners Ridgway no hangar. O tanque volta ao local e não tem registro permanente.",
+    "leitura": "O interesse da visita é ouvir a narrativa de Jose e compará-la com a gravação, a foto e os documentos. Os códigos registram a resolução mecânica da caixa e da escotilha.",
+    "evidencia": "Dois guias, um com percurso fotografado",
+    "fontes": [
+      {
+        "nome": "VGC · pistas do presidente",
+        "url": "https://www.videogameschronicle.com/guide/gta-6-presidents-bunker-questline-walkthrough-all-locations-codes-puzzles-and-rewards/"
+      },
+      {
+        "nome": "GTA Boss · mapa dos dois bunkers",
+        "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-secret-bunker"
+      }
+    ]
+  },
+  {
+    "id": "brainwashing",
+    "titulo": "A sala de projeção",
+    "grupo": "Mistérios",
+    "local": "Sítio da IAA · Big Pine",
+    "resumo": "Depois da investigação de Jose, ainda há uma experiência interativa dentro do segundo bunker.",
+    "etapas": [
+      {
+        "nome": "A sessão",
+        "pista": "Com a energia ligada, examine as salas por onde já passou.",
+        "solucao": "Encontre a cadeira em frente à TV acesa. Sente-se. O corredor é circular de propósito: continue andando até voltar à sala de início."
+      },
+      {
+        "nome": "O telefone",
+        "pista": "Ouça até o final e procure o objeto mencionado na recepção.",
+        "solucao": "Atenda o telefone vermelho. Interaja com o relógio da recepção para alternar os estados do cenário. No futuro, passe pela janela quebrada antes da recepção e atenda a nova ligação."
+      },
+      {
+        "nome": "Os três leitos",
+        "pista": "Associe cada descrição ouvida ao lugar onde aquela pessoa esteve.",
+        "solucao": "Ative Focus perto dos leitos. Ordene os números da parede pelas descrições dos candidatos. Volte ao passado no relógio; o teclado da recepção aceita 090607."
+      },
+      {
+        "nome": "O terminal",
+        "pista": "Use a conversa do cientista para preencher três campos.",
+        "solucao": "Use President / Russo / 0612. Escolha Find the Source. Volte ao futuro, entre na área liberada do laboratório e atenda. Examine a foto do seu personagem até a borda avermelhar e recolha a Duke 1922."
+      },
+      {
+        "nome": "A saída",
+        "pista": "A última decisão acontece em um lugar que você já visitou.",
+        "solucao": "No passado, volte ao computador e selecione Break the Cycle. Passe pelas portas vermelhas. Ao retornar, procure a arma junto à televisão."
+      }
+    ],
+    "premio": "Focus máximo permanente, desenho Brainwashed e pistola Brainwasher 1922. A Duke 1922 aparece dentro da sequência.",
+    "leitura": "O relógio muda quais barreiras existem fisicamente. Voltar à mesma porta na outra época é uma ação do quebra-cabeça.",
+    "evidencia": "Percurso de VGC e GTA Boss",
+    "fontes": [
+      {
+        "nome": "VGC · o segundo experimento",
+        "url": "https://www.videogameschronicle.com/guide/gta-6-brainwashing-questline-walkthrough-how-to-get-a-permanent-focus-boost/"
+      },
+      {
+        "nome": "GTA Boss · mapa dos dois bunkers",
+        "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-secret-bunker"
+      }
+    ]
+  },
+  {
+    "id": "evergreen",
+    "titulo": "Os quatro monumentos",
+    "grupo": "Mistérios",
+    "local": "Mile Zero → Watson Bay → Lake Tallaloko",
+    "resumo": "Um enigma para quem prefere cruzar documentos e arquitetura. É possível descobrir os quatro dígitos em campo.",
+    "etapas": [
+      {
+        "nome": "A estação submersa",
+        "pista": "Leve equipamento de mergulho para o mar a oeste de Mile Zero Air Station.",
+        "solucao": "Entre na instalação BURG e abra o correio junto à placa da empresa. Fotografe o e-mail de Zanda Burg com o celular do jogo. Só ler a tela pode deixar a cabana travada."
+      },
+      {
+        "nome": "A loja",
+        "pista": "Na Poppers de Watson Bay, explore além da área pública.",
+        "solucao": "No computador do escritório Employees Only, fotografe a mensagem de Marcus Fielding. O guia pede as duas fotos e o fim do capítulo 2."
+      },
+      {
+        "nome": "Os monumentos",
+        "pista": "Use a ordem dos indícios das mensagens como passeio. Compare os números escondidos nas formas.",
+        "solucao": "Blanco Memorial corresponde a 7, Big Entrance de Dalton Island a 3, o sino do anfiteatro de Tallaloko a 0 e o Monument of Leonidan Supremacy em Manifest Canyon a 4. A VGC conseguiu abrir sem visitar todos os monumentos, desde que tivesse as fotos."
+      },
+      {
+        "nome": "A cabana",
+        "pista": "Na margem oeste do lago, procure as cabanas perto do anfiteatro.",
+        "solucao": "Entre na Evergreen Cabin no Tallaloko Lakeside Resort. No andar de cima, digite 7304. Observe o projetor e a sala antes de recolher a faca e as joias."
+      }
+    ],
+    "premio": "Tallaloko Knife e joias avaliadas em mais de US$ 60 mil pelo guia. O total de venda pode variar.",
+    "leitura": "O jogador que investigou o computador de Node propôs uma ligação entre ZB, as instalações BURG e os Tallaloko Lovers. Fotografar os dois e-mails e abrir a cabana é reproduzível; o alcance da conspiração fica aberto.",
+    "evidencia": "Etapas documentadas; ligação com Node é interpretação",
+    "fontes": [
+      {
+        "nome": "VGC · Evergreen Cabin",
+        "url": "https://www.videogameschronicle.com/guide/how-to-open-the-evergreen-cabin-and-get-the-tallaloko-knife-in-gta-6/"
+      },
+      {
+        "nome": "r/GTAVIMystery · investigação e discussão",
+        "url": "https://www.reddit.com/r/GTAVIMystery/comments/1y9ltye/the_no_flusher_quest_so_far_from_what_i_gathered/"
+      }
+    ]
+  },
+  {
+    "id": "hellhouse",
+    "titulo": "A garagem dos metaleiros",
+    "grupo": "Mistérios",
+    "local": "Gellhorn Avenue · norte de Port Gellhorn",
+    "resumo": "Um encontro noturno em uma garagem vira uma excursão. Esta é uma cadeia diferente do galpão de Capri.",
+    "etapas": [
+      {
+        "nome": "A garagem amarela",
+        "pista": "Chegue depois de escurecer e ouça a conversa de dentro.",
+        "solucao": "Procure a casa amarela na Gellhorn Ave com a saudação infernal escrita na fachada. A Push Square conseguiu depois das 20h, a partir do capítulo 2. Numa tentativa frustrada, faça outra atividade e retorne mais tarde na noite."
+      },
+      {
+        "nome": "O convite",
+        "pista": "Converse com os dois, sem interromper a reunião.",
+        "solucao": "Aceite a bebida e responda amistosamente. Entre na van e aguarde o desembarque. No acampamento aceite participar e mantenha a câmera na fogueira quando o jogo pedir."
+      },
+      {
+        "nome": "Do outro lado",
+        "pista": "Observe a cor da barra antes de usar os recursos disponíveis.",
+        "solucao": "Avance no cenário até o confronto. Barra preta significa invulnerabilidade: elimine os demônios da arena; na vermelha o chefe recebe dano. Para tentar outra vez, a Push Square indica a garagem ou a fogueira à noite."
+      },
+      {
+        "nome": "Quando voltar",
+        "pista": "Antes de deixar o acampamento, confira os objetos ao redor da cadeira.",
+        "solucao": "A Hellspawn Comshot 12 fica junto à cadeira. Na garagem original, procure a van Circles of Hell Youga: pode ser escaneada como Standout e registrada."
+      }
+    ],
+    "premio": "Saúde máxima maior, top Circles of Hell, desenho de tatuagem e Hellspawn Comshot 12. A van é outra oportunidade de coleção.",
+    "leitura": "O carro é uma razão concreta para voltar ao primeiro endereço depois do desfecho.",
+    "evidencia": "Guia com teste; comparação com índice de VGC",
+    "fontes": [
+      {
+        "nome": "Push Square · encontro de Port Gellhorn",
+        "url": "https://www.pushsquare.com/guides/gta-6-satan-walkthrough"
+      },
+      {
+        "nome": "VGC · índice de missões ocultas",
+        "url": "https://www.videogameschronicle.com/guide/all-paranormal-and-creepy-missions-in-gta-6/"
+      }
+    ]
+  },
+  {
+    "id": "capri",
+    "titulo": "O galpão de Capri",
+    "grupo": "Mistérios",
+    "local": "Capri · Tortoise Lake",
+    "resumo": "Uma investigação curta em ambiente fechado. As pistas estão no próprio cenário.",
+    "etapas": [
+      {
+        "nome": "O desenho",
+        "pista": "Procure o depósito industrial na margem noroeste do lago conforme o mapa da VGC.",
+        "solucao": "Entre no galpão abandonado. Localize o pentagrama com contorno humano e leia o diário da mesa, que orienta a resolução da cena."
+      },
+      {
+        "nome": "A condição",
+        "pista": "Compare o contorno e os elementos interativos ao lado de fora.",
+        "solucao": "Use a interação de carregar o NPC roteirizado próximo à lateral esquerda e coloque-o sobre o desenho. O próximo sinal vem do andar superior."
+      },
+      {
+        "nome": "A resposta",
+        "pista": "Espere os comandos na tela e volte ao símbolo assim que puder.",
+        "solucao": "Vá ao escritório roxo, responda aos comandos rápidos e retorne ao piso do ritual. A vulnerabilidade dos inimigos sobrenaturais é o elemento indicado no diário. A cena encerra após o confronto."
+      }
+    ],
+    "premio": "A equipe da VGC terminou e procurou uma recompensa no galpão sem encontrar nenhuma.",
+    "leitura": "A presença do outro protagonista faz parte da visão. O acontecimento de Capri e o encontro dos metaleiros têm gatilhos independentes.",
+    "evidencia": "Dois relatos do mesmo evento",
+    "fontes": [
+      {
+        "nome": "VGC · o ritual de Capri",
+        "url": "https://www.videogameschronicle.com/guide/gta-6-satanic-ritual-guide-where-to-find-the-capri-pentagram-and-how-to-defeat-the-demon/"
+      },
+      {
+        "nome": "Dexerto · ritual no galpão",
+        "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/supernatural-and-cryptids/demon-summoning-ritual/"
+      }
+    ]
+  },
+  {
+    "id": "navio",
+    "titulo": "O farol de Little Hardin",
+    "grupo": "Mistérios",
+    "local": "Nordeste de Leonard County",
+    "resumo": "Uma história contada por vozes, uma fotografia e um diário. Leve barco, equipamento de mergulho, detector de metais e binóculos.",
+    "etapas": [
+      {
+        "nome": "Ouça na base",
+        "pista": "Vá ao farol depois das 22h. Se vier em dupla e nada acontecer, tente solo.",
+        "solucao": "Aproxime-se a pé e olhe para o topo ao ouvir a discussão. Depois examine a fotografia junto ao início da escada. Ela dá contexto e é opcional."
+      },
+      {
+        "nome": "Procure o diário",
+        "pista": "A pista escrita fica perto o bastante para atravessar a nado.",
+        "solucao": "Na pequena ilha a noroeste do farol, entre na casa em ruínas. Leia o diário perto da lareira."
+      },
+      {
+        "nome": "Compare com o mar",
+        "pista": "Use o barco a leste do farol e observe a mudança de tempo.",
+        "solucao": "Ao entrar em neblina e o motor parar, mergulhe com detector de metais. Investigue o pequeno naufrágio para recolher a Cursed Knife."
+      },
+      {
+        "nome": "O ponto de vista",
+        "pista": "Tenha os binóculos à mão antes da última subida.",
+        "solucao": "Depois da 1h, suba ao topo do farol e olhe para nordeste. A VGC relata que a visão desaparece definitivamente após ser observada."
+      }
+    ],
+    "premio": "Cursed Knife. A última aparição é um marco visual à parte.",
+    "leitura": "Ler o diário entre a cena e o mergulho esclarece de que os homens estavam falando. A foto pode passar despercebida mesmo num percurso completo.",
+    "evidencia": "Guia de campo fotografado",
+    "fontes": [
+      {
+        "nome": "VGC · ilha, naufrágio e farol",
+        "url": "https://www.videogameschronicle.com/guide/gta-6-cursed-knife-ghost-ship-easter-egg-walkthrough/"
+      }
+    ]
+  },
+  {
+    "id": "labirinto",
+    "titulo": "O contêiner laranja",
+    "grupo": "Mistérios",
+    "local": "Margem sudeste de Lake Tallaloko",
+    "resumo": "Uma atividade para experimentar com Lucia se o reforço de Merle foi para Jason.",
+    "etapas": [
+      {
+        "nome": "Na escavação",
+        "pista": "Siga para a margem sudeste do lago, ao norte de Millport, sem esperar um ícone.",
+        "solucao": "Entre no contêiner laranja aberto. Interaja com a caixa na bancada pelo comando ???."
+      },
+      {
+        "nome": "Siga o percurso",
+        "pista": "Procure a alavanca antes de voltar aos corredores e permaneça na atividade.",
+        "solucao": "Passe pela saída entreaberta; atravesse as plataformas e toras, siga a placa EXIT e depois as águas-vivas no túnel submerso. A opção Give Up devolve você ao mundo sem o prêmio."
+      },
+      {
+        "nome": "O salto",
+        "pista": "Espere o comando de salto no fim do percurso.",
+        "solucao": "Depois dos corredores coloridos, olhe para dentro do contêiner e salte. Verifique os avisos de recompensa ao despertar."
+      }
+    ],
+    "premio": "Stamina máxima permanente para quem comeu e desenho de tatuagem Mind Maze Left Leg Award, disponível para compra.",
+    "leitura": "O efeito em um protagonista foi observado pela redação da GTA BOOM. Isso torna a escolha entre Jason e Lucia relevante.",
+    "evidencia": "Teste direto documentado",
+    "fontes": [
+      {
+        "nome": "GTA BOOM · teste do labirinto",
+        "url": "https://www.gtaboom.com/gta-6-mushroom-trip-location-and-rewards-how-to-get-a-permanent-stamina-boost-467c"
+      },
+      {
+        "nome": "VGC · índice de missões ocultas",
+        "url": "https://www.videogameschronicle.com/guide/all-paranormal-and-creepy-missions-in-gta-6/"
+      }
+    ]
+  },
+  {
+    "id": "pelican",
+    "titulo": "O posto de Gullet Marsh",
+    "grupo": "Mistérios",
+    "local": "Pelican Valley Outpost · Gullet Marsh",
+    "resumo": "Uma ilha de pesquisa tem o suficiente para deduzir três senhas sem testar combinações ao acaso.",
+    "etapas": [
+      {
+        "nome": "Energia e acesso",
+        "pista": "Vá de barco ao complexo no brejo. Examine primeiro a parede externa do prédio central.",
+        "solucao": "Ligue o interruptor externo e procure a inscrição no piso do quarto lateral. Ela fornece CLEAVES para o computador."
+      },
+      {
+        "nome": "A experiência",
+        "pista": "Relacione a instrução do terminal aos números dos espécimes.",
+        "solucao": "Leia o diário e deixe a sequência da sala acontecer. Compare “double success” ao espécime bem-sucedido 0036 no edifício dos caranguejos; o cofre usa 0072."
+      },
+      {
+        "nome": "O último armário",
+        "pista": "O conteúdo do cofre inclui mais que dinheiro.",
+        "solucao": "Leia o bilhete: 0212 abre o edifício do cais. Recolha a Crabshack VF5 e verifique o compartimento de armas longas ou o porta-malas depois de sair."
+      }
+    ],
+    "premio": "Crabshack VF5 e dinheiro. O jogador registrou pouco mais de US$ 1.000 no cofre. Não conte com um saque fixo adicional.",
+    "leitura": "O autor do vídeo descreveu um susto envolvendo um caranguejo. A natureza da criatura ficou ambígua para quem jogou.",
+    "evidencia": "Relato direto com vídeo e discussão",
+    "fontes": [
+      {
+        "nome": "r/GTA6unmoderated · relato com vídeo e códigos",
+        "url": "https://www.reddit.com/r/GTA6unmoderated/comments/1y0l7ev/pelican_valley_research_base_guide_computer/"
+      }
+    ]
+  },
+  {
+    "id": "hyde",
+    "titulo": "A ilha na foz",
+    "grupo": "Mistérios",
+    "local": "Hyde Island · norte de Lummox",
+    "resumo": "Terror de sobrevivência com um acesso direto para quem já avançou na história.",
+    "etapas": [
+      {
+        "nome": "Chegue à ilha",
+        "pista": "Na foz do Moreau River, aproxime-se de Hyde Island de barco.",
+        "solucao": "Desembarque e explore a pé até a mudança de cena. Há também um encontro em Vice City com uma mulher e um sofá que conduz ao mesmo local."
+      },
+      {
+        "nome": "Siga a luz",
+        "pista": "Ao retomar o controle, preste atenção às regras e à primeira tenda iluminada.",
+        "solucao": "Na saída do contêiner, alcance a tenda à frente durante a contagem. Vasculhe os pontos de suprimento, inclusive o alto dos contêineres. O desafio pode ser refeito voltando à ilha."
+      },
+      {
+        "nome": "Antes de embarcar",
+        "pista": "Quando surgir a mensagem de sobrevivência, confira primeiro o lugar do confronto.",
+        "solucao": "Recolha o equipamento deixado pelo Hunter. No galpão de barcos a oeste, examine a bolsa sobre o assento para recuperar seu inventário e receber o pagamento. Saia de barco."
+      }
+    ],
+    "premio": "US$ 15 mil, a arma Island Poacher FF-50 e a faca do Hunter segundo a VGC.",
+    "leitura": "O evento do sofá é um acesso alternativo. A viagem direta evita depender de sua ocorrência aleatória.",
+    "evidencia": "Guia fotografado",
+    "fontes": [
+      {
+        "nome": "VGC · travessia de Hyde Island",
+        "url": "https://www.videogameschronicle.com/guide/gta-6-manhunt-mission-how-to-find-hyde-island-and-kill-the-hunter/"
+      }
+    ]
+  },
+  {
+    "id": "karen",
+    "titulo": "As regras de Lake Bonner",
+    "grupo": "Mistérios",
+    "local": "Lake Bonner · perto de Waning Sands",
+    "resumo": "Um bairro tem suas próprias regras. Quatro cenas noturnas contam a história antes do último endereço.",
+    "etapas": [
+      {
+        "nome": "Os primeiros avisos",
+        "pista": "Volte depois da meia-noite. Ouça o sinal musical de cada descoberta.",
+        "solucao": "No extremo sul, olhe atrás da casa marcada White Wash e leia a nota. Na parte norte, abra a garagem com sinais sob a porta e examine a segunda cena."
+      },
+      {
+        "nome": "Os outros endereços",
+        "pista": "Leve a Cut-Off Tool. O quarto ponto está fora do bairro.",
+        "solucao": "Observe a piscina na propriedade a sudoeste. Procure o contêiner SCOOP próximo ao veículo da obra, abra-o com a ferramenta e examine o aviso Noise Pollution."
+      },
+      {
+        "nome": "O regulamento",
+        "pista": "Procure a casa no fim da rua a noroeste e leia o quadro primeiro.",
+        "solucao": "Entre pela lateral. Comparar os avisos às cenas esclarece o motivo. Pegar o caderno de regulamentos da associação inicia a confrontação final, então deixe essa leitura por último."
+      }
+    ],
+    "premio": "A VGC encontrou saque e uma moto na casa. O guia não lista troféu dedicado.",
+    "leitura": "A recompensa narrativa é entender por que cada infração escrita corresponde a uma cena específica.",
+    "evidencia": "Guia com pontos e imagens",
+    "fontes": [
+      {
+        "nome": "VGC · quatro cenas de Lake Bonner",
+        "url": "https://www.videogameschronicle.com/guide/gta-6-killer-karen-mission-guide/"
+      }
+    ]
+  },
+  {
+    "id": "malibu",
+    "titulo": "O sinal da torre Badger",
+    "grupo": "Mistérios",
+    "local": "Key Lento → rede LPL → Turtle Head",
+    "resumo": "Uma volta longa por Leonida. Faça em uma só saída para manter o encadeamento das estações.",
+    "etapas": [
+      {
+        "nome": "A televisão",
+        "pista": "No andar superior da torre de rádio Badger R&D em Key Lento, investigue os comandos.",
+        "solucao": "Acione a energia e o botão até aparecer o logotipo do Malibu. Faça a sequência solo, sem viagem rápida. Fotografe as letras pintadas antes de operar cada estação."
+      },
+      {
+        "nome": "Estação 1 · Downtown",
+        "pista": "Procure a inscrição L e confira a sua posição na sequência.",
+        "solucao": "No quebra-cabeça, acione o botão D no edifício L."
+      },
+      {
+        "nome": "Estação 2 · Balsero",
+        "pista": "Procure a inscrição iF e confira a sua posição na sequência.",
+        "solucao": "No quebra-cabeça, acione o botão D no edifício iF."
+      },
+      {
+        "nome": "Estação 3 · Key Lento",
+        "pista": "Procure a inscrição Ei e confira a sua posição na sequência.",
+        "solucao": "No quebra-cabeça, acione o botão marcado com um ponto no edifício Ei."
+      },
+      {
+        "nome": "Estação 4 · Penmarch Isle, norte de Vice Beach",
+        "pista": "Procure a inscrição S e confira a sua posição na sequência.",
+        "solucao": "No quebra-cabeça, acione o botão A no edifício S."
+      },
+      {
+        "nome": "Estação 5 · Entre Bayside e Stockyard",
+        "pista": "Procure a inscrição P e confira a sua posição na sequência.",
+        "solucao": "No quebra-cabeça, acione a alavanca marcada com um ponto do edifício P."
+      },
+      {
+        "nome": "Estação 6 · Port Gellhorn",
+        "pista": "Procure a inscrição A e confira a sua posição na sequência.",
+        "solucao": "No quebra-cabeça, acione a alavanca A do edifício A."
+      },
+      {
+        "nome": "Estação 7 · Leste de Hamlet",
+        "pista": "Procure a inscrição Ss e confira a sua posição na sequência.",
+        "solucao": "No quebra-cabeça, acione o botão A no edifício Ss."
+      },
+      {
+        "nome": "Estação 8 · Gloriana Key",
+        "pista": "Procure a inscrição iN e confira a sua posição na sequência.",
+        "solucao": "No quebra-cabeça, acione o botão A no edifício iN."
+      },
+      {
+        "nome": "Estação 9 · Oeste de Hamlet",
+        "pista": "Procure a inscrição G e confira a sua posição na sequência.",
+        "solucao": "No quebra-cabeça, acione a alavanca marcada com um ponto do edifício G."
+      },
+      {
+        "nome": "Estação 10 · Sul de Port Gellhorn",
+        "pista": "Procure a inscrição Me e confira a sua posição na sequência.",
+        "solucao": "No quebra-cabeça, acione a alavanca W do edifício Me."
+      },
+      {
+        "nome": "Estação 11 · Sul de Hamlet",
+        "pista": "Procure a inscrição B e confira a sua posição na sequência.",
+        "solucao": "No quebra-cabeça, acione a alavanca D do edifício B."
+      },
+      {
+        "nome": "Estação 12 · Breakwater Quarry",
+        "pista": "Procure a inscrição Y e confira a sua posição na sequência.",
+        "solucao": "No quebra-cabeça, acione a alavanca W do edifício Y."
+      },
+      {
+        "nome": "O endereço da mensagem",
+        "pista": "Visite o reator 2 entre 19h e 6h.",
+        "solucao": "Depois da mensagem U-235 REACTOR2 19-06, procure o reator 2 da Turtle Head Power Station, a leste de Hamlet, entre 19h e 6h do jogo. Se o portal não aparecer, alguns jogadores de PS5 relatam a sequência ○ ○ L1 □ L1 □ □ □ L1 △ ○ △. O relato do Hold to Reset entrou sem esse último comando."
+      }
+    ],
+    "premio": "Camisa de Tommy Vercetti e sua motocicleta clássica ao retornar.",
+    "leitura": "A frase formada nas paredes recompõe LIFEISPASSINGMEBY, trapaça do Vice City original. O resultado encenado remete ao jogo de 2002, cuja história se passa em 1986.",
+    "evidencia": "Dois percursos publicados por jogadores; descoberta registrada no X",
+    "fontes": [
+      {
+        "nome": "r/GTA6unmoderated · percurso das 12 estações",
+        "url": "https://www.reddit.com/r/GTA6unmoderated/comments/1y3e1f1/hidden_vice_city_portal_in_gta_6_full_steps/"
+      },
+      {
+        "nome": "r/GTAVIMystery · sequência registrada em PS5",
+        "url": "https://www.reddit.com/r/GTAVIMystery/comments/1y34rkp/retro_malibu_clubkent_paul_easter_egg/"
+      },
+      {
+        "nome": "Pure Xbox · inclui publicação de Memeio no X",
+        "url": "https://www.purexbox.com/news/2026/11/gta-6s-most-spectacular-easter-egg-so-far-has-just-been-discovered"
+      },
+      {
+        "nome": "Hold to Reset · doze estações com imagens e horário do reator",
+        "url": "https://holdtoreset.com/how-to-travel-back-to-2002-vice-city-in-gta-6/"
+      }
+    ]
+  },
+  {
+    "id": "ghostlady",
+    "titulo": "A estrada de Grayson",
+    "grupo": "Mistérios",
+    "local": "Lummox County · estradas de serra",
+    "resumo": "Escolha um carro que você possa manter separado dos seus favoritos.",
+    "etapas": [
+      {
+        "nome": "A estrada",
+        "pista": "Dirija sozinho entre 1h e 4h ao norte de Bret’s Killtelligence Provisions.",
+        "solucao": "Na passagem de nível, tome a bifurcação direita. A GTA BOOM encontrou o evento às 2h22. Use um automóvel comum. Outras estradas aparecem em relatos e o horário não garante o encontro."
+      },
+      {
+        "nome": "A pane",
+        "pista": "Quando os sinais do ambiente mudarem, espere a sequência terminar.",
+        "solucao": "Após a pane e a aproximação da mulher, saia, use Call Out e volte ao carro. Observe o rádio, o assento e, mais tarde, o porta-malas."
+      }
+    ],
+    "premio": "O acontecimento pode acompanhar aquele veículo depois da primeira cena. Sem recompensa material registrada.",
+    "leitura": "O apelido La Llorona circula entre jogadores. O guia não encontrou nome próprio exibido no evento.",
+    "evidencia": "Teste em um trajeto específico",
+    "fontes": [
+      {
+        "nome": "GTA BOOM · encontro fotografado",
+        "url": "https://www.gtaboom.com/how-to-trigger-the-gta-6-ghost-lady-in-lummox-county-9d7f"
+      }
+    ]
+  },
+  {
+    "id": "hotel",
+    "titulo": "O Marbelle Hotel",
+    "grupo": "Mistérios",
+    "local": "NW 8th Street · Crosstown",
+    "resumo": "Procure uma placa de venda, janelas fechadas com tábuas e uma entrada nos fundos.",
+    "etapas": [
+      {
+        "nome": "O térreo",
+        "pista": "Procure o hotel perto da NINE1NINE e da via expressa. Memorize onde fica o cofre.",
+        "solucao": "Entre pela parte de trás. Suba a escadaria. Procure também o armário em frente às escadas."
+      },
+      {
+        "nome": "O terraço",
+        "pista": "Siga as portas que mudam de estado conforme você explora.",
+        "solucao": "Passe pela porta que se abre sozinha. Suba até o terraço. Se travar, desça um andar e retorne. Leia a Old Note antes de voltar ao térreo."
+      },
+      {
+        "nome": "O fechamento",
+        "pista": "A nota resolve algo que você viu ao entrar.",
+        "solucao": "O código é 955214. Abrir o cofre termina a névoa. Deixe a exploração do terraço para antes do cofre se quiser observar a cidade transformada."
+      }
+    ],
+    "premio": "Dinheiro e relógio no cofre. Dexerto também indica uma carta no armário.",
+    "leitura": "A comparação com Silent Hill vem da névoa, dos manequins e da ambientação. Dexerto relata um possível desbloqueio alternativo de The Truth Is Out There; o caminho melhor documentado é o encontro da estrada.",
+    "evidencia": "Relato da wiki e referência da VGC",
+    "fontes": [
+      {
+        "nome": "Dexerto · exploração do hotel",
+        "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/marbelle-hotel--silent-hill-easter-egg/"
+      },
+      {
+        "nome": "VGC · índice de missões ocultas",
+        "url": "https://www.videogameschronicle.com/guide/all-paranormal-and-creepy-missions-in-gta-6/"
+      },
+      {
+        "nome": "Push Square · teste do primeiro contato",
+        "url": "https://www.pushsquare.com/guides/gta-6-ufo-walkthrough"
+      }
+    ]
+  },
+  {
+    "id": "bruxa",
+    "titulo": "A mulher do pântano",
+    "grupo": "Mistérios",
+    "local": "Estrada leste de Cottonmouth Lake · Mariana",
+    "resumo": "Uma conversa noturna continua em visitas separadas.",
+    "etapas": [
+      {
+        "nome": "Escute à beira d’água",
+        "pista": "Passe à noite pela estrada e aguarde a conversa terminar.",
+        "solucao": "O uivo vem de uma mulher junto à água. Aproxime-se e ouça o pedido para voltar em alguns dias."
+      },
+      {
+        "nome": "Volte mais tarde",
+        "pista": "Intercale a visita com outras atividades de Mariana.",
+        "solucao": "Na segunda conversa ela oferece água do pântano. Retorne para a terceira interação. O guia registra três encontros."
+      }
+    ],
+    "premio": "Três conversas e uma bebida oferecida. Prêmio permanente não documentado.",
+    "leitura": "A graça do arco está na mudança de intimidade da conversa a cada visita.",
+    "evidencia": "Uma fonte de encontros com ponto no mapa",
+    "fontes": [
+      {
+        "nome": "Dexerto · encontros no brejo",
+        "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/cults-and-weirdos/the-swamp-witch/"
+      }
+    ]
+  },
+  {
+    "id": "aura",
+    "titulo": "A leitora de aura",
+    "grupo": "Mistérios",
+    "local": "Grayson · Lummox County",
+    "resumo": "Uma barraca com guarda-sol colorido é o começo de um diálogo posterior.",
+    "etapas": [
+      {
+        "nome": "A barraca",
+        "pista": "Verifique os estacionamentos de Grayson durante sua passagem.",
+        "solucao": "Aceite a leitura de Scarlet Sun e a contribuição em dinheiro. Há dois locais possíveis segundo o mapa do guia."
+      },
+      {
+        "nome": "A mensagem",
+        "pista": "Espere as mensagens e volte sem o parceiro.",
+        "solucao": "A segunda leitura é gratuita. Ouça até o final para ver como a fala sobre seu anjo da guarda muda de direção."
+      }
+    ],
+    "premio": "Uma segunda leitura e seu desfecho. A visita vale sobretudo pelo diálogo.",
+    "leitura": "A cena brinca com quem de fato observa o protagonista. Essa é uma interpretação do enquadramento final descrito pela Dexerto.",
+    "evidencia": "Um guia com duas posições no mapa",
+    "fontes": [
+      {
+        "nome": "Dexerto · Scarlet Sun",
+        "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/supernatural-and-cryptids/scarlet-sun/"
+      }
+    ]
+  },
+  {
+    "id": "bud",
+    "titulo": "Bud e o céu de Kelly",
+    "grupo": "Mistérios",
+    "local": "Estradas de Port Gellhorn · Kelly County",
+    "resumo": "Um fotógrafo no alto de uma picape tem muito a dizer. O reencontro dele conta uma pequena história própria.",
+    "etapas": [
+      {
+        "nome": "A voz na noite",
+        "pista": "Procure um homem gritando para o céu; confira as zonas costeiras de Kelly à noite.",
+        "solucao": "Converse com Bud na picape até esgotar as falas sobre a Area 69. O guia Push Square o achou na praia sul de Kelly."
+      },
+      {
+        "nome": "Segunda conversa",
+        "pista": "Volte a procurar Bud em outra saída; os pontos de aparição variam.",
+        "solucao": "Na próxima oportunidade ele oferece uma cerveja. Acompanhe-o para inspecionar o que cai nas proximidades."
+      }
+    ],
+    "premio": "Duas conversas e uma excursão curta. Sem item permanente documentado.",
+    "leitura": "A sequência de Bud pode ser experimentada por si mesma. Os guias da cadeia de OVNI divergem sobre o papel obrigatório desse contato.",
+    "evidencia": "Wiki de encontros e relato de campo",
+    "fontes": [
+      {
+        "nome": "Dexerto · os encontros com Bud",
+        "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/supernatural-and-cryptids/bud-the-ufo-believer/"
+      },
+      {
+        "nome": "Push Square · teste do primeiro contato",
+        "url": "https://www.pushsquare.com/guides/gta-6-ufo-walkthrough"
+      },
+      {
+        "nome": "VGC · investigação alienígena",
+        "url": "https://www.videogameschronicle.com/guide/gta-6-full-alien-ufo-questline-walkthrough/"
+      }
+    ]
+  },
+  {
+    "id": "telhados",
+    "titulo": "Uma noite no estacionamento",
+    "grupo": "Mistérios",
+    "local": "Aichi Condos · Washington Beach",
+    "resumo": "Uma cena curta pede que você olhe além do estacionamento onde ela começa.",
+    "etapas": [
+      {
+        "nome": "O terraço",
+        "pista": "À noite, suba ao nível superior do estacionamento dos condomínios Aichi.",
+        "solucao": "Aproxime-se do conversível azul e aguarde a cena. Observe o que passa sobre os prédios."
+      },
+      {
+        "nome": "O entorno",
+        "pista": "Após a cena, examine os telhados próximos.",
+        "solucao": "A Dexerto descreve três atiradores, três rifles junto a eles e um celular com filmagem. Os nomes são IAA SMS-01, Internal Affairs FF-SR e FIB SM-69."
+      }
+    ],
+    "premio": "Três armas indicadas no percurso e uma gravação opcional.",
+    "leitura": "A filmagem é uma pista ambiental. O guia não vincula essas armas ao troféu do OVNI.",
+    "evidencia": "Uma fonte com ponto no mapa",
+    "fontes": [
+      {
+        "nome": "Dexerto · o estacionamento e os três telhados",
+        "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/supernatural-and-cryptids/ufo-snipers/"
+      }
+    ]
+  },
+  {
+    "id": "casa-ovni",
+    "titulo": "A casa de Belville",
+    "grupo": "Mistérios",
+    "local": "Belville · garagem residencial",
+    "resumo": "Uma pista que começou numa fotografia em outro jogo termina numa visita a uma garagem.",
+    "etapas": [
+      {
+        "nome": "Encontre a fachada",
+        "pista": "Procure o bangalô claro em Belville, semelhante à foto do Lil’ Probe’Inn do GTA Trilogy.",
+        "solucao": "A PC Gamer usou o vídeo de xGarbett como pista e encontrou a residência em seu próprio jogo. Entre e procure o quadro de recortes na garagem."
+      },
+      {
+        "nome": "Leia o painel",
+        "pista": "Aproxime a câmera e leia os conjuntos de perguntas antes de sair.",
+        "solucao": "Compare as dúvidas sobre pessoas idênticas, limites do mundo e identidade de L e J. Quem montou o painel escreve que tudo é uma simulação."
+      }
+    ],
+    "premio": "Quadro de pistas e referência entre jogos. Sem item anunciado para a visita.",
+    "leitura": "A semelhança com o tema de Merle autoriza comparar os textos. A afirmação do personagem no quadro não demonstra uma resolução da história de Jason.",
+    "evidencia": "Verificação presencial de PC Gamer, com imagens",
+    "fontes": [
+      {
+        "nome": "PC Gamer · visita à casa de Belville",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/the-5-year-long-mystery-of-the-ufo-house-has-finally-been-solved-in-gta-6-but-one-npc-knows-too-much/"
+      },
+      {
+        "nome": "r/GTAVIMystery · investigação e discussão",
+        "url": "https://www.reddit.com/r/GTAVIMystery/comments/1y9ltye/the_no_flusher_quest_so_far_from_what_i_gathered/"
+      }
+    ]
+  },
+  {
+    "id": "canavial",
+    "titulo": "A voz no canavial",
+    "grupo": "Mistérios",
+    "local": "Norte de Belville · Leonard County",
+    "resumo": "Desligue o rádio antes de entrar. Esta visita depende do som.",
+    "etapas": [
+      {
+        "nome": "A madrugada",
+        "pista": "Procure os canaviais ao norte da cidade nas primeiras horas da manhã.",
+        "solucao": "A referência da Dexerto situa a ocorrência por volta de 3h30–4h30; avance pelo canavial ao ouvir o pedido de ajuda."
+      },
+      {
+        "nome": "A direção do som",
+        "pista": "Pare por instantes para perceber o deslocamento da voz.",
+        "solucao": "O chamado circula o personagem e muda de tom. O guia encerra a observação aí."
+      }
+    ],
+    "premio": "Evento sonoro sem recompensa documentada.",
+    "leitura": "A fonte lê a cena como referência a In the Tall Grass, de Stephen King e Joe Hill.",
+    "evidencia": "Uma fonte de encontros",
+    "fontes": [
+      {
+        "nome": "Dexerto · voz no canavial",
+        "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/supernatural-and-cryptids/the-voice-in-the-tall-grass/"
+      }
+    ]
+  },
+  {
+    "id": "pennywise",
+    "titulo": "O elevador de Ocean Beach",
+    "grupo": "Mistérios",
+    "local": "Haymarket Building · Vice Beach",
+    "resumo": "Se encontrar uma placa de manutenção, observe o elevador ao lado.",
+    "etapas": [
+      {
+        "nome": "O saguão",
+        "pista": "Visite o edifício à noite. Comece pela faixa de 22h a 2h.",
+        "solucao": "Um balão vermelho perto do elevador interditado e as lâmpadas piscando identificam a variante correta da cena."
+      },
+      {
+        "nome": "A viagem",
+        "pista": "Chame o elevador que funciona.",
+        "solucao": "Entre e selecione Roof ou outro andar para as portas se fecharem. Só pisar na cabine não dispara a sequência."
+      }
+    ],
+    "premio": "Encontro visual com referência a It. Sem prêmio confirmado neste roteiro.",
+    "leitura": "Há registros fora da janela principal; as condições exatas podem depender apenas da noite.",
+    "evidencia": "Reportagem com registro social incorporado",
+    "fontes": [
+      {
+        "nome": "ComicBook · relato e vídeo incorporado",
+        "url": "https://comicbook.com/gaming/feature/gta-6-has-a-terrifying-pennywise-easter-egg-heres-how-to-find-it/"
+      }
+    ]
+  },
+  {
+    "id": "torre",
+    "titulo": "O observador de Key Lento",
+    "grupo": "Mistérios",
+    "local": "Torre de comunicações · Key Lento",
+    "resumo": "Um segredo de perspectiva. Vale guardar em um slot separado antes de ficar no alto observando a rua.",
+    "etapas": [
+      {
+        "nome": "A plataforma",
+        "pista": "Visite a torre a oeste da rodovia durante o dia. Suba até a plataforma com grade vermelha.",
+        "solucao": "Recolha ou equipe o rifle junto ao ponto de observação. Pela luneta, acompanhe os pedestres do jogo até um olhar de volta e mudar de comportamento."
+      },
+      {
+        "nome": "A resposta",
+        "pista": "Observe como o encontro muda quando você deixa de olhar.",
+        "solucao": "O personagem hostil pode reaparecer na torre; há relatos de fuga com paraquedas. A Adrenaline também documenta um desfecho em que ele é vencido; detalhes e valores variam."
+      }
+    ],
+    "premio": "O próprio encontro e o equipamento da torre. Dinheiro no desfecho é relatado na cobertura brasileira, sem valor reproduzido aqui.",
+    "leitura": "O apelido Assassino Imortal descreve a experiência de muitos jogadores com o NPC. O registro posterior da imprensa brasileira contesta que seja literalmente invencível.",
+    "evidencia": "Fontes divergem sobre o desfecho",
+    "fontes": [
+      {
+        "nome": "GTA BOOM · teste na torre de rádio",
+        "url": "https://www.gtaboom.com/gta-6-has-an-unkillable-npc-who-hunts-you-through-a-sniper-scope-here-is-how-to-find-him-c4de"
+      },
+      {
+        "nome": "Adrenaline · registro em Key Lento",
+        "url": "https://www.adrenaline.com.br/games/gta-6-como-derrotar-o-assassino-imortal-e-ganhar-muito-dinheiro/"
+      }
+    ]
+  },
+  {
+    "id": "ilha-caes",
+    "titulo": "Uma carona no golfo",
+    "grupo": "Mistérios",
+    "local": "Golfo de Leonida · costa de Capri",
+    "resumo": "Um encontro para alternar com as investigações sombrias de Capri.",
+    "etapas": [
+      {
+        "nome": "Na água",
+        "pista": "Tente a área de mergulho diante de Capri, a noroeste de Key Lento.",
+        "solucao": "A MeriStation entrou na água em mar aberto nessa região e aguardou a visita. Quando o cão surgir na moto aquática, interaja e aceite a carona."
+      },
+      {
+        "nome": "Na ilha",
+        "pista": "Deixe o passeio terminar e procure objetos de brincadeira na areia.",
+        "solucao": "Jogue disco ou bola com os cães. A redação viu os animais desenterrarem uma carteira com mais de US$ 1.500."
+      }
+    ],
+    "premio": "Visita à ilha e possibilidade de objetos desenterrados. A quantia é de uma sessão registrada.",
+    "leitura": "A crítica da MeriStation destaca o trajeto e a possibilidade de brincar com a matilha como o principal atrativo.",
+    "evidencia": "Relato de campo e mapa da revista",
+    "fontes": [
+      {
+        "nome": "MeriStation · visita à ilha dos cães",
+        "url": "https://as.com/meristation/guia_pagina/la-isla-de-los-perros-de-gta-6-donde-esta-como-encontrar-al-perro-motorista-que-te-lleva-y-que-secretos-esconde-f202611-n/"
+      }
+    ]
+  },
+  {
+    "id": "arthur",
+    "titulo": "Uma venda de garagem",
+    "grupo": "Mistérios",
+    "local": "Sul de Port Gellhorn",
+    "resumo": "Se gosta de Red Dead, vale fazer essa parada durante o dia.",
+    "etapas": [
+      {
+        "nome": "A banca",
+        "pista": "A partir do capítulo 2, passe de dia ao sul da oficina de Moses.",
+        "solucao": "Procure a casa azul que está fazendo uma venda de garagem. Inspecione os chapéus expostos."
+      },
+      {
+        "nome": "O guarda-roupa",
+        "pista": "Leia o nome de catálogo do item.",
+        "solucao": "A VGC pagou US$ 35 pelo Genuine Cowboy Hat. Depois da compra, confira o guarda-roupa de ambos os protagonistas."
+      }
+    ],
+    "premio": "Chapéu inspirado em Arthur Morgan para Jason e Lucia.",
+    "leitura": "No r/GTA6 há jogadores comparando placas de New Austin e a história da pousada Crossroads à série Red Dead. A presença das referências permite uma caçada visual; um universo compartilhado segue especulação.",
+    "evidencia": "Guia fotografado e discussão no Reddit",
+    "fontes": [
+      {
+        "nome": "VGC · venda de garagem em Port Gellhorn",
+        "url": "https://www.videogameschronicle.com/guide/gta-6-arthur-morgan-hat-location/"
+      },
+      {
+        "nome": "r/GTA6 · referências ambientais de Red Dead",
+        "url": "https://www.reddit.com/r/GTA6/comments/1ye7chh/all_known_rdr_references_in_gta_6_so_far/"
+      }
+    ]
+  },
+  {
+    "id": "mario",
+    "titulo": "Um bloco nas ruínas",
+    "grupo": "Mistérios",
+    "local": "Lawton Co. Paper Mill · sul de Moreau",
+    "resumo": "Uma pequena atividade perto do ponto de meditação Water Wheel.",
+    "etapas": [
+      {
+        "nome": "À beira do rio",
+        "pista": "Procure a velha roda-d’água na fábrica abandonada, ao norte do parque Mount Kalaga.",
+        "solucao": "Do lado do rio, procure a lona roxa junto ao paredão. Interaja com o objeto sobre a lona."
+      },
+      {
+        "nome": "Olhe para cima",
+        "pista": "Volte a olhar para as ruínas enquanto o efeito está ativo.",
+        "solucao": "Posicione-se sob o bloco translúcido com interrogação e salte contra ele. Recolha os bonés que caem."
+      }
+    ],
+    "premio": "Bonés dos protagonistas, um com J e outro com L. A referência visual lembra Mario e Luigi.",
+    "leitura": "O guia situa o local junto à meditação; dá para visitar os dois pontos na mesma viagem.",
+    "evidencia": "Guia com ponto geográfico",
+    "fontes": [
+      {
+        "nome": "GTAScoop · ruínas e fotos de referência",
+        "url": "https://gtascoop.com/guides/gta-6-super-mario-easter-egg/"
+      }
+    ]
+  },
+  {
+    "id": "aeroporto-pedra",
+    "titulo": "A inscrição do aeroporto",
+    "grupo": "Mistérios",
+    "local": "VCIA · placa de dedicação",
+    "resumo": "Uma pista para ler e fotografar entre a visita aos monumentos e a cabana.",
+    "etapas": [
+      {
+        "nome": "A placa",
+        "pista": "Examine a inscrição de dedicação dentro do aeroporto de Vice City.",
+        "solucao": "Ela menciona uma cápsula sob a pedra, o nome The Citizens e os anos 1963 e 2143. Fotografe também o símbolo e a lista de contribuintes."
+      },
+      {
+        "nome": "Cruze os nomes",
+        "pista": "Compare a assinatura e o símbolo aos seus registros em Tallaloko.",
+        "solucao": "Procure semelhanças nos nomes e ícones. O clipe documenta a placa, sem apresentar uma maneira de abrir a cápsula."
+      }
+    ],
+    "premio": "Registro ambiental. Nenhum saque reproduzido.",
+    "leitura": "A comunidade associa a placa à investigação dos quatro cavalos. Registrar a inscrição é verificável; tomar a data como senha ou anúncio de conteúdo futuro é hipótese.",
+    "evidencia": "Inscrição documentada; significado em aberto",
+    "fontes": [
+      {
+        "nome": "LeonidaTake · capstone e clipe original incorporado",
+        "url": "https://leonidatake.com/secrets/vcia-time-capsule-citizens-capstone/"
+      },
+      {
+        "nome": "VGC · Evergreen Cabin",
+        "url": "https://www.videogameschronicle.com/guide/how-to-open-the-evergreen-cabin-and-get-the-tallaloko-knife-in-gta-6/"
+      }
+    ]
+  },
+  {
+    "id": "merle-perfil",
+    "titulo": "Os rastros digitais de Merle",
+    "grupo": "Mistérios",
+    "local": "Snapmatic · computador de Andrew Node",
+    "resumo": "Uma investigação de leitura para retomar depois da conversa no clube.",
+    "etapas": [
+      {
+        "nome": "O perfil",
+        "pista": "Com o reencontro já visto, abra o Snapmatic e procure a conta de Merle.",
+        "solucao": "Um jogador do r/GTA diz ter encontrado publicações favoráveis à descarga após The Final Flush. Registre o nome e o teor do post que aparecer no seu save. A fonte não apresenta um par de capturas feito antes e depois."
+      },
+      {
+        "nome": "A versão do contato",
+        "pista": "Na garagem de Node, observe separadamente aquilo que o computador mostra e o que cada participante do grupo diz.",
+        "solucao": "Compare a foto da pessoa observada com as fotos do bunker. Leia a conversa dos Tallaloko Lovers e as mensagens assinadas por ZB. A trilha até essa garagem está na ficha Marcas de Vice Beach."
+      },
+      {
+        "nome": "A sua hipótese",
+        "pista": "Guarde pelo menos duas explicações para a mesma evidência.",
+        "solucao": "A perda de memória de Merle e a mudança de opinião apoiam uma substituição. Para Jason ou Lucia, jogadores discutem cópia defeituosa descartada, original descartado e proteção do modelo pelo jogo. A mira sozinha não permite distinguir essas possibilidades."
+      }
+    ],
+    "premio": "Pistas em documentos, conversa e possível postagem. A consulta ao Snapmatic não tem recompensa ou troféu conhecido.",
+    "leitura": "A descoberta muda o que vale olhar depois do bunker: há um relato direto sobre Snapmatic, duas tentativas de identificar o corpo e um segundo observador que descreve o bloqueio da mira. São evidências de forças diferentes.",
+    "evidencia": "Fontes comunitárias diretas, com interpretações concorrentes",
+    "fontes": [
+      {
+        "nome": "r/GTA · relato com captura do bunker",
+        "url": "https://www.reddit.com/r/GTA/comments/1yesa7l/why_cant_we_shoot_our_clone/"
+      },
+      {
+        "nome": "r/GTA · relato sobre o perfil de Merle",
+        "url": "https://www.reddit.com/r/GTA/comments/1y7tg61/is_jasonlucia_a_clonenoflushers/"
+      },
+      {
+        "nome": "r/GTA6unmoderated · comparação de corpos e documentos",
+        "url": "https://www.reddit.com/r/GTA6unmoderated/comments/1y6mmiz/project_remus_i_identified_the_third_body_in_the/"
+      },
+      {
+        "nome": "r/GTAVIMystery · investigação e discussão",
+        "url": "https://www.reddit.com/r/GTAVIMystery/comments/1y9ltye/the_no_flusher_quest_so_far_from_what_i_gathered/"
+      }
+    ]
+  },
+  {
+    "id": "gato-grayson",
+    "titulo": "O gato de Grayson",
+    "grupo": "Mistérios",
+    "local": "Grayson → mata ao sul da cidade",
+    "resumo": "Um miado dá início a uma trilha que pode passar por uma imobiliária e um pequeno cemitério.",
+    "etapas": [
+      {
+        "nome": "O primeiro miado",
+        "pista": "Ao passar por Grayson, pare quando ouvir um gato.",
+        "solucao": "Aproxime-se do gato preto. Ele desaparece. Faça outra atividade, volte à cidade e observe a segunda aparição, sem ficar esperando no mesmo lugar."
+      },
+      {
+        "nome": "A porta aberta",
+        "pista": "Depois de dois avistamentos, faça outra visita à cidade à noite.",
+        "solucao": "Procure o gato diante da Benson Real Estate. Entre e use WAiNK na área de leitura da tatuagem. Verifique o desbloqueio antes de sair."
+      },
+      {
+        "nome": "A mata",
+        "pista": "Siga o gato e use o scanner ao chegar ao cemitério.",
+        "solucao": "Examine o círculo de velas e interaja com o animal no centro para a cena final. O escaneamento da área registra uma Curiosidade distinta da tatuagem."
+      }
+    ],
+    "premio": "Desenho Zombie Deer e registro do cemitério entre as Curiosidades de Leonida no WAiNK.",
+    "leitura": "O guia de 2 de dezembro documenta três aparições, uma porta que se torna acessível e dois registros separados. O cemitério tem mais conteúdo do que um ponto fotográfico.",
+    "evidencia": "Guia com sequência e imagens",
+    "fontes": [
+      {
+        "nome": "Mobalytics · jogo documentado em 2 de dezembro",
+        "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-pet-cemetery-easter-egg"
+      }
+    ]
+  },
+  {
+    "id": "bonecos",
+    "titulo": "O estoque da Vice Noveltease",
+    "grupo": "Mistérios",
+    "local": "Decoy District · norte de Vice City",
+    "resumo": "Uma luz na vitrine indica quando esse interior muda.",
+    "etapas": [
+      {
+        "nome": "O letreiro",
+        "pista": "À noite com Jason, procure o galpão a nordeste da Stockyard Speedshop.",
+        "solucao": "O letreiro diz Vice Noveltease. A luz rosa no interior é o sinal para entrar. A wiki registra a visita com Jason."
+      },
+      {
+        "nome": "A saída",
+        "pista": "Avance até o fim e examine a mesa antes de sair do galpão.",
+        "solucao": "Os autômatos passam a interagir. Ao ser agarrado perto da saída, responda ao comando de tela. Na mesa próxima da porta, recolha a carta de Chastity."
+      }
+    ],
+    "premio": "America’s Next Top Hooker: Chastity, carta colecionável.",
+    "leitura": "Um susto na saída pode fazer você perder de vista a carta pousada sobre a mesa.",
+    "evidencia": "Uma fonte com localização e recompensa",
+    "fontes": [
+      {
+        "nome": "Dexerto · o galpão do Decoy District",
+        "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/robot-doll-warehouse/"
+      }
+    ]
+  },
+  {
+    "id": "leviata",
+    "titulo": "Os ossos de Bobcat Key",
+    "grupo": "Mistérios",
+    "local": "Oeste de Bobcat Key · mar aberto",
+    "resumo": "Uma parada submersa para quem gosta de observar a escala dos cenários.",
+    "etapas": [
+      {
+        "nome": "A ilha com pista",
+        "pista": "Leve equipamento de mergulho e use como referência a ilha com pista longa.",
+        "solucao": "Parta de Bobcat Key para oeste ou sudoeste até a água funda. Use o mapa do mergulho filmado por ZacCoxTV no guia para ajustar sua posição."
+      },
+      {
+        "nome": "O fundo",
+        "pista": "Procure uma fileira comprida de formas arqueadas.",
+        "solucao": "Siga as costelas até o crânio e os dentes. A filmagem mostra o esqueleto em repouso."
+      }
+    ],
+    "premio": "Observação subaquática; o guia não relata recompensa financeira.",
+    "leitura": "Leviatã é o nome comunitário para os restos. A imagem sustenta a presença do esqueleto, sem documentar um animal vivo.",
+    "evidencia": "Filmagem de mergulho referenciada",
+    "fontes": [
+      {
+        "nome": "GTA Lab · percurso com filmagem de ZacCoxTV",
+        "url": "https://gtalab.site/articles/gta-6-bobcat-key-leviathan-skeleton-dive/"
+      }
+    ]
+  },
+  {
+    "id": "kraken",
+    "titulo": "O naufrágio de Gloriana",
+    "grupo": "Mistérios",
+    "local": "Sudeste de Gloriana Key · Leonida Keys",
+    "resumo": "Um segundo mergulho, em outra costa, explica por que a silhueta aparece imóvel nas filmagens.",
+    "etapas": [
+      {
+        "nome": "O barco de mergulho",
+        "pista": "Saia de Gloriana Key para sudeste, com cilindro. Use o mapa do vídeo como referência.",
+        "solucao": "Um criador encontrou um barco ancorado sobre a área. Ele pode servir de referência visual; a wiki registra o naufrágio sem mencionar o barco."
+      },
+      {
+        "nome": "Os tentáculos",
+        "pista": "Desça até o navio e examine a superfície e o interior da forma.",
+        "solucao": "A gravação mostra o volume oco e a superfície coberta de incrustações. O criador chegou a passar por dentro."
+      }
+    ],
+    "premio": "Visita a uma estrutura submersa; detector e inspeção no vídeo não revelaram prêmio.",
+    "leitura": "A aparência lembra um kraken, mas os registros próximos sugerem uma escultura de metal. É geograficamente distinta dos ossos a oeste de Bobcat Key.",
+    "evidencia": "Guia que identifica o vídeo de origem e os limites da observação",
+    "fontes": [
+      {
+        "nome": "Leonida 6 Guide · comparação do mergulho filmado com duas wikis",
+        "url": "https://leonida6guide.vercel.app/secrets/kraken"
+      }
+    ]
+  },
+  {
+    "id": "van-ambrosia",
+    "titulo": "Na estrada de Ambrosia",
+    "grupo": "Mistérios",
+    "local": "Arredores rurais de Ambrosia · Lummox",
+    "resumo": "Um avistamento curto que vale procurar entre viagens ao norte.",
+    "etapas": [
+      {
+        "nome": "O desvio noturno",
+        "pista": "Passe pela estrada rural marcada no mapa da fonte à noite.",
+        "solucao": "Ao ver uma van suspensa, observe à distância e espere o clarão. A wiki documenta a van voltando ao solo."
+      },
+      {
+        "nome": "Registre o encontro",
+        "pista": "Separe no seu diário o que viu aqui e o evento que começou perto de Port Gellhorn.",
+        "solucao": "Este registro descreve uma cena da van. A cadeia de melhorias permanentes documentada pela VGC começa com um carro de portas abertas em outra estrada."
+      }
+    ],
+    "premio": "Cena ambiental; nenhuma melhoria associada à van foi verificada.",
+    "leitura": "As duas manifestações têm semelhança visual. O gatilho da van não deve virar pré-requisito da cadeia principal do OVNI.",
+    "evidencia": "Uma fonte para a van, outra para a cadeia principal",
+    "fontes": [
+      {
+        "nome": "Dexerto · cena da van em Ambrosia",
+        "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/supernatural-and-cryptids/ufo-van-abduction/"
+      },
+      {
+        "nome": "VGC · investigação alienígena",
+        "url": "https://www.videogameschronicle.com/guide/gta-6-full-alien-ufo-questline-walkthrough/"
+      }
+    ]
+  }
+]

@@ -1,0 +1,11 @@
+/dist/
+/.netlify/
+/Atlas de Leonida.html
+/Atlas de Leonida - pacote completo.zip
+/Claude outputs/
+/design/
+/pesquisa/registro-da-pesquisa.json
+/pesquisa/material-recuperado.txt
+/pesquisa/capturas/originais.zip
+__pycache__/
+*.tmp

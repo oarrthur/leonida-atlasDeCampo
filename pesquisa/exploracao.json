@@ -1,0 +1,539 @@
+[
+  {
+    "id": "peewees",
+    "titulo": "O desafio do Peewees",
+    "grupo": "Exploração",
+    "local": "Balsero · Grassrivers · Waning Sands · Monte Kalaga",
+    "resumo": "Seu mapa já registra o desafio de Mr. Enigma em 0/4. Cada outdoor guarda uma parte do mesmo enigma.",
+    "etapas": [
+      {
+        "nome": "Vice-Dale",
+        "pista": "Comece perto da concessionária de Randy.",
+        "solucao": "Em Balsero, siga a noroeste da Leonida Auto World. Escaneie o outdoor com WAiNK e confira a mensagem do Chicken Challenge."
+      },
+      {
+        "nome": "Mariana",
+        "pista": "Procure na divisa do pântano.",
+        "solucao": "Vá à borda norte de Grassrivers, onde começa North Mariana County. Mire o WAiNK no outdoor e confira se o contador avançou."
+      },
+      {
+        "nome": "Leonard",
+        "pista": "Use o lago como referência.",
+        "solucao": "Procure no noroeste de Waning Sands, a nordeste de Lake Leonida. Guarde a imagem que o contato envia."
+      },
+      {
+        "nome": "Lummox",
+        "pista": "Combine a visita com a caça de Bret.",
+        "solucao": "No lado oeste do parque do Monte Kalaga, a leste de Grayson, escaneie o outdoor. Os quatro círculos da captura 02 devem estar preenchidos."
+      },
+      {
+        "nome": "O recado final",
+        "pista": "Repare no que as aves escondem nas imagens.",
+        "solucao": "As letras encobertas formam BELVILLE. No mapa, abra Comida e bebida e marque o Peewees de Belville. Dentro, fale com o gerente e peça o prêmio."
+      }
+    ],
+    "premio": "Camiseta e boné Calorie Maxxing do Peewees. Confira o guarda-roupa.",
+    "leitura": "A graça do enigma está em ler as fotos recebidas. O autor da Push Square achou o prêmio modesto e destacou a foto que fez ao sair da loja.",
+    "fontes": [
+      {
+        "nome": "Push Square · mapa e enigma",
+        "url": "https://www.pushsquare.com/guides/gta-6-peewees-billboard-locations-and-grand-prize-puzzle-solution"
+      },
+      {
+        "nome": "gta.guide · percurso dos outdoors",
+        "url": "https://gta.guide/gta-6/guides/peewees-billboard-locations"
+      }
+    ],
+    "evidencia": "Guia com localização e imagens"
+  },
+  {
+    "id": "musica",
+    "titulo": "Duas frequências de Vice City",
+    "grupo": "Exploração",
+    "local": "La Perle · Crosstown · Downtown",
+    "resumo": "Dois percursos curtos acrescentam música ao rádio. Marque cada cartaz aqui enquanto passa pelos bairros.",
+    "etapas": [
+      {
+        "nome": "Aunt Zola’s",
+        "pista": "Entre no restaurante em La Perle.",
+        "solucao": "Use WAiNK no cartaz junto ao caixa do Aunt Zola’s Soul Food."
+      },
+      {
+        "nome": "TWA Ponya",
+        "pista": "Visite o estúdio de tatuagem do bairro.",
+        "solucao": "Procure na mesa junto à entrada e escaneie o cartaz."
+      },
+      {
+        "nome": "Drip Drops",
+        "pista": "Siga para a loja de roupas.",
+        "solucao": "No balcão, ao lado do atendente, há outro cartaz da série."
+      },
+      {
+        "nome": "Jack of Hearts",
+        "pista": "Procure no andar de cima.",
+        "solucao": "Em Crosstown, entre na cabine de gravação a leste, no segundo piso. Escaneie o cartaz na caixa. Os quatro formam The Sniper of La Perle."
+      },
+      {
+        "nome": "The Vault",
+        "pista": "A segunda gravação fica em uma boate de Downtown.",
+        "solucao": "Escaneie o cartaz vermelho logo na entrada da The Vault. Confira The Vault no rádio e a outra seleção em On Demand."
+      }
+    ],
+    "premio": "As duas playlists entram na checklist dos 100%.",
+    "leitura": "A primeira playlist depende de quatro cartazes distintos. Conferir cada visita evita repetir as mesmas lojas.",
+    "fontes": [
+      {
+        "nome": "PowerPyx · cartazes musicais",
+        "url": "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/"
+      },
+      {
+        "nome": "PC Gamer · as playlists do jogo",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-playlists/"
+      }
+    ],
+    "evidencia": "Guia com localização e imagens"
+  },
+  {
+    "id": "registro",
+    "titulo": "Como guardar um achado",
+    "grupo": "Garagem",
+    "local": "Moses · Pay ’n’ Spray · Scooter Bros",
+    "resumo": "Faça esta conferência antes de abandonar um carro raro ou entregá-lo a um contato.",
+    "etapas": [
+      {
+        "nome": "Identificar",
+        "pista": "Entre no veículo e confira nome e variante no jogo.",
+        "solucao": "Decida se o carro vai para a coleção ou para uma encomenda. Entregar o exemplar ao comprador tira o veículo das suas mãos."
+      },
+      {
+        "nome": "Registrar",
+        "pista": "Procure o serviço de registro de uma oficina.",
+        "solucao": "Com vaga e saldo, escolha Registrar no Pay ’n’ Spray ou em Moses. Confira o valor antes de confirmar. Abra Scooter Bros e localize-o em seus veículos ou na garagem."
+      },
+      {
+        "nome": "Recuperar",
+        "pista": "Se o carro sumiu, consulte o aplicativo.",
+        "solucao": "Marque o destino para buscá-lo, peça a entrega ou confira os apreendidos. Jogadores relatam que o registro sobrevive ao abandono; o carro sem registro pode sumir ao sair da vaga."
+      },
+      {
+        "nome": "Avaliar o Premium",
+        "pista": "Procure o preço e o limite diário na própria tela.",
+        "solucao": "O guia fotografou US$ 12.500 pelo Premium e cinco entregas gratuitas por dia. A entrega básica exibida custava US$ 100. Confira o preço mostrado para aquele carro e seu estado."
+      }
+    ],
+    "premio": "Dez registros alimentam On the Spot. A posse e a entrega a Randy têm contadores próprios.",
+    "leitura": "Há relatos discordantes sobre as vagas pessoais da dupla e a troca automática. O sinal mais útil para o exemplar recém-encontrado é sua presença no aplicativo.",
+    "fontes": [
+      {
+        "nome": "r/GTA6 · experiências com o registro",
+        "url": "https://www.reddit.com/r/GTA6/comments/1y4ck8q/how_does_vehicle_registration_work_exactly/"
+      },
+      {
+        "nome": "All Things How · telas do Scooter Bros",
+        "url": "https://allthings.how/gta-6-scooter-bros-app/"
+      },
+      {
+        "nome": "All Things How · cinco exemplares do Emerus",
+        "url": "https://allthings.how/gta-6-progen-emerus-location/"
+      }
+    ],
+    "evidencia": "Guia com localização e imagens"
+  },
+  {
+    "id": "garagens",
+    "titulo": "As oito garagens à venda",
+    "grupo": "Garagem",
+    "local": "Vice City Real Estate · celular",
+    "resumo": "Cada imóvel comprável acrescenta uma vaga. A cobertura do Giorgio oferece três vagas próprias e fica fora das oito compras.",
+    "etapas": [
+      {
+        "nome": "Mitchell Auto Center",
+        "pista": "Port Gellhorn.",
+        "solucao": "US$ 5.000 de tabela ou US$ 4.000 com 20% de desconto."
+      },
+      {
+        "nome": "Persistence Road",
+        "pista": "Oeste de Belville.",
+        "solucao": "US$ 9.500 ou US$ 7.600."
+      },
+      {
+        "nome": "7th Avenue",
+        "pista": "A leste do aeroporto internacional.",
+        "solucao": "US$ 15.000 ou US$ 12.000."
+      },
+      {
+        "nome": "Store n’ Bolt",
+        "pista": "Procure pelo nome no app imobiliário.",
+        "solucao": "US$ 21.000 ou US$ 16.800."
+      },
+      {
+        "nome": "Wyatt Motors",
+        "pista": "Confira o imóvel na lista de ofertas.",
+        "solucao": "US$ 27.000 ou US$ 21.600."
+      },
+      {
+        "nome": "Vela Rota Drive",
+        "pista": "Centro de Capri.",
+        "solucao": "US$ 30.000 ou US$ 24.000."
+      },
+      {
+        "nome": "Bonita Court",
+        "pista": "Washington Island.",
+        "solucao": "US$ 42.500 ou US$ 34.000."
+      },
+      {
+        "nome": "Atlantic Court",
+        "pista": "Ocean Beach.",
+        "solucao": "US$ 50.000 ou US$ 40.000. Veja em Perks se o desconto está ativo antes de confirmar a compra."
+      }
+    ],
+    "premio": "Little Boxes ao comprar as oito. A soma é US$ 200.000 de tabela ou US$ 160.000 com desconto.",
+    "leitura": "A tabela da PowerPyx soma US$ 160 mil. Os preços cheios desta ficha são o equivalente antes do abatimento de 20% documentado no BuckMe. A Beebom mistura totais e valores de tabela na mesma página. Consulte o app do seu save para a cotação final.",
+    "fontes": [
+      {
+        "nome": "PowerPyx · as propriedades e os mapas",
+        "url": "https://www.powerpyx.com/gta-6-all-garage-locations/"
+      },
+      {
+        "nome": "GTA Bites · telas do BuckMe",
+        "url": "https://www.gtabites.com/guides/gta-6-increase-bank-limit"
+      },
+      {
+        "nome": "Beebom · endereços e apartamentos",
+        "url": "https://beebom.com/gta-6-garage-locations/"
+      }
+    ],
+    "evidencia": "Guia com localização e imagens"
+  },
+  {
+    "id": "cheetah",
+    "titulo": "Os murais de 1010",
+    "grupo": "Garagem",
+    "local": "Vice City · Salton",
+    "resumo": "Na sua captura aparece a instrução de coletar o Grotti Cheetah. Comece por esse marcador. A rota dos murais permite reconstituir a investigação caso algo ainda falte.",
+    "etapas": [
+      {
+        "nome": "Ler o objetivo atual",
+        "pista": "Abra a linha do Cheetah em Exploração.",
+        "solucao": "Se a ordem já for de retirada, marque o destino e passe direto à garagem. Para liberar a busca do zero, a Rare Thief abriu os comentários da publicação @1010 no capítulo 3. Em três saves, a janela variou conforme a missão."
+      },
+      {
+        "nome": "Rockridge",
+        "pista": "Procure o prédio vermelho na Northbrook Drive.",
+        "solucao": "No telhado dos Parlor Apartments, fotografe do símbolo perto do balde de tinta. Enquadre os anéis do prédio circular."
+      },
+      {
+        "nome": "Downtown · praça",
+        "pista": "Procure um ponto de vista alto.",
+        "solucao": "Fotografe a obra a partir da marca na cobertura da New Quay Plaza."
+      },
+      {
+        "nome": "Downtown · antena",
+        "pista": "Procure a plataforma sobre o distrito financeiro.",
+        "solucao": "Na antena do Piker Financial Center, a marca fica numa tábua na grade. Enquadre o telhado pintado abaixo."
+      },
+      {
+        "nome": "Vice Beach",
+        "pista": "Use a baía e Casanova Island para se orientar.",
+        "solucao": "Na esquina em frente à garagem de concreto do outro lado da água em relação à ilha, alinhe os andares a partir da marca na calçada rosa."
+      },
+      {
+        "nome": "Crosstown",
+        "pista": "Espere que a cena na estação fique completa.",
+        "solucao": "Na estação elevada da NE 2nd Avenue, fotografe quando o trem pintado parar na plataforma."
+      },
+      {
+        "nome": "A retirada",
+        "pista": "Leia o WhatUp e use o destino de Exploração.",
+        "solucao": "Vá à Southside Storage, na SW 6th Street em Salton, a leste de VCIA. Digite 1010 no teclado da porta. Confira o Cheetah e se a garagem aparece no mapa."
+      }
+    ],
+    "premio": "’95 Grotti Cheetah com pintura de 1010 e garagem Southside Storage.",
+    "leitura": "O teste de três saves enfraquece a ideia de que a publicação sempre reaparece pós-créditos. A sua captura já oferece uma pista mais adiantada e evita refazer cinco fotos por precaução.",
+    "fontes": [
+      {
+        "nome": "Rare Thief · teste em três saves e mapas dos murais",
+        "url": "https://rarethief.com/gta-vi-1010-murals-and-free-grotti-cheetah-guide/"
+      },
+      {
+        "nome": "PowerPyx · as propriedades e os mapas",
+        "url": "https://www.powerpyx.com/gta-6-all-garage-locations/"
+      }
+    ],
+    "evidencia": "Guia com localização e imagens"
+  },
+  {
+    "id": "vanessa",
+    "titulo": "A encomenda de La Perle",
+    "grupo": "Garagem",
+    "local": "Bayside Apartment · La Perle",
+    "resumo": "Uma conversa deixada num computador aponta para uma garagem de bairro.",
+    "etapas": [
+      {
+        "nome": "O apartamento",
+        "pista": "Se ainda tiver acesso ao Bayside Apartment, procure o laptop.",
+        "solucao": "Cruze a anotação no quarto em frente ao laptop com a foto no corredor. Leia a conversa de Vanessa sobre a encomenda ao lado de Auntie’s Place."
+      },
+      {
+        "nome": "O endereço",
+        "pista": "Siga para La Perle.",
+        "solucao": "Procure a garagem de Del Rio Boulevard junto de Auntie’s Place. O guia fotografado indica o código 92665."
+      },
+      {
+        "nome": "Conservar o exemplar",
+        "pista": "Faça uma conferência no aplicativo de veículos.",
+        "solucao": "Retire o Pfister Growler rosa e confirme seu registro antes de trocá-lo por outro veículo. Verifique também a garagem que o jogo adicionou."
+      }
+    ],
+    "premio": "Vanessa’s Growler e a garagem de Del Rio Boulevard.",
+    "leitura": "O guia documenta a descoberta no capítulo 3. A disponibilidade do computador em cada estado posterior da história permanece incerta; o endereço oferece uma verificação direta na sua partida.",
+    "fontes": [
+      {
+        "nome": "GamesRadar+ · a encomenda de Vanessa",
+        "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-growler-pink-porsche/"
+      },
+      {
+        "nome": "PowerPyx · as propriedades e os mapas",
+        "url": "https://www.powerpyx.com/gta-6-all-garage-locations/"
+      }
+    ],
+    "evidencia": "Guia com localização e imagens"
+  },
+  {
+    "id": "raros",
+    "titulo": "Carros fora da concessionária",
+    "grupo": "Garagem",
+    "local": "La Perle · Rialto Islands · Cellerica",
+    "resumo": "Três saídas a partir de Vice City, cada uma com um motivo diferente para procurar o carro.",
+    "etapas": [
+      {
+        "nome": "A casa de La Perle",
+        "pista": "Olhe as residências da área San4San.",
+        "solucao": "O catálogo situa o Pegassi Charred Toros numa casa de La Perle ligada aos San4San. Compare a variante com o índice de Donks antes de registrá-la."
+      },
+      {
+        "nome": "O exemplar da mansão",
+        "pista": "Siga pela Neptune Circle, em Vespucci Island.",
+        "solucao": "Procure o Royal Ruby Emerus na pequena garagem da entrada da mansão. Antes de vendê-lo, confira o registro e o valor oferecido. Outros Emerus da mesma família podem ter outra pintura."
+      },
+      {
+        "nome": "Uma encomenda de Randy",
+        "pista": "Veja se o contato já marcou Cellerica.",
+        "solucao": "O exemplar Ascot Paragon aparece depois da conversa com Randy, na garagem separada da casa principal, ao centro-norte da propriedade. A PC Gamer registrou US$ 16.555 e bônus de US$ 5.000 pela entrega intacta."
+      },
+      {
+        "nome": "Completar uma família",
+        "pista": "Escolha uma série em Progresso › Veículos.",
+        "solucao": "O catálogo da AlcastHQ separa as pinturas por séries, incluindo Donks e Lowriders. Use as pistas da série e a localização externa de cada variante. A ficha Os 19 modelos do painel de Randy cobre as encomendas."
+      }
+    ],
+    "premio": "Veículos de destaque para a coleção ou pagamento pela entrega, conforme o destino que você escolher.",
+    "leitura": "Nenhuma das fontes consultadas demonstra que todo veículo raro reaparece depois de um prazo fixo. Em especial, o Paragon de encomenda exige o sinal do contato.",
+    "fontes": [
+      {
+        "nome": "AlcastHQ · índice dos veículos de destaque",
+        "url": "https://alcasthq.com/gta-6-standout-vehicles/"
+      },
+      {
+        "nome": "All Things How · cinco exemplares do Emerus",
+        "url": "https://allthings.how/gta-6-progen-emerus-location/"
+      },
+      {
+        "nome": "PC Gamer · o pedido do Paragon",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-ascot-paragon-location/"
+      },
+      {
+        "nome": "r/GTA6 · experiências com o registro",
+        "url": "https://www.reddit.com/r/GTA6/comments/1y4ck8q/how_does_vehicle_registration_work_exactly/"
+      }
+    ],
+    "evidencia": "Guia com localização e imagens"
+  },
+  {
+    "id": "bancos",
+    "titulo": "Dinheiro que vale a viagem",
+    "grupo": "Dinheiro",
+    "local": "Tequesta · Lado Sul · Ambrosia · aeródromo",
+    "resumo": "O menu de Roubos do seu save já informa a faixa de ganhos de cada alvo e quais compartimentos foram registrados.",
+    "etapas": [
+      {
+        "nome": "Ler a ficha de Tequesta",
+        "pista": "Passe o cursor pelo Fleeca em Roubos.",
+        "solucao": "Na captura 11 a faixa é US$ 65.000–110.000. Caixa-forte tem visto, gaveta e cofre estão sem visto. Se busca completude, mire os objetivos que faltam e confirme a atualização ao sair."
+      },
+      {
+        "nome": "Comparar o Payday",
+        "pista": "Abra Empréstimos Payday – Lado Sul.",
+        "solucao": "A captura 12 mostra US$ 5.000–15.000 e segurança média. Confira o marcador depois do trabalho. A faixa geral dos bancos grandes publicada pela Red Bull chega a US$ 205.000 em outros alvos."
+      },
+      {
+        "nome": "Guardar o ganho",
+        "pista": "Olhe o tipo de dinheiro recebido e o saldo disponível.",
+        "solucao": "Encaminhe as cédulas marcadas pelo circuito de receptação indicado no jogo e acompanhe Dime on the Dollar. A meta é US$ 250 mil lavados. Numerário limpo e saldo BuckMe contam em lugares diferentes."
+      },
+      {
+        "nome": "Alternar com Pete",
+        "pista": "Consulte os serviços do piloto no celular.",
+        "solucao": "No capítulo 4 em diante, os voos de entrega usam pontos e limite de tempo no mapa. A Red Bull observou cerca de US$ 10.000–20.000 por serviço."
+      },
+      {
+        "nome": "Correr em Ambrosia",
+        "pista": "Compare as provas do autódromo.",
+        "solucao": "O Demolition Derby é repetível. A Red Bull registrou cerca de US$ 3.800–6.300 por vitória, com melhor retorno no oval. Para dinheiro e coleção no mesmo passeio, confira as encomendas de Randy."
+      }
+    ],
+    "premio": "Dinheiro, progresso das categorias de roubo e de lavagem conforme a atividade escolhida.",
+    "leitura": "As faixas por alvo fotografadas têm prioridade na sua partida. Um valor máximo publicado para a cidade inteira não serve de previsão para uma agência específica.",
+    "fontes": [
+      {
+        "nome": "Red Bull · rendimentos no modo história",
+        "url": "https://www.redbull.com/ie-en/gta-6-make-money-fast-single-player-guide"
+      }
+    ],
+    "evidencia": "Guia com localização e imagens"
+  },
+  {
+    "id": "buckme",
+    "titulo": "Saldo disponível e poupança",
+    "grupo": "Dinheiro",
+    "local": "BuckMe · Perks · Family Savings",
+    "resumo": "Dá para conferir o poder de compra da cobertura antes de sair pela cidade.",
+    "etapas": [
+      {
+        "nome": "Consultar os benefícios",
+        "pista": "Abra BuckMe e procure Perks.",
+        "solucao": "Confira o nível da conta, seu teto e o desconto de 20% no Vice City Real Estate. No capítulo 4, as telas fotografadas pelo GTA Bites mostram a faixa Black de até US$ 2 milhões."
+      },
+      {
+        "nome": "Conferir a poupança",
+        "pista": "Leia a tela de confirmação antes de transferir.",
+        "solucao": "O valor enviado a Family Savings fica indisponível para saque. Preserve em Checking o que pretende usar para despesas, registro e compra de garagens."
+      },
+      {
+        "nome": "Planejar o gasto",
+        "pista": "Veja o seu saldo na captura 15 e confira se ele mudou.",
+        "solucao": "A captura mostra US$ 461.172 junto do ícone bancário e US$ 945 junto do dinheiro em mãos. Não informa o total da poupança. O menu de benefícios é o lugar certo para verificar que preço você terá."
+      },
+      {
+        "nome": "Conferir as propriedades",
+        "pista": "No app imobiliário, abra a lista à venda.",
+        "solucao": "As oito garagens compráveis têm função de armazenamento e um troféu. A documentação consultada não estabeleceu renda passiva de aluguel delas."
+      }
+    ],
+    "premio": "Desconto nas compras elegíveis e controle de receitas pendentes no limite da conta.",
+    "leitura": "As fontes associam desbloqueios tanto à história quanto a marcos de poupança. Uma captura do nível ativo evita enviar dinheiro irreversivelmente para testar o benefício.",
+    "fontes": [
+      {
+        "nome": "GTA Bites · telas do BuckMe",
+        "url": "https://www.gtabites.com/guides/gta-6-increase-bank-limit"
+      },
+      {
+        "nome": "Red Bull · rendimentos no modo história",
+        "url": "https://www.redbull.com/ie-en/gta-6-make-money-fast-single-player-guide"
+      },
+      {
+        "nome": "PowerPyx · as propriedades e os mapas",
+        "url": "https://www.powerpyx.com/gta-6-all-garage-locations/"
+      }
+    ],
+    "evidencia": "Guia com localização e imagens"
+  },
+  {
+    "id": "naufragios",
+    "titulo": "Seis mergulhos nas Keys",
+    "grupo": "Exploração",
+    "local": "Key Lento · loja de Kenton",
+    "resumo": "Uma rota para fazer de barco, com contagem de tesouros por naufrágio no mapa.",
+    "etapas": [
+      {
+        "nome": "Del Ocio",
+        "pista": "Comece pelo sítio de Island Dreams.",
+        "solucao": "A leste de Key Lento, passe da ilha a nordeste da loja de Kenton. Procure os dez dobrões e veja a contagem da ficha."
+      },
+      {
+        "nome": "De la Noche",
+        "pista": "Escolha o círculo de busca mais próximo da ilha.",
+        "solucao": "Navegue a sudeste de Key Lento. Entre os achados estão uma pedra roxa e uma peça em forma de serpente."
+      },
+      {
+        "nome": "Ética Laxa",
+        "pista": "Desça a partir do círculo anterior.",
+        "solucao": "Ao sul de De la Noche, procure o conjunto de cinco objetos."
+      },
+      {
+        "nome": "Cinco Torres",
+        "pista": "Identifique a ilha em forma de gancho.",
+        "solucao": "O naufrágio fica junto dela, a sudeste de Key Lento. A fonte lista seis peças."
+      },
+      {
+        "nome": "Lujuriosa",
+        "pista": "Contorne a ilha em forma de gancho.",
+        "solucao": "Mergulhe no lado sudoeste, entre o gancho e a ilha imediatamente ao sul."
+      },
+      {
+        "nome": "Santa Sierra",
+        "pista": "Vá para águas mais afastadas das Keys.",
+        "solucao": "Procure a leste dos outros dois naufrágios junto à cadeia de ilhas. Entregue a Kenton o que já recolheu; pode voltar para completar depois."
+      }
+    ],
+    "premio": "Peças para venda e progresso com Kenton. A própria ficha do sítio mostra quantas faltam.",
+    "leitura": "Kenton foi comparado a uma aventura de Uncharted por um participante no r/GTA. É uma preferência individual e ajuda a escolher um passeio com outra cadência.",
+    "fontes": [
+      {
+        "nome": "SlashGear · localização dos seis naufrágios",
+        "url": "https://www.slashgear.com/2322274/gta-6-how-to-make-money-early-underwater-shipwreck-treasure-dives-locations/"
+      },
+      {
+        "nome": "r/GTA · relatos sobre missões favoritas",
+        "url": "https://www.reddit.com/r/GTA/comments/1y8fjfm/what_is_your_favourite_gta_vi_side_quest_thus_far/"
+      }
+    ],
+    "evidencia": "Guia com localização e imagens"
+  },
+  {
+    "id": "variantes",
+    "titulo": "Objetos que ficam no inventário",
+    "grupo": "Exploração",
+    "local": "Permit Keys · garagem de Brian · Ammu-Nation",
+    "resumo": "Duas visitas curtas para conferir como o menu registra variantes únicas.",
+    "etapas": [
+      {
+        "nome": "No extremo de Permit Keys",
+        "pista": "Vá de barco à ilha do lado leste.",
+        "solucao": "Na ponta sul da ilha oriental, procure o casco abandonado. Use Foco no interior para localizar o esconderijo da Assassin Nipper .38."
+      },
+      {
+        "nome": "A garagem das Keys",
+        "pista": "Revisite o local em que estacionou para Brian no início.",
+        "solucao": "Na Mcclane Garage, interaja com a porta. A PowerPyx registra a 1922 de Brian no interior e a garagem como desbloqueio separado."
+      },
+      {
+        "nome": "Confirmar a variante",
+        "pista": "Confira a notificação de aquisição e o registro em Progresso.",
+        "solucao": "Um nome próprio em dourado e o avanço em Armas › Variantes indicam aquisição. Um exemplar já registrado pode ser recuperado no armário da Ammu-Nation. Para outros locais, consulte a tabela por arma na fonte."
+      },
+      {
+        "nome": "Retornos de missões",
+        "pista": "Alguns itens só fazem sentido depois da experiência.",
+        "solucao": "As fichas O farol de Little Hardin, A garagem dos metaleiros e A ilha na foz explicam outros itens individualmente, com o prêmio escondido até você abrir."
+      }
+    ],
+    "premio": "Duas variantes próprias e o registro da coleção. O indicador do seu jogo determina o total da edição.",
+    "leitura": "O inventário de variantes e a contagem de tipos para os 100% são medidas diferentes. A tabela de Output Lag registra 130 posições e atribui três à Ultimate; confira sua edição antes de procurar os últimos espaços.",
+    "fontes": [
+      {
+        "nome": "PC Gamer · achados em mundo aberto",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-weapons/"
+      },
+      {
+        "nome": "PowerPyx · as propriedades e os mapas",
+        "url": "https://www.powerpyx.com/gta-6-all-garage-locations/"
+      },
+      {
+        "nome": "Output Lag · catálogo das variantes",
+        "url": "https://outputlag.com/guides/gta-6-unique-weapons-locations/"
+      }
+    ],
+    "evidencia": "Guia com localização e imagens"
+  }
+]
