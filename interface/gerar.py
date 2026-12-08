@@ -80,7 +80,7 @@ def compiled_html(asset=inline, *, site_dir=None):
     styles = read(BASE / "atlas.css").replace("texturas/grao.png", asset(textures / "grao.png", "image/png"))
     text = read(BASE / "modelo.html").replace("@@PALMS@@", asset(textures / "palmas-sombra.png", "image/png"))
     for marker, content in {
-        "@@WEB_APP@@": ('<link rel="manifest" href="/interface/app/atlas.webmanifest">'
+        "@@WEB_APP@@": ('<link rel="manifest" href="/interface/app/manifest.json">'
                         '<link rel="icon" sizes="192x192" href="/interface/app/sol-192.png">') if site_dir is not None else "",
         "@@STYLE@@": fonts + "\n" + read(geo / "leaflet.css") + "\n" + styles + "\n" + read(BASE / "mapa.css"),
         "@@ICONS@@": read(BASE / "icones.svg"),
@@ -101,7 +101,7 @@ def build_site():
         return relative.as_posix()
 
     html = compiled_html(publish, site_dir=site_dir)
-    for name in ("atlas.webmanifest", "sol-192.png", "sol-512.png"):
+    for name in ("manifest.json", "sol-192.png", "sol-512.png"):
         publish(BASE / "app" / name)
     (site_dir / "index.html").write_text(html, encoding="utf-8")
     for note in RESEARCH.glob("*.md"):
