@@ -363,9 +363,16 @@ dialog.painel{background-color:var(--ceu)}
 .acervo-filtros{display:flex;gap:12px;flex-wrap:wrap}
 .acervo-filtros .campo{flex:1 1 220px;max-width:none}
 .acervo-contagem{margin:0}
-.trava-trapacas,.ajuda-trapacas{padding:12px 18px}
+.trava-trapacas,.ajuda-trapacas{padding:12px clamp(24px,2.2vw,32px)}
 .trava-trapacas .registro-check{font-size:17px}
-.trava-trapacas p,#cheatList .registro-corpo p{margin:0}
+.trava-trapacas p,.trapaca-card p{margin:0}
+#cheatList .acervo-grade{grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr))}
+.trapaca-card{display:grid;align-content:start;gap:16px;padding:22px clamp(24px,2.2vw,32px)}
+.trapaca-cab{display:flex;align-items:center;gap:12px}
+.trapaca-cab .t-apoio{display:block;margin-top:3px}
+.trapaca-icone{display:grid;place-items:center;flex:0 0 44px;height:44px;border-radius:14px;border:1px solid var(--aresta);background:var(--vidro);color:var(--ambar)}
+.trapaca-bloco{display:grid;gap:6px}
+.trapaca-comando{padding-top:14px;border-top:1px solid var(--aresta)}
 .sequencia-trapaca{display:flex;flex-wrap:wrap;gap:5px}
 .sequencia-trapaca kbd{display:grid;place-items:center;width:30px;height:30px;border:1px solid var(--aresta);border-radius:8px;background:var(--ceu);color:var(--ambar);font:600 18px/1 var(--f-texto)}
 @media(max-width:620px){

@@ -36,11 +36,36 @@ def attach_maps(cards):
                     raise ValueError(f"Marcador inválido em {card_id} / {name}: {p}")
             steps[name]["mapas"] = pins
 
+def localize_cheats(cards):
+    labels = json.loads(read(BASE / "acervo" / "trapacas.json"))
+    for card in cards:
+        if not card["id"].startswith("cheats-"):
+            continue
+        for step in card["etapas"]:
+            original = step["nome"].rsplit(" · ", 1)[-1]
+            label = labels[original]
+            unlock, controls = step["solucao"].rsplit(". ", 1)
+            legend, arrows = controls.removesuffix(".").split(": ")
+            if not re.fullmatch(r"[↑↓←→](?: [↑↓←→])*", arrows):
+                raise ValueError(f"Sequência inválida em {original}")
+            step.update(
+                nome=f"{label['titulo']} · {original}",
+                icone=label["icone"],
+                requisito=label.get("requisito", unlock + "."),
+                legenda="Código no direcional" if legend == "Direcional" else legend,
+                comando=arrows,
+                efeito=label.get("efeito", ""),
+            )
+            step["solucao"] = f"{step['requisito']} {step['legenda']}: {arrows}."
+            if original in ("Raise Heat Level", "Raise Wanted Level"):
+                step["pista"] = "O jogo conta as perseguições de três estrelas das quais você escapou."
+
 def compiled_html(asset=inline, *, site_dir=None):
     groups = ("misterios", "personagens", "exploracao", "completude")
     cards = [card for name in groups for card in json.loads(read(RESEARCH / (name + ".json")))]
     assert len({card["id"] for card in cards}) == len(cards)
     attach_maps(cards)
+    localize_cheats(cards)
     covers = {card["id"]: asset(BASE / "capas" / (card["id"] + ".webp"), "image/webp") for card in cards}
     shots = json.loads(read(RESEARCH / "capturas" / "indice.json"))
     photos = [dict(name=name, desc=desc, src=asset(RESEARCH / "capturas" / f"{i:02}.webp", "image/webp"))

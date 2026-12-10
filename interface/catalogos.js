@@ -5,7 +5,7 @@ const librarySections={
   equipamentos:{name:'Garagem e inventário',icon:'backpack',intro:'Consulte veículos, roupas e equipamentos. Veja onde encontrar cada peça ou mudar o visual.',default:'vehicle-spawn',groups:[['Veículos','vehicles'],['Roupas','style'],['Cabelo e maquiagem',['beleza','haircut']],['Armas e itens','weapons']]},
   animais:{name:'Animais',icon:'paw-print',intro:'Marque as espécies que já escaneou com o WAiNK. Abra o habitat para planejar a próxima saída.',default:'fauna',groups:[['Fauna','wildlife']]},
   locais:{name:'Locais e segredos',icon:'map-pinned',intro:'Explore os easter eggs, siga as estações do portal ou escolha um lugar para visitar.',default:'easter-egg',groups:[['Segredos',['easter-egg','vice-city-portal']],['Lugares',['landmark','safehouse','fire-station','hospital','police-station']],['Comida e bebida','food-drink']]},
-  trapacas:{name:'Trapaças',icon:'gamepad-2',intro:'Condições de desbloqueio e comandos no direcional para PlayStation e Xbox.'}
+  trapacas:{name:'Trapaças',icon:'gamepad-2',intro:'Depois dos créditos, abra Progresso › Trapaças no jogo. Se o código já aparece, pode usar. Se estiver bloqueado, confira no cartão o que falta fazer. O que você fez durante a campanha também conta.'}
 };
 const cheatGroups=[
   ['jogador','Personagem','footprints'],['combate','Combate','crosshair'],['veiculos','Veículos','car'],
@@ -136,12 +136,14 @@ function cheatsPage(){
 const directionNames={'↑':'cima','↓':'baixo','←':'esquerda','→':'direita'};
 function cheatEntry(entry){
   const [name,english]=entry.nome.split(' · ');
-  const parts=entry.solucao.match(/^(.*[.!?])\s+([^:]+):\s*([↑↓←→ ]+)\.$/u);
-  const sequence=parts?parts[3].trim().split(/\s+/):[];
-  return `<article class="vidro-leve registro"><div class="registro-corpo"><h3 class="t-titulo-s">${esc(name)}</h3>
-    ${english?`<span class="t-apoio" lang="en">${esc(english)}</span>`:''}
-    <p class="t-corpo">${esc(parts?parts[1]:entry.solucao)}</p>
-    ${parts?`<p class="t-rotulo">${esc(parts[2])}</p><div class="sequencia-trapaca"><span class="sr-only">${sequence.map(k=>directionNames[k]).join(', ')}</span>${sequence.map(k=>`<kbd aria-hidden="true">${k}</kbd>`).join('')}</div>`:''}</div></article>`;
+  const sequence=entry.comando.split(' ');
+  return `<article class="vidro-leve registro trapaca-card">
+    <header class="trapaca-cab"><span class="trapaca-icone">${ico(entry.icone,24)}</span>
+      <div><h3 class="t-titulo-s">${esc(name)}</h3><span class="t-apoio" lang="en">${esc(english)}</span></div></header>
+    ${entry.efeito?`<p class="t-corpo">${esc(entry.efeito)}</p>`:''}
+    <div class="trapaca-bloco"><h4 class="t-rotulo">Como desbloquear</h4><p class="t-corpo">${esc(entry.requisito)}</p></div>
+    <div class="trapaca-bloco trapaca-comando"><h4 class="t-rotulo">${esc(entry.legenda)}</h4><div class="sequencia-trapaca"><span class="sr-only">${sequence.map(k=>directionNames[k]).join(', ')}</span>${sequence.map(k=>`<kbd aria-hidden="true">${k}</kbd>`).join('')}</div></div>
+    </article>`;
 }
 function drawCheats(){
   const {cat,key}=libraryLocation(),groups=cheatGroups.filter(g=>cat==='todas'||g.slug===cat);
@@ -160,7 +162,7 @@ function drawCheats(){
   const query=norm(filterState(key).q.trim());
   let matches=0;
   const sections=groups.map(g=>{
-    const entries=g.guide.etapas.filter(e=>!query||norm([g.label,e.nome,e.solucao].join(' ')).includes(query));
+    const entries=g.guide.etapas.filter(e=>!query||norm([g.label,e.nome,e.efeito,e.solucao].join(' ')).includes(query));
     matches+=entries.length;
     if(!entries.length)return '';
     return `<section class="secao"><header class="secao-cab"><h2 class="t-secao">${esc(g.label)}</h2></header><div class="acervo-grade">${entries.map(cheatEntry).join('')}</div></section>`;
