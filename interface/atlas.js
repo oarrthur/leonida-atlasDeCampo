@@ -87,7 +87,7 @@ const countFull=(save=state)=>cards.filter(r=>save.done[r.id]?.length===r.etapas
 const status=r=>isFull(r)?'feitas':done(r.id).length?'andamento':'abertas';
 const oneStatus={feitas:'Concluída',andamento:'Em andamento',abertas:'A fazer'};
 const menus = {inicio:'Início',explorar:'Experiências',mapa:'Mapa',progresso:'Progresso'};
-const catalogPages=['eventos','colecionaveis','equipamentos','animais','locais','acervos'];
+const catalogPages=['eventos','colecionaveis','equipamentos','animais','locais','trapacas','acervos'];
 const menuIcons = {inicio:'home',explorar:'compass',mapa:'map',progresso:'badge-check'};
 const doors = {
   conspiracao:{title:'Seguir a conspiração',copy:'Merle, as marcas na calçada e o que ficou no bunker.',image:'merle',ids:['merle','no-flusher-tags','merle-contraprova','merle-perfil','brainwashing','russo','evergreen']},
@@ -153,6 +153,9 @@ function render(){
   unmountHighlights();
   stopListLoading();
   const main=$('#main');
+  if(activePage!=='trapacas'&&cheatsRevealed){
+    cheatsRevealed=false;filterState('trapacas').q='';
+  }
   document.body.dataset.page=activePage;
   if(activePage!=='inicio')highlightIndex=0;
   renderRail();document.body.classList.toggle('map-page',activePage==='mapa');
@@ -160,7 +163,8 @@ function render(){
   const image=focusId&&focusId!=='no-flusher-tags'?covers[focusId]:hero;
   if($('#sceneLight').getAttribute('src')!==image)$('#sceneLight').src=image;
   const library=librarySections[activePage],search=$('#search');
-  search.placeholder=library?'Buscar em '+library.name.toLocaleLowerCase('pt-BR'):'Buscar experiência, lugar ou personagem';
+  search.disabled=activePage==='trapacas'&&!cheatsRevealed;
+  search.placeholder=search.disabled?'Revele as trapaças para buscar':library?'Buscar em '+library.name.toLocaleLowerCase('pt-BR'):'Buscar experiência, lugar ou personagem';
   search.setAttribute('aria-label',library?search.placeholder:'Buscar no atlas');
   search.value=library?filterState(libraryLocation().key).q:activePage==='explorar'?query:'';
   if(activePage==='mapa'){

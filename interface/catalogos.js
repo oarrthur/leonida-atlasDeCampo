@@ -4,8 +4,15 @@ const librarySections={
   colecionaveis:{name:'Colecionáveis',icon:'layers',intro:'Abra uma coleção para ver o que falta e revelar onde procurar cada peça.',default:'colecoes',groups:[['Coleções','collectibles'],['Álbuns de cartas','collectible-cards']]},
   equipamentos:{name:'Garagem e inventário',icon:'backpack',intro:'Consulte veículos, roupas e equipamentos. Veja onde encontrar cada peça ou mudar o visual.',default:'vehicle-spawn',groups:[['Veículos','vehicles'],['Roupas','style'],['Cabelo e maquiagem',['beleza','haircut']],['Armas e itens','weapons']]},
   animais:{name:'Animais',icon:'paw-print',intro:'Marque as espécies que já escaneou com o WAiNK. Abra o habitat para planejar a próxima saída.',default:'fauna',groups:[['Fauna','wildlife']]},
-  locais:{name:'Locais e segredos',icon:'map-pinned',intro:'Explore os easter eggs, siga as estações do portal ou escolha um lugar para visitar.',default:'easter-egg',groups:[['Segredos',['easter-egg','vice-city-portal']],['Lugares',['landmark','safehouse','fire-station','hospital','police-station']],['Comida e bebida','food-drink']]}
+  locais:{name:'Locais e segredos',icon:'map-pinned',intro:'Explore os easter eggs, siga as estações do portal ou escolha um lugar para visitar.',default:'easter-egg',groups:[['Segredos',['easter-egg','vice-city-portal']],['Lugares',['landmark','safehouse','fire-station','hospital','police-station']],['Comida e bebida','food-drink']]},
+  trapacas:{name:'Trapaças',icon:'gamepad-2',intro:'Condições de desbloqueio e comandos no direcional para PlayStation e Xbox.'}
 };
+const cheatGroups=[
+  ['jogador','Personagem','footprints'],['combate','Combate','crosshair'],['veiculos','Veículos','car'],
+  ['ambiente','Hora e clima','clock-3'],['filtros','Filtros de imagem','image']
+].map(([slug,label,icon])=>({slug,label,icon,guide:db.get('cheats-'+slug)}));
+const cheatTotal=cheatGroups.reduce((total,g)=>total+g.guide.etapas.length,0);
+let cheatsRevealed=false;
 const sectionFilters=new Map();
 const garmentCat={id:'guarda-roupa',name:'Guarda-roupa',group:'style'};
 const beautyCat={id:'beleza',name:'Catálogo de beleza',group:'beleza'};
@@ -61,6 +68,10 @@ function bookGroups(key){
 }
 const bookIndexes={'colecoes':'collectibles','cartas':'collectible-cards','fauna':'wildlife'};
 function libraryLocation(){
+  if(activePage==='trapacas'){
+    const slug=location.hash.split('/')[1];
+    return {key:'trapacas',cat:cheatGroups.some(g=>g.slug===slug)?slug:'todas'};
+  }
   const section=librarySections[activePage],groups=bookGroups(activePage);
   const requested=location.hash.slice(1).split('/')[1],available=groups.flatMap(g=>g.ids);
   const ownIndex=id=>bookIndexes[id]&&available.some(k=>libraryCategories.get(k).group===bookIndexes[id]);
@@ -107,12 +118,58 @@ document.addEventListener('toggle',event=>{
     (position?mapDeepLink(cat,id,'Ver posição '+position+' da foto no mapa'):'');
 },true);
 function catalogDoor(href,title,caption,icon,photo){
-  const asset=acervo.images[photo],src=asset&&acervo.thumbnails[asset[0]];
+  const asset=acervo.images[photo],src=asset?acervo.thumbnails[asset[0]]:covers[photo];
   return `<a class="porta acervo-atalho" href="${href}" data-library-link>${src?`<img class="porta-luz" src="${src}" loading="lazy" alt="">`:''}<span class="porta-veu"></span><span class="porta-txt">${ico(icon,22)}<strong class="t-titulo-s">${esc(title)}</strong><span class="t-apoio">${esc(caption)}</span></span>${src?`<span class="porta-capa"><img class="img" src="${src}" loading="lazy" alt=""></span>`:''}<span class="esfera porta-esfera">${ico('arrow-right',16)}</span></a>`;
 }
 function booksHome(){
-  const counts={eventos:categoryItems('random-event').length+' encontros',colecionaveis:'Coleções e álbuns de cartas',equipamentos:'Veículos, roupas e armas',animais:bookGroups('animais')[0].ids.flatMap(categoryItems).length+' espécies',locais:'Easter eggs, portal e lugares'};
-  return heading('Catálogos de Leonida')+`<div class="portas">${Object.entries(librarySections).map(([k,s])=>catalogDoor(bookHref(k),s.name,counts[k],s.icon,k)).join('')}</div>`;
+  const counts={eventos:categoryItems('random-event').length+' encontros',colecionaveis:'Coleções e álbuns de cartas',equipamentos:'Veículos, roupas e armas',animais:bookGroups('animais')[0].ids.flatMap(categoryItems).length+' espécies',locais:'Easter eggs, portal e lugares',trapacas:cheatTotal+' trapaças'};
+  return heading('Catálogos de Leonida')+`<div class="portas">${Object.entries(librarySections).map(([k,s])=>catalogDoor(bookHref(k),s.name,counts[k],s.icon,k==='trapacas'?'cheats-jogador':k)).join('')}</div>`;
+}
+function cheatsPage(){
+  const {cat}=libraryLocation(),section=librarySections.trapacas;
+  const tabs=[{slug:'todas',label:'Todas',icon:'layers'},...cheatGroups];
+  return `<section class="secao acervo"><header class="painel vidro acervo-cab"><div class="secao-txt"><h1 class="t-secao">${section.name}</h1><p class="t-corpo">${section.intro}</p></div>${foto('cheats-jogador',true)}</header>
+    <nav class="acoes acervo-abas abas-trapacas" aria-label="Categorias de trapaças">${tabs.map(g=>bookLink(g.label,'trapacas',g.slug,'btn-vidro btn-m',g.icon,cat===g.slug)).join('')}</nav>
+    <div class="painel vidro-leve trava-trapacas"><label class="registro-check"><input type="checkbox" id="cheatReveal" aria-controls="cheatList" ${cheatsRevealed?'checked':''}>Revelar trapaças</label>
+    <p class="t-apoio" id="acervoCount" role="status"></p></div><div id="cheatList" class="secao"></div></section>`;
+}
+const directionNames={'↑':'cima','↓':'baixo','←':'esquerda','→':'direita'};
+function cheatEntry(entry){
+  const [name,english]=entry.nome.split(' · ');
+  const parts=entry.solucao.match(/^(.*[.!?])\s+([^:]+):\s*([↑↓←→ ]+)\.$/u);
+  const sequence=parts?parts[3].trim().split(/\s+/):[];
+  return `<article class="vidro-leve registro"><div class="registro-corpo"><h3 class="t-titulo-s">${esc(name)}</h3>
+    ${english?`<span class="t-apoio" lang="en">${esc(english)}</span>`:''}
+    <p class="t-corpo">${esc(parts?parts[1]:entry.solucao)}</p>
+    ${parts?`<p class="t-rotulo">${esc(parts[2])}</p><div class="sequencia-trapaca"><span class="sr-only">${sequence.map(k=>directionNames[k]).join(', ')}</span>${sequence.map(k=>`<kbd aria-hidden="true">${k}</kbd>`).join('')}</div>`:''}</div></article>`;
+}
+function drawCheats(){
+  const {cat,key}=libraryLocation(),groups=cheatGroups.filter(g=>cat==='todas'||g.slug===cat);
+  const total=groups.reduce((n,g)=>n+g.guide.etapas.length,0);
+  const list=$('#cheatList'),count=$('#acervoCount');
+  const nav=$('.abas-trapacas'),active=nav.querySelector('[aria-current]');
+  if(nav.scrollWidth>nav.clientWidth){
+    const tab=active.getBoundingClientRect(),bar=nav.getBoundingClientRect();
+    if(tab.right>bar.right)nav.scrollLeft+=tab.right-bar.right+4;
+    else if(tab.left<bar.left)nav.scrollLeft+=tab.left-bar.left-4;
+  }
+  list.hidden=!cheatsRevealed;
+  if(!cheatsRevealed){
+    list.replaceChildren();count.textContent=`${total} trapaças ocultas. Marque a opção para ver os nomes, requisitos e códigos.`;return;
+  }
+  const query=norm(filterState(key).q.trim());
+  let matches=0;
+  const sections=groups.map(g=>{
+    const entries=g.guide.etapas.filter(e=>!query||norm([g.label,e.nome,e.solucao].join(' ')).includes(query));
+    matches+=entries.length;
+    if(!entries.length)return '';
+    return `<section class="secao"><header class="secao-cab"><h2 class="t-secao">${esc(g.label)}</h2></header><div class="acervo-grade">${entries.map(cheatEntry).join('')}</div></section>`;
+  }).join('');
+  count.textContent=query?`${matches} de ${total} trapaças na busca.`:`${total} trapaças reveladas.`;
+  const guide=groups[0].guide;
+  const help=disclose('Como usar no jogo',`<p class="t-corpo">${esc(guide.resumo)}</p><p class="t-corpo">Ativar uma trapaça suspende o salvamento e os troféus nessa sessão. Recarregue o save anterior para voltar a progredir.</p>
+    <div class="acoes">${guide.fontes.map(f=>`<a class="elo" href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">${esc(f.nome)} ${ico('arrow-up-right',15)}</a>`).join('')}</div>`);
+  list.innerHTML=`<div class="painel vidro-leve ajuda-trapacas">${help}</div>`+(sections||'<p class="t-corpo">Nenhuma trapaça encontrada. Tente outro termo ou consulte a aba Todas.</p>');
 }
 function groupHome(g){
   if(activePage==='colecionaveis')return g.ids.includes('mural')?'colecoes':'cartas';
@@ -120,6 +177,7 @@ function groupHome(g){
   return g.ids.includes('vehicle-spawn')?'vehicle-spawn':g.ids.includes('unique-weapon')?'unique-weapon':g.ids[0];
 }
 function libraryPage(){
+  if(activePage==='trapacas')return cheatsPage();
   const {section,groups,cat,group,key}=libraryLocation(),v=filterState(key);
   const indexes=bookIndexes[cat]?[]:Object.keys(bookIndexes).filter(k=>group.ids.some(id=>libraryCategories.get(id)?.group===bookIndexes[k]));
   const headerPhoto=acervo.images['sec:'+cat]?'sec:'+cat:group.label==='Cabelo e maquiagem'?'haircut-001':group.label==='Roupas'?'sec:roupas':group.label==='Armas e itens'?'sec:armas':activePage;
@@ -224,6 +282,7 @@ function categoryTile(cat,visits){
   return catalogDoor(bookHref(activePage,cat),categoryName(cat),marked+' de '+numberBR(rows.length)+' registrados',categoryIcon(cat),illustrated&&rowPhoto(illustrated));
 }
 function libraryResults(){
+  if(activePage==='trapacas'){drawCheats();return;}
   const {cat,group,key,isIndex}=libraryLocation(),v=filterState(key),visits=new Set(state.mapVisits);
   const cats=isIndex?group.ids:[cat],all=cats.flatMap(categoryItems),n=all.filter(r=>isRegistered(r,visits)).length,q=norm(v.q.trim());
   const matches=r=>(v.state==='todos'||isRegistered(r,visits)===(v.state==='feitos'))&&(!q||norm([r.name,categoryName(r.cat),r.type||'',garmentLabels[r.type]||'',r.pattern||'',db.get(linkedGuide(r))?.titulo||'',...r.points.map(p=>acervo.areas[p.id]||''),...(r.shops||[])].join(' ')).includes(q));
@@ -293,6 +352,11 @@ document.addEventListener('click',e=>{
   }
 });
 document.addEventListener('change',e=>{
+  if(e.target.id==='cheatReveal'){
+    cheatsRevealed=e.target.checked;
+    if(!cheatsRevealed)filterState('trapacas').q='';
+    render();$('#cheatReveal').focus({preventScroll:true});return;
+  }
   if(e.target.id==='acervoTipo'){openBookLink(bookHref(activePage,e.target.value));return;}
   if(['acervoPessoa','acervoTipoVisual'].includes(e.target.id)){const v=filterState(libraryLocation().key);v[e.target.id==='acervoPessoa'?'who':'type']=e.target.value;v.limit=24;libraryResults();return;}
   if(e.target.id==='acervoEstado'){const v=filterState(libraryLocation().key);v.state=e.target.value;v.limit=24;libraryResults();}
